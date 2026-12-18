@@ -1,0 +1,102 @@
+{
+  "model_name": "GlobalFlagAI spatial_efficientnet_b0",
+  "model_version": "3.0.0",
+  "class_mapping_version": "2.0.0",
+  "class_mapping_sha256": "4eabbe8540318eb3764c8d1921b080d214feffc5671cb1f90a941ad4735494d3",
+  "dataset_version": "2.1.0-phase2-cleaned",
+  "trained_at_utc": "2026-12-16T14:47:25Z",
+  "framework": {
+    "tensorflow": "2.17.1",
+    "keras": "3.6.0",
+    "numpy": "1.26.4"
+  },
+  "architecture": "spatial_efficientnet_b0",
+  "num_classes": 195,
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": {
+    "color_space": "RGB",
+    "aspect_ratio_preservation": "letterbox_pad",
+    "pad_color_rgb": [
+      128,
+      128,
+      128
+    ],
+    "normalization": "mobilenet_v2_scale_minus1_to_1"
+  },
+  "training_config": {
+    "batch_size_stage1": 32,
+    "batch_size_stage2": 24,
+    "seed": 42,
+    "epochs_stage1_max": 24,
+    "epochs_stage2_max": 3,
+    "lr_stage1": 0.001,
+    "lr_stage2": 3.5e-05,
+    "label_smoothing": 0.05,
+    "priority_sample_weighting": true,
+    "train_samples": 3510,
+    "validation_samples": 217
+  },
+  "validation_summary": {
+    "selected_stage": "stage2",
+    "val_accuracy": 0.4055,
+    "val_top3_accuracy": 0.4885,
+    "stage1": {
+      "resumed_from": "flag_model_v3.keras"
+    },
+    "stage2": {
+      "skipped": false,
+      "epochs_run": 3,
+      "best_epoch": 2,
+      "best_val_accuracy": 0.4055,
+      "best_val_top3_accuracy": 0.4885,
+      "selected_stage": "stage2",
+      "seconds": 2476.6,
+      "epoch_logs": [
+        {
+          "epoch": 1,
+          "train_acc": 0.941,
+          "val_accuracy": 0.4009,
+          "val_top3_accuracy": 0.4885,
+          "seconds": 798.4
+        },
+        {
+          "epoch": 2,
+          "train_acc": 0.9493,
+          "val_accuracy": 0.4055,
+          "val_top3_accuracy": 0.4885,
+          "seconds": 615.2
+        },
+        {
+          "epoch": 3,
+          "train_acc": 0.9456,
+          "val_accuracy": 0.4009,
+          "val_top3_accuracy": 0.4885,
+          "seconds": 540.2
+        }
+      ]
+    }
+  },
+  "prediction_thresholds": {
+    "unidentifiable_confidence": 0.34,
+    "uncertain_confidence": 0.46,
+    "margin_uncertainty": 0.11,
+    "similar_pair_margin": 0.12,
+    "dominance_min_confidence": 0.34,
+    "dominance_min_ratio": 2.3,
+    "dominance_min_margin": 0.15
+  },
+  "flag_validation_thresholds": {
+    "flag_presence_threshold": 0.28,
+    "unclear_flag_threshold": 0.45,
+    "blur_sobel_threshold": 80.0
+  },
+  "artifacts": {
+    "keras_model": "flag_model_v3.keras",
+    "keras_model_size_mb": 51.03,
+    "class_names": "class_names.json"
+  }
+}

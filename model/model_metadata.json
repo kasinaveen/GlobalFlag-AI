@@ -1,0 +1,81 @@
+{
+  "model_name": "GlobalFlagAI spatial_mobilenetv2",
+  "model_version": "2.0.0",
+  "class_mapping_version": "2.0.0",
+  "class_mapping_sha256": "4eabbe8540318eb3764c8d1921b080d214feffc5671cb1f90a941ad4735494d3",
+  "dataset_version": "2.0.0",
+  "trained_at_utc": "2026-12-15T16:30:43.336309+00:00",
+  "framework": {
+    "tensorflow": "2.17.1",
+    "keras": "3.6.0",
+    "numpy": "1.26.4"
+  },
+  "architecture": "spatial_mobilenetv2",
+  "num_classes": 195,
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": {
+    "color_space": "RGB",
+    "aspect_ratio_preservation": "letterbox_pad",
+    "pad_color_rgb": [
+      128,
+      128,
+      128
+    ],
+    "normalization": "mobilenet_v2_scale_minus1_to_1"
+  },
+  "training_config": {
+    "batch_size": 16,
+    "seed": 42,
+    "epochs_stage1_max": 12,
+    "epochs_stage2_max": 8,
+    "lr_stage1": 0.001,
+    "lr_stage2": 8e-05,
+    "fine_tune_layers": 55,
+    "label_smoothing": 0.05,
+    "train_samples": 3120,
+    "validation_samples": 221
+  },
+  "validation_summary": {
+    "selected_stage": "stage2",
+    "val_loss": 3.3364,
+    "val_accuracy": 0.4389,
+    "val_top3_accuracy": 0.552,
+    "stage1": {
+      "resumed_from_checkpoint": true,
+      "best_val_loss": 3.5146,
+      "best_val_accuracy": 0.4163,
+      "best_val_top3_accuracy": 0.4751
+    },
+    "stage2": {
+      "skipped": false,
+      "epochs_run": 8,
+      "best_epoch": 5,
+      "best_val_loss": 3.3364,
+      "best_val_accuracy": 0.4389,
+      "best_val_top3_accuracy": 0.552
+    }
+  },
+  "prediction_thresholds": {
+    "unidentifiable_confidence": 0.34,
+    "uncertain_confidence": 0.46,
+    "margin_uncertainty": 0.11,
+    "similar_pair_margin": 0.12,
+    "dominance_min_confidence": 0.34,
+    "dominance_min_ratio": 2.3,
+    "dominance_min_margin": 0.15
+  },
+  "flag_validation_thresholds": {
+    "flag_presence_threshold": 0.28,
+    "unclear_flag_threshold": 0.45,
+    "blur_sobel_threshold": 80.0
+  },
+  "artifacts": {
+    "keras_model": "flag_model.keras",
+    "keras_model_size_mb": 29.62,
+    "class_names": "class_names.json"
+  }
+}
