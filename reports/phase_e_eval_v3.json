@@ -1,0 +1,6426 @@
+{
+  "tag": "v3.0.0",
+  "model_path": "D:\\Flag detection\\GlobalFlagAI\\model\\flag_model_v3.keras",
+  "model_version": "3.0.0",
+  "architecture": "spatial_efficientnet_b0",
+  "test": {
+    "split": "test",
+    "total": 217,
+    "top1_correct": 93,
+    "top1_accuracy": 0.4286,
+    "top3_correct": 107,
+    "top3_accuracy": 0.4931,
+    "macro_f1_present_classes": 0.3712,
+    "accepted_count": 97,
+    "acceptance_rate": 0.447,
+    "accepted_correct": 80,
+    "accepted_precision": 0.8247,
+    "false_acceptances": 17,
+    "rejected_count": 120,
+    "rejection_coverage": 0.553,
+    "raw_error_rejection_rate": 0.8629,
+    "rejection_breakdown": {
+      "LOW_CLASSIFICATION_CONFIDENCE": 116,
+      "SIMILAR_FLAG_AMBIGUITY": 2,
+      "NON_FLAG_IMAGE": 2
+    },
+    "real_photo_subset": {
+      "total": 142,
+      "top1_correct": 52,
+      "top1_accuracy": 0.3662,
+      "accepted": 49,
+      "accepted_correct": 43,
+      "accepted_precision": 0.8776
+    },
+    "illustration_subset": {
+      "total": 75,
+      "top1_correct": 41,
+      "top1_accuracy": 0.5467
+    },
+    "similar_pairs": {
+      "us_vs_lr": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "lr",
+            "file": "lr_commons_005.png",
+            "top1": "lr",
+            "top1_prob": 0.9958,
+            "top2": "tg",
+            "top2_prob": 0.0014,
+            "identified": true,
+            "predicted": "lr",
+            "rejection_code": null
+          },
+          {
+            "expected": "us",
+            "file": "us_curated_101.jpg",
+            "top1": "us",
+            "top1_prob": 0.2736,
+            "top2": "lr",
+            "top2_prob": 0.1493,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "au_vs_nz": {
+        "total": 3,
+        "top1_correct": 3,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "au",
+            "file": "au_commons_006.jpg",
+            "top1": "au",
+            "top1_prob": 0.9318,
+            "top2": "cn",
+            "top2_prob": 0.0245,
+            "identified": true,
+            "predicted": "au",
+            "rejection_code": null
+          },
+          {
+            "expected": "au",
+            "file": "au_commons_007.jpg",
+            "top1": "au",
+            "top1_prob": 0.883,
+            "top2": "cn",
+            "top2_prob": 0.0539,
+            "identified": true,
+            "predicted": "au",
+            "rejection_code": null
+          },
+          {
+            "expected": "nz",
+            "file": "nz_commons_006.jpg",
+            "top1": "nz",
+            "top1_prob": 0.1709,
+            "top2": "gr",
+            "top2_prob": 0.0587,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "id_vs_mc": {
+        "total": 4,
+        "top1_correct": 3,
+        "top1_accuracy": 0.75,
+        "accepted": 3,
+        "accepted_correct": 3,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "id",
+            "file": "id_commons_012.webp",
+            "top1": "id",
+            "top1_prob": 0.7042,
+            "top2": "mc",
+            "top2_prob": 0.2477,
+            "identified": true,
+            "predicted": "id",
+            "rejection_code": null
+          },
+          {
+            "expected": "id",
+            "file": "id_commons_014.png",
+            "top1": "id",
+            "top1_prob": 0.713,
+            "top2": "mc",
+            "top2_prob": 0.2713,
+            "identified": true,
+            "predicted": "id",
+            "rejection_code": null
+          },
+          {
+            "expected": "mc",
+            "file": "mc_commons_003.jpg",
+            "top1": "cr",
+            "top1_prob": 0.1361,
+            "top2": "is",
+            "top2_prob": 0.0847,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "mc",
+            "file": "mc_commons_011.png",
+            "top1": "mc",
+            "top1_prob": 0.8327,
+            "top2": "id",
+            "top2_prob": 0.1416,
+            "identified": true,
+            "predicted": "mc",
+            "rejection_code": null
+          }
+        ]
+      },
+      "td_vs_ro": {
+        "total": 2,
+        "top1_correct": 0,
+        "top1_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_precision": null,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "ro",
+            "file": "ro_p2_200.jpg",
+            "top1": "cy",
+            "top1_prob": 0.0951,
+            "top2": "na",
+            "top2_prob": 0.0778,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "td",
+            "file": "td_commons_003.png",
+            "top1": "ro",
+            "top1_prob": 0.4255,
+            "top2": "td",
+            "top2_prob": 0.241,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "ie_vs_ci": {
+        "total": 3,
+        "top1_correct": 1,
+        "top1_accuracy": 0.3333,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ci",
+            "file": "ci_commons_004.jpg",
+            "top1": "ci",
+            "top1_prob": 0.9881,
+            "top2": "au",
+            "top2_prob": 0.003,
+            "identified": true,
+            "predicted": "ci",
+            "rejection_code": null
+          },
+          {
+            "expected": "ci",
+            "file": "ci_curated_102.jpg",
+            "top1": "hu",
+            "top1_prob": 0.1366,
+            "top2": "il",
+            "top2_prob": 0.0345,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "ie",
+            "file": "ie_commons_002.jpg",
+            "top1": "na",
+            "top1_prob": 0.1379,
+            "top2": "si",
+            "top2_prob": 0.129,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "nl_vs_lu": {
+        "total": 4,
+        "top1_correct": 0,
+        "top1_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_precision": null,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "lu",
+            "file": "lu_commons_007.png",
+            "top1": "pa",
+            "top1_prob": 0.3234,
+            "top2": "mu",
+            "top2_prob": 0.0784,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "lu",
+            "file": "lu_commons_008.png",
+            "top1": "us",
+            "top1_prob": 0.1287,
+            "top2": "uy",
+            "top2_prob": 0.1233,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "nl",
+            "file": "nl_commons_004.jpg",
+            "top1": "pt",
+            "top1_prob": 0.0644,
+            "top2": "ma",
+            "top2_prob": 0.0546,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "nl",
+            "file": "nl_commons_012.jpg",
+            "top1": "lu",
+            "top1_prob": 0.0928,
+            "top2": "my",
+            "top2_prob": 0.0654,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "ru_vs_sk": {
+        "total": 3,
+        "top1_correct": 1,
+        "top1_accuracy": 0.3333,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_precision": null,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru_commons_006.jpg",
+            "top1": "ps",
+            "top1_prob": 0.1106,
+            "top2": "kh",
+            "top2_prob": 0.078,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_003.jpg",
+            "top1": "sk",
+            "top1_prob": 0.242,
+            "top2": "bg",
+            "top2_prob": 0.22,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_004.jpg",
+            "top1": "ve",
+            "top1_prob": 0.0864,
+            "top2": "eg",
+            "top2_prob": 0.0862,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "ru_vs_si": {
+        "total": 3,
+        "top1_correct": 1,
+        "top1_accuracy": 0.3333,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_precision": null,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru_commons_006.jpg",
+            "top1": "ps",
+            "top1_prob": 0.1106,
+            "top2": "kh",
+            "top2_prob": 0.078,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_002.jpg",
+            "top1": "si",
+            "top1_prob": 0.1059,
+            "top2": "ni",
+            "top2_prob": 0.0458,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_009.jpg",
+            "top1": "tt",
+            "top1_prob": 0.3105,
+            "top2": "ba",
+            "top2_prob": 0.1197,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "sk_vs_si": {
+        "total": 4,
+        "top1_correct": 2,
+        "top1_accuracy": 0.5,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_precision": null,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "si",
+            "file": "si_commons_002.jpg",
+            "top1": "si",
+            "top1_prob": 0.1059,
+            "top2": "ni",
+            "top2_prob": 0.0458,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_009.jpg",
+            "top1": "tt",
+            "top1_prob": 0.3105,
+            "top2": "ba",
+            "top2_prob": 0.1197,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_003.jpg",
+            "top1": "sk",
+            "top1_prob": 0.242,
+            "top2": "bg",
+            "top2_prob": 0.22,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_004.jpg",
+            "top1": "ve",
+            "top1_prob": 0.0864,
+            "top2": "eg",
+            "top2_prob": 0.0862,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      }
+    },
+    "target_countries": {
+      "au": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "ca": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ci": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "de": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "fr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "id": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "ie": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "in": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "jp": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 2,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lu": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "mc": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "nl": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ru": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "si": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "sk": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      }
+    },
+    "per_class": {
+      "ad": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ae": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "af": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ag": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "al": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "am": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ao": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ar": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "at": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "au": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "az": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ba": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bd": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "be": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bf": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "bh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "bi": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bj": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bo": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "br": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bs": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "by": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ca": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cd": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cf": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "ch": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ci": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "cl": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "co": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cu": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cv": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "cy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "de": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dj": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "do": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "ec": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 2,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "ee": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "eg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "er": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "es": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "et": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fi": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "fj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "fr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ga": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ge": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gq": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hn": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "hr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ht": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hu": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "id": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "ie": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "il": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "in": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "iq": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ir": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "is": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "it": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "jm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jo": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "jp": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 2,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "ke": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ki": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "km": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kp": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "la": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lc": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "li": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "lk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ls": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lu": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "lv": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ly": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ma": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mc": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "md": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "me": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "mh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "mk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ml": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "mm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "mt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mx": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "my": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "mz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "na": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ne": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ng": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ni": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nl": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "no": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "np": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "nr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "om": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pa": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pe": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ph": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pl": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ps": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "py": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "qa": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "rs": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ru": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "rw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sa": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sb": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "se": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "si": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "sk": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "sl": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "so": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ss": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "st": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sy": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "th": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tj": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "to": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ua": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ug": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "uy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "uz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "va": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ve": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "vn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "vu": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ws": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ye": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "za": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "zm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "zw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      }
+    },
+    "mean_inference_ms": 234.63,
+    "p95_inference_ms": 303.54
+  },
+  "validation": {
+    "split": "validation",
+    "total": 217,
+    "top1_correct": 88,
+    "top1_accuracy": 0.4055,
+    "top3_correct": 106,
+    "top3_accuracy": 0.4885,
+    "macro_f1_present_classes": 0.3646,
+    "accepted_count": 97,
+    "acceptance_rate": 0.447,
+    "accepted_correct": 78,
+    "accepted_precision": 0.8041,
+    "false_acceptances": 19,
+    "rejected_count": 120,
+    "rejection_coverage": 0.553,
+    "raw_error_rejection_rate": 0.8527,
+    "rejection_breakdown": {
+      "LOW_CLASSIFICATION_CONFIDENCE": 116,
+      "NON_FLAG_IMAGE": 2,
+      "SIMILAR_FLAG_AMBIGUITY": 2
+    },
+    "real_photo_subset": {
+      "total": 149,
+      "top1_correct": 49,
+      "top1_accuracy": 0.3289,
+      "accepted": 52,
+      "accepted_correct": 42,
+      "accepted_precision": 0.8077
+    },
+    "illustration_subset": {
+      "total": 68,
+      "top1_correct": 39,
+      "top1_accuracy": 0.5735
+    },
+    "similar_pairs": {
+      "us_vs_lr": {
+        "total": 2,
+        "top1_correct": 1,
+        "top1_accuracy": 0.5,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "lr",
+            "file": "lr_commons_004.png",
+            "top1": "fj",
+            "top1_prob": 0.1881,
+            "top2": "nr",
+            "top2_prob": 0.1515,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "us",
+            "file": "us_commons_005.jpg",
+            "top1": "us",
+            "top1_prob": 0.747,
+            "top2": "my",
+            "top2_prob": 0.0389,
+            "identified": true,
+            "predicted": "us",
+            "rejection_code": null
+          }
+        ]
+      },
+      "au_vs_nz": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "au",
+            "file": "au_commons_012.png",
+            "top1": "au",
+            "top1_prob": 0.7689,
+            "top2": "nz",
+            "top2_prob": 0.0848,
+            "identified": true,
+            "predicted": "au",
+            "rejection_code": null
+          },
+          {
+            "expected": "nz",
+            "file": "nz_commons_004.jpg",
+            "top1": "nz",
+            "top1_prob": 0.5411,
+            "top2": "kr",
+            "top2_prob": 0.2306,
+            "identified": true,
+            "predicted": "nz",
+            "rejection_code": null
+          }
+        ]
+      },
+      "id_vs_mc": {
+        "total": 4,
+        "top1_correct": 0,
+        "top1_accuracy": 0.0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "accepted_precision": 0.0,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "id",
+            "file": "id_commons_010.png",
+            "top1": "ki",
+            "top1_prob": 0.2789,
+            "top2": "gm",
+            "top2_prob": 0.1765,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "id",
+            "file": "id_commons_013.png",
+            "top1": "mc",
+            "top1_prob": 0.1614,
+            "top2": "ye",
+            "top2_prob": 0.1602,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "mc",
+            "file": "mc_commons_002.jpg",
+            "top1": "tl",
+            "top1_prob": 0.3754,
+            "top2": "ma",
+            "top2_prob": 0.1003,
+            "identified": true,
+            "predicted": "tl",
+            "rejection_code": null
+          },
+          {
+            "expected": "mc",
+            "file": "mc_commons_009.jpg",
+            "top1": "us",
+            "top1_prob": 0.1485,
+            "top2": "ge",
+            "top2_prob": 0.099,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "td_vs_ro": {
+        "total": 2,
+        "top1_correct": 0,
+        "top1_accuracy": 0.0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "accepted_precision": 0.0,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "ro",
+            "file": "ro_p2_205.jpg",
+            "top1": "il",
+            "top1_prob": 0.1132,
+            "top2": "af",
+            "top2_prob": 0.0781,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "td",
+            "file": "td_commons_002.jpg",
+            "top1": "ro",
+            "top1_prob": 0.6786,
+            "top2": "ml",
+            "top2_prob": 0.0986,
+            "identified": true,
+            "predicted": "ro",
+            "rejection_code": null
+          }
+        ]
+      },
+      "ie_vs_ci": {
+        "total": 4,
+        "top1_correct": 3,
+        "top1_accuracy": 0.75,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ci",
+            "file": "ci_commons_005.jpg",
+            "top1": "ci",
+            "top1_prob": 0.9913,
+            "top2": "au",
+            "top2_prob": 0.0018,
+            "identified": true,
+            "predicted": "ci",
+            "rejection_code": null
+          },
+          {
+            "expected": "ci",
+            "file": "ci_commons_008.jpg",
+            "top1": "ci",
+            "top1_prob": 0.9945,
+            "top2": "it",
+            "top2_prob": 0.0009,
+            "identified": true,
+            "predicted": "ci",
+            "rejection_code": null
+          },
+          {
+            "expected": "ie",
+            "file": "ie_commons_003.jpg",
+            "top1": "ie",
+            "top1_prob": 0.0678,
+            "top2": "pt",
+            "top2_prob": 0.0548,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "ie",
+            "file": "ie_commons_005.jpg",
+            "top1": "na",
+            "top1_prob": 0.1505,
+            "top2": "tm",
+            "top2_prob": 0.0472,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "nl_vs_lu": {
+        "total": 3,
+        "top1_correct": 1,
+        "top1_accuracy": 0.3333,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "lu",
+            "file": "lu_commons_004.jpg",
+            "top1": "de",
+            "top1_prob": 0.1851,
+            "top2": "ci",
+            "top2_prob": 0.0805,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "lu",
+            "file": "lu_commons_009.png",
+            "top1": "nl",
+            "top1_prob": 0.1153,
+            "top2": "no",
+            "top2_prob": 0.0841,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "nl",
+            "file": "nl_commons_011.jpg",
+            "top1": "nl",
+            "top1_prob": 0.4552,
+            "top2": "th",
+            "top2_prob": 0.0768,
+            "identified": true,
+            "predicted": "nl",
+            "rejection_code": null
+          }
+        ]
+      },
+      "ru_vs_sk": {
+        "total": 4,
+        "top1_correct": 1,
+        "top1_accuracy": 0.25,
+        "accepted": 3,
+        "accepted_correct": 1,
+        "accepted_precision": 0.3333,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru_commons_002.jpg",
+            "top1": "pl",
+            "top1_prob": 0.5403,
+            "top2": "ru",
+            "top2_prob": 0.4004,
+            "identified": true,
+            "predicted": "pl",
+            "rejection_code": null
+          },
+          {
+            "expected": "ru",
+            "file": "ru_commons_009.png",
+            "top1": "kp",
+            "top1_prob": 0.3579,
+            "top2": "sz",
+            "top2_prob": 0.0755,
+            "identified": true,
+            "predicted": "kp",
+            "rejection_code": null
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_002.jpg",
+            "top1": "sk",
+            "top1_prob": 0.8774,
+            "top2": "cl",
+            "top2_prob": 0.0533,
+            "identified": true,
+            "predicted": "sk",
+            "rejection_code": null
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_007.jpg",
+            "top1": "pl",
+            "top1_prob": 0.1003,
+            "top2": "ir",
+            "top2_prob": 0.06,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      },
+      "ru_vs_si": {
+        "total": 4,
+        "top1_correct": 1,
+        "top1_accuracy": 0.25,
+        "accepted": 3,
+        "accepted_correct": 1,
+        "accepted_precision": 0.3333,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru_commons_002.jpg",
+            "top1": "pl",
+            "top1_prob": 0.5403,
+            "top2": "ru",
+            "top2_prob": 0.4004,
+            "identified": true,
+            "predicted": "pl",
+            "rejection_code": null
+          },
+          {
+            "expected": "ru",
+            "file": "ru_commons_009.png",
+            "top1": "kp",
+            "top1_prob": 0.3579,
+            "top2": "sz",
+            "top2_prob": 0.0755,
+            "identified": true,
+            "predicted": "kp",
+            "rejection_code": null
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_006.jpg",
+            "top1": "lu",
+            "top1_prob": 0.2203,
+            "top2": "am",
+            "top2_prob": 0.0979,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_011.png",
+            "top1": "si",
+            "top1_prob": 0.9737,
+            "top2": "uz",
+            "top2_prob": 0.0029,
+            "identified": true,
+            "predicted": "si",
+            "rejection_code": null
+          }
+        ]
+      },
+      "sk_vs_si": {
+        "total": 4,
+        "top1_correct": 2,
+        "top1_accuracy": 0.5,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "si",
+            "file": "si_commons_006.jpg",
+            "top1": "lu",
+            "top1_prob": 0.2203,
+            "top2": "am",
+            "top2_prob": 0.0979,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          },
+          {
+            "expected": "si",
+            "file": "si_commons_011.png",
+            "top1": "si",
+            "top1_prob": 0.9737,
+            "top2": "uz",
+            "top2_prob": 0.0029,
+            "identified": true,
+            "predicted": "si",
+            "rejection_code": null
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_002.jpg",
+            "top1": "sk",
+            "top1_prob": 0.8774,
+            "top2": "cl",
+            "top2_prob": 0.0533,
+            "identified": true,
+            "predicted": "sk",
+            "rejection_code": null
+          },
+          {
+            "expected": "sk",
+            "file": "sk_commons_007.jpg",
+            "top1": "pl",
+            "top1_prob": 0.1003,
+            "top2": "ir",
+            "top2_prob": 0.06,
+            "identified": false,
+            "predicted": null,
+            "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE"
+          }
+        ]
+      }
+    },
+    "target_countries": {
+      "au": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ca": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ci": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "de": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "fr": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "id": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ie": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "in": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jp": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lu": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "mc": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "nl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ru": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 2,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "si": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "sk": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      }
+    },
+    "per_class": {
+      "ad": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ae": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "af": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ag": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "al": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "am": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ao": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ar": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "at": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "au": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "az": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ba": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bb": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "be": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bf": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bi": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bj": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bo": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "br": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bs": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "by": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "bz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ca": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "cd": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cf": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ch": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ci": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "cl": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "co": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "cr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "cu": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "cv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "de": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "dj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "dk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "do": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "dz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ec": {
+        "total": 2,
+        "top1_correct": 2,
+        "top3_correct": 2,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "rejected": 0
+      },
+      "ee": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "eg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "er": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "es": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "et": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fi": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "fj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "fr": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ga": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gd": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ge": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gq": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "gt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hn": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "hr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ht": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "id": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ie": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "il": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "in": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "iq": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ir": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "is": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 2,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "it": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "jm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jo": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jp": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "ke": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "ki": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "km": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kp": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "kz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "la": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lb": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "li": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ls": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "lu": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "lv": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ly": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ma": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mc": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "md": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "me": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mh": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "mk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ml": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mu": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mv": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "mw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mx": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "my": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "mz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "na": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ne": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ng": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ni": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "nl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "no": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "np": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "nr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "om": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pa": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pe": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ph": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pk": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pl": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ps": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "pw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "py": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "qa": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "rs": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ru": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 2,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "rw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sa": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "sb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sc": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "se": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sg": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "si": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "sk": {
+        "total": 2,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 1
+      },
+      "sl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "sn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "so": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ss": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "st": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sv": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "sy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "tg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "th": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tl": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tm": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tn": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "to": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "tr": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tt": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "tv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tz": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ua": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ug": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "uy": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "uz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "va": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vc": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ve": {
+        "total": 2,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 2
+      },
+      "vn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ws": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "ye": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "za": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "zm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "zw": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      }
+    },
+    "mean_inference_ms": 233.96,
+    "p95_inference_ms": 369.94
+  },
+  "official_static": {
+    "split": "official_static",
+    "total": 195,
+    "top1_correct": 194,
+    "top1_accuracy": 0.9949,
+    "top3_correct": 195,
+    "top3_accuracy": 1.0,
+    "macro_f1_present_classes": 0.9932,
+    "accepted_count": 194,
+    "acceptance_rate": 0.9949,
+    "accepted_correct": 193,
+    "accepted_precision": 0.9948,
+    "false_acceptances": 1,
+    "rejected_count": 1,
+    "rejection_coverage": 0.0051,
+    "raw_error_rejection_rate": 0.0,
+    "rejection_breakdown": {
+      "SIMILAR_FLAG_AMBIGUITY": 1
+    },
+    "real_photo_subset": {
+      "total": 0,
+      "top1_correct": 0,
+      "top1_accuracy": null,
+      "accepted": 0,
+      "accepted_correct": 0,
+      "accepted_precision": null
+    },
+    "illustration_subset": {
+      "total": 195,
+      "top1_correct": 194,
+      "top1_accuracy": 0.9949
+    },
+    "similar_pairs": {
+      "us_vs_lr": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "lr",
+            "file": "lr.png",
+            "top1": "lr",
+            "top1_prob": 0.9874,
+            "top2": "vu",
+            "top2_prob": 0.0018,
+            "identified": true,
+            "predicted": "lr",
+            "rejection_code": null
+          },
+          {
+            "expected": "us",
+            "file": "us.png",
+            "top1": "us",
+            "top1_prob": 0.9754,
+            "top2": "lr",
+            "top2_prob": 0.0093,
+            "identified": true,
+            "predicted": "us",
+            "rejection_code": null
+          }
+        ]
+      },
+      "au_vs_nz": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "au",
+            "file": "au.png",
+            "top1": "au",
+            "top1_prob": 0.9652,
+            "top2": "nz",
+            "top2_prob": 0.0183,
+            "identified": true,
+            "predicted": "au",
+            "rejection_code": null
+          },
+          {
+            "expected": "nz",
+            "file": "nz.png",
+            "top1": "nz",
+            "top1_prob": 0.9909,
+            "top2": "au",
+            "top2_prob": 0.0014,
+            "identified": true,
+            "predicted": "nz",
+            "rejection_code": null
+          }
+        ]
+      },
+      "id_vs_mc": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "id",
+            "file": "id.png",
+            "top1": "id",
+            "top1_prob": 0.8896,
+            "top2": "mc",
+            "top2_prob": 0.0444,
+            "identified": true,
+            "predicted": "id",
+            "rejection_code": null
+          },
+          {
+            "expected": "mc",
+            "file": "mc.png",
+            "top1": "mc",
+            "top1_prob": 0.7316,
+            "top2": "id",
+            "top2_prob": 0.2147,
+            "identified": true,
+            "predicted": "mc",
+            "rejection_code": null
+          }
+        ]
+      },
+      "td_vs_ro": {
+        "total": 2,
+        "top1_correct": 1,
+        "top1_accuracy": 0.5,
+        "accepted": 2,
+        "accepted_correct": 1,
+        "accepted_precision": 0.5,
+        "pair_swap_count": 1,
+        "items": [
+          {
+            "expected": "td",
+            "file": "td.png",
+            "top1": "ro",
+            "top1_prob": 0.4975,
+            "top2": "td",
+            "top2_prob": 0.2834,
+            "identified": true,
+            "predicted": "ro",
+            "rejection_code": null
+          },
+          {
+            "expected": "ro",
+            "file": "ro.png",
+            "top1": "ro",
+            "top1_prob": 0.4923,
+            "top2": "td",
+            "top2_prob": 0.2925,
+            "identified": true,
+            "predicted": "ro",
+            "rejection_code": null
+          }
+        ]
+      },
+      "ie_vs_ci": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ci",
+            "file": "ci.png",
+            "top1": "ci",
+            "top1_prob": 0.8997,
+            "top2": "td",
+            "top2_prob": 0.0161,
+            "identified": true,
+            "predicted": "ci",
+            "rejection_code": null
+          },
+          {
+            "expected": "ie",
+            "file": "ie.png",
+            "top1": "ie",
+            "top1_prob": 0.9392,
+            "top2": "ng",
+            "top2_prob": 0.0234,
+            "identified": true,
+            "predicted": "ie",
+            "rejection_code": null
+          }
+        ]
+      },
+      "nl_vs_lu": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "lu",
+            "file": "lu.png",
+            "top1": "lu",
+            "top1_prob": 0.4111,
+            "top2": "nl",
+            "top2_prob": 0.0988,
+            "identified": true,
+            "predicted": "lu",
+            "rejection_code": null
+          },
+          {
+            "expected": "nl",
+            "file": "nl.png",
+            "top1": "nl",
+            "top1_prob": 0.6575,
+            "top2": "lu",
+            "top2_prob": 0.0933,
+            "identified": true,
+            "predicted": "nl",
+            "rejection_code": null
+          }
+        ]
+      },
+      "ru_vs_sk": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru.png",
+            "top1": "ru",
+            "top1_prob": 0.8796,
+            "top2": "pl",
+            "top2_prob": 0.054,
+            "identified": true,
+            "predicted": "ru",
+            "rejection_code": null
+          },
+          {
+            "expected": "sk",
+            "file": "sk.png",
+            "top1": "sk",
+            "top1_prob": 0.9875,
+            "top2": "pl",
+            "top2_prob": 0.0049,
+            "identified": true,
+            "predicted": "sk",
+            "rejection_code": null
+          }
+        ]
+      },
+      "ru_vs_si": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "ru",
+            "file": "ru.png",
+            "top1": "ru",
+            "top1_prob": 0.8796,
+            "top2": "pl",
+            "top2_prob": 0.054,
+            "identified": true,
+            "predicted": "ru",
+            "rejection_code": null
+          },
+          {
+            "expected": "si",
+            "file": "si.png",
+            "top1": "si",
+            "top1_prob": 0.9955,
+            "top2": "ru",
+            "top2_prob": 0.0008,
+            "identified": true,
+            "predicted": "si",
+            "rejection_code": null
+          }
+        ]
+      },
+      "sk_vs_si": {
+        "total": 2,
+        "top1_correct": 2,
+        "top1_accuracy": 1.0,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_precision": 1.0,
+        "pair_swap_count": 0,
+        "items": [
+          {
+            "expected": "sk",
+            "file": "sk.png",
+            "top1": "sk",
+            "top1_prob": 0.9875,
+            "top2": "pl",
+            "top2_prob": 0.0049,
+            "identified": true,
+            "predicted": "sk",
+            "rejection_code": null
+          },
+          {
+            "expected": "si",
+            "file": "si.png",
+            "top1": "si",
+            "top1_prob": 0.9955,
+            "top2": "ru",
+            "top2_prob": 0.0008,
+            "identified": true,
+            "predicted": "si",
+            "rejection_code": null
+          }
+        ]
+      }
+    },
+    "target_countries": {
+      "au": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ca": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ci": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "de": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "id": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ie": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "in": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jp": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ru": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "si": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      }
+    },
+    "per_class": {
+      "af": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "al": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "dz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ad": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ao": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ag": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ar": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "am": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "au": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "at": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "az": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bs": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "by": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "be": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bo": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ba": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "br": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bf": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "bi": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ca": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cf": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "td": {
+        "total": 1,
+        "top1_correct": 0,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "rejected": 0
+      },
+      "cl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "co": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "km": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ci": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "cz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "dk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "dj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "dm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "do": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ec": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "eg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gq": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "er": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ee": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "et": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fi": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ga": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ge": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "de": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "rejected": 1
+      },
+      "gy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ht": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "va": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "hu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "is": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "in": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "id": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ir": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "iq": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ie": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "il": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "it": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jp": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "jo": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ke": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ki": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kp": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "la": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ls": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ly": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "li": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "my": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ml": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mh": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mx": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "fm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "md": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "me": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ma": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "na": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "np": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "nz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ni": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ne": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ng": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "mk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "no": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "om": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ps": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pa": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "py": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pe": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ph": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "pt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "qa": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ro": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ru": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "rw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "kn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ws": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "st": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sa": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "rs": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sc": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "si": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "so": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "za": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ss": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "es": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "lk": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sd": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "se": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ch": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "sy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tj": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "th": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tl": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tg": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "to": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tt": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tr": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "tv": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ug": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ua": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ae": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "gb": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "us": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "uy": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "uz": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vu": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ve": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "vn": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "ye": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "zm": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      },
+      "zw": {
+        "total": 1,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "rejected": 0
+      }
+    },
+    "mean_inference_ms": 189.11,
+    "p95_inference_ms": 218.43
+  },
+  "non_flag": {
+    "total": 230,
+    "rejected": 229,
+    "false_acceptances": 1,
+    "rejection_rate": 0.9957,
+    "rejection_breakdown": {
+      "NON_FLAG_IMAGE": 221,
+      "LOW_CLASSIFICATION_CONFIDENCE": 5,
+      "PARTIAL_FLAG": 3
+    }
+  }
+}

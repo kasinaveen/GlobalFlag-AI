@@ -1,0 +1,344 @@
+{
+  "backend": "keras",
+  "model_path": "D:\\Flag detection\\GlobalFlagAI\\model\\flag_model.keras",
+  "num_classes": 195,
+  "test_samples": 221,
+  "metrics": {
+    "overall_accuracy": 0.4706,
+    "top3_accuracy": 0.5701,
+    "macro_precision": 0.4033,
+    "macro_recall": 0.4795,
+    "macro_f1": 0.4194,
+    "weighted_precision": 0.409,
+    "weighted_recall": 0.4706,
+    "weighted_f1": 0.4179
+  },
+  "prediction_status_distribution": {
+    "confident": 82,
+    "uncertain": 30,
+    "unidentifiable": 109
+  },
+  "calibration": {
+    "expected_calibration_error_ece": 0.0867,
+    "mean_top1_confidence": 0.488,
+    "bins": [
+      {
+        "bin": "[0.0, 0.1]",
+        "count": 14,
+        "avg_confidence": 0.0814,
+        "empirical_accuracy": 0.0,
+        "gap": 0.0814
+      },
+      {
+        "bin": "[0.1, 0.2]",
+        "count": 49,
+        "avg_confidence": 0.1491,
+        "empirical_accuracy": 0.2245,
+        "gap": 0.0754
+      },
+      {
+        "bin": "[0.2, 0.3]",
+        "count": 40,
+        "avg_confidence": 0.2447,
+        "empirical_accuracy": 0.125,
+        "gap": 0.1197
+      },
+      {
+        "bin": "[0.3, 0.4]",
+        "count": 12,
+        "avg_confidence": 0.3513,
+        "empirical_accuracy": 0.1667,
+        "gap": 0.1846
+      },
+      {
+        "bin": "[0.4, 0.5]",
+        "count": 14,
+        "avg_confidence": 0.445,
+        "empirical_accuracy": 0.5714,
+        "gap": 0.1264
+      },
+      {
+        "bin": "[0.5, 0.6]",
+        "count": 5,
+        "avg_confidence": 0.5406,
+        "empirical_accuracy": 0.6,
+        "gap": 0.0594
+      },
+      {
+        "bin": "[0.6, 0.7]",
+        "count": 12,
+        "avg_confidence": 0.6535,
+        "empirical_accuracy": 0.4167,
+        "gap": 0.2369
+      },
+      {
+        "bin": "[0.7, 0.8]",
+        "count": 13,
+        "avg_confidence": 0.7556,
+        "empirical_accuracy": 0.7692,
+        "gap": 0.0136
+      },
+      {
+        "bin": "[0.8, 0.9]",
+        "count": 12,
+        "avg_confidence": 0.8571,
+        "empirical_accuracy": 1.0,
+        "gap": 0.1429
+      },
+      {
+        "bin": "[0.9, 1.0]",
+        "count": 50,
+        "avg_confidence": 0.9704,
+        "empirical_accuracy": 0.96,
+        "gap": 0.0104
+      }
+    ],
+    "note": "Softmax probabilities are not guarantees of real-world correctness."
+  },
+  "similar_flags_summary": {
+    "overall_similar_accuracy": 0.4487,
+    "mutual_confusions": 2,
+    "report_file": "reports/similar_flags_report.json"
+  },
+  "top_confused_pairs": [
+    {
+      "true_country": "Andorra",
+      "true_code": "ad",
+      "predicted_country": "Mali",
+      "predicted_code": "ml",
+      "count": 1
+    },
+    {
+      "true_country": "Andorra",
+      "true_code": "ad",
+      "predicted_country": "Romania",
+      "predicted_code": "ro",
+      "count": 1
+    },
+    {
+      "true_country": "United Arab Emirates",
+      "true_code": "ae",
+      "predicted_country": "Croatia",
+      "predicted_code": "hr",
+      "count": 1
+    },
+    {
+      "true_country": "Afghanistan",
+      "true_code": "af",
+      "predicted_country": "Palestine",
+      "predicted_code": "ps",
+      "count": 1
+    },
+    {
+      "true_country": "Albania",
+      "true_code": "al",
+      "predicted_country": "United Kingdom",
+      "predicted_code": "gb",
+      "count": 1
+    },
+    {
+      "true_country": "Armenia",
+      "true_code": "am",
+      "predicted_country": "Belarus",
+      "predicted_code": "by",
+      "count": 1
+    },
+    {
+      "true_country": "Angola",
+      "true_code": "ao",
+      "predicted_country": "Slovakia",
+      "predicted_code": "sk",
+      "count": 1
+    },
+    {
+      "true_country": "Australia",
+      "true_code": "au",
+      "predicted_country": "South Korea",
+      "predicted_code": "kr",
+      "count": 1
+    },
+    {
+      "true_country": "Azerbaijan",
+      "true_code": "az",
+      "predicted_country": "Latvia",
+      "predicted_code": "lv",
+      "count": 1
+    },
+    {
+      "true_country": "Bosnia and Herzegovina",
+      "true_code": "ba",
+      "predicted_country": "Rwanda",
+      "predicted_code": "rw",
+      "count": 1
+    },
+    {
+      "true_country": "Belgium",
+      "true_code": "be",
+      "predicted_country": "Benin",
+      "predicted_code": "bj",
+      "count": 1
+    },
+    {
+      "true_country": "Bulgaria",
+      "true_code": "bg",
+      "predicted_country": "Cabo Verde",
+      "predicted_code": "cv",
+      "count": 1
+    },
+    {
+      "true_country": "Bahrain",
+      "true_code": "bh",
+      "predicted_country": "Qatar",
+      "predicted_code": "qa",
+      "count": 1
+    },
+    {
+      "true_country": "Benin",
+      "true_code": "bj",
+      "predicted_country": "China",
+      "predicted_code": "cn",
+      "count": 1
+    },
+    {
+      "true_country": "Brunei",
+      "true_code": "bn",
+      "predicted_country": "Rwanda",
+      "predicted_code": "rw",
+      "count": 1
+    },
+    {
+      "true_country": "Bolivia",
+      "true_code": "bo",
+      "predicted_country": "Mauritius",
+      "predicted_code": "mu",
+      "count": 1
+    },
+    {
+      "true_country": "Bhutan",
+      "true_code": "bt",
+      "predicted_country": "Ecuador",
+      "predicted_code": "ec",
+      "count": 1
+    },
+    {
+      "true_country": "Botswana",
+      "true_code": "bw",
+      "predicted_country": "Democratic Republic of the Congo",
+      "predicted_code": "cd",
+      "count": 1
+    },
+    {
+      "true_country": "Belarus",
+      "true_code": "by",
+      "predicted_country": "Tajikistan",
+      "predicted_code": "tj",
+      "count": 1
+    },
+    {
+      "true_country": "Belize",
+      "true_code": "bz",
+      "predicted_country": "Thailand",
+      "predicted_code": "th",
+      "count": 1
+    },
+    {
+      "true_country": "Canada",
+      "true_code": "ca",
+      "predicted_country": "Argentina",
+      "predicted_code": "ar",
+      "count": 1
+    },
+    {
+      "true_country": "Democratic Republic of the Congo",
+      "true_code": "cd",
+      "predicted_country": "Vietnam",
+      "predicted_code": "vn",
+      "count": 1
+    },
+    {
+      "true_country": "Central African Republic",
+      "true_code": "cf",
+      "predicted_country": "Nigeria",
+      "predicted_code": "ng",
+      "count": 1
+    },
+    {
+      "true_country": "Côte d'Ivoire",
+      "true_code": "ci",
+      "predicted_country": "Israel",
+      "predicted_code": "il",
+      "count": 1
+    },
+    {
+      "true_country": "Chile",
+      "true_code": "cl",
+      "predicted_country": "Trinidad and Tobago",
+      "predicted_code": "tt",
+      "count": 1
+    },
+    {
+      "true_country": "Cameroon",
+      "true_code": "cm",
+      "predicted_country": "Ukraine",
+      "predicted_code": "ua",
+      "count": 1
+    },
+    {
+      "true_country": "China",
+      "true_code": "cn",
+      "predicted_country": "Pakistan",
+      "predicted_code": "pk",
+      "count": 1
+    },
+    {
+      "true_country": "Colombia",
+      "true_code": "co",
+      "predicted_country": "Panama",
+      "predicted_code": "pa",
+      "count": 1
+    },
+    {
+      "true_country": "Colombia",
+      "true_code": "co",
+      "predicted_country": "Thailand",
+      "predicted_code": "th",
+      "count": 1
+    },
+    {
+      "true_country": "Cuba",
+      "true_code": "cu",
+      "predicted_country": "Cameroon",
+      "predicted_code": "cm",
+      "count": 1
+    }
+  ],
+  "stress_and_ood_tests": {
+    "samples_tested": 80,
+    "low_resolution_48px_accuracy": 0.35,
+    "rotated_15deg_accuracy": 0.4375,
+    "partially_occluded_accuracy": 0.425,
+    "ood_non_flag_checks": [
+      {
+        "input": "random_noise",
+        "status": "non_flag",
+        "identified": false,
+        "top1_confidence_percent": 0.0,
+        "message": "This image does not appear to contain a recognizable national flag. Please upload a valid flag image."
+      },
+      {
+        "input": "solid_gray",
+        "status": "non_flag",
+        "identified": false,
+        "top1_confidence_percent": 0.0,
+        "message": "This image does not appear to contain a recognizable national flag. Please upload a valid flag image."
+      },
+      {
+        "input": "gradient",
+        "status": "non_flag",
+        "identified": false,
+        "top1_confidence_percent": 0.0,
+        "message": "This image does not appear to contain a recognizable national flag. Please upload a valid flag image."
+      }
+    ]
+  }
+}

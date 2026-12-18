@@ -1,0 +1,951 @@
+{
+  "raw_total_images": 1895,
+  "raw_corrupted_images": 0,
+  "removed_polluted_or_duplicate_count": 195,
+  "newly_downloaded_clean_count": 111,
+  "curated_total_images": 1811,
+  "curated_countries": 195,
+  "min_images_per_country": 3,
+  "mean_images_per_country": 9.29,
+  "max_images_per_country": 14,
+  "weak_classes_under_5_count": 2,
+  "weak_classes_under_5": [
+    {
+      "code": "cf",
+      "name": "Central African Republic",
+      "folder": "cf_central_african_republic",
+      "count": 4
+    },
+    {
+      "code": "td",
+      "name": "Chad",
+      "folder": "td_chad",
+      "count": 3
+    }
+  ],
+  "removed_breakdown": {
+    "cross_class_exact_duplicate": 90,
+    "within_class_duplicate": 0,
+    "wrong_country_or_multi": 20,
+    "non_national_or_excluded": 85
+  },
+  "removed_samples": [
+    {
+      "folder": "af_afghanistan",
+      "filename": "af_commons_003.jpg",
+      "reason": "excluded_keyword:protest",
+      "title": "File:Flag of Afghanistan (variant used in protests).jpg"
+    },
+    {
+      "folder": "al_albania",
+      "filename": "al_commons_006.jpg",
+      "reason": "excluded_keyword:century",
+      "title": "File:Flag of Albania 15th century.JPG"
+    },
+    {
+      "folder": "dz_algeria",
+      "filename": "dz_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag hosting Jalsa Salana UK 2009.jpg"
+    },
+    {
+      "folder": "dz_algeria",
+      "filename": "dz_commons_007.jpg",
+      "reason": "wrong_country:it_italy",
+      "title": "File:Flag of Italy - DPLA - 2bb59e9e57451feaffab4a7a6f622adc.jpg"
+    },
+    {
+      "folder": "dz_algeria",
+      "filename": "dz_commons_010.png",
+      "reason": "excluded_keyword:century",
+      "title": "File:Flag of Algeria (18th century).png"
+    },
+    {
+      "folder": "ao_angola",
+      "filename": "ao_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Multiple national flags, 30 June 2011.jpg"
+    },
+    {
+      "folder": "ao_angola",
+      "filename": "ao_commons_004.png",
+      "reason": "excluded_keyword:proposal",
+      "title": "File:Flag of Angola (2003 proposal).svg"
+    },
+    {
+      "folder": "ao_angola",
+      "filename": "ao_commons_006.png",
+      "reason": "excluded_keyword:police",
+      "title": "File:Flag of the Angola National Police.png"
+    },
+    {
+      "folder": "ag_antigua_and_barbuda",
+      "filename": "ag_commons_006.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:View of flags on the roof of Greenwich Market - geograph.org.uk - 5522371.jpg"
+    },
+    {
+      "folder": "ag_antigua_and_barbuda",
+      "filename": "ag_commons_007.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:View of flags on the roof of Greenwich Market ^2 - geograph.org.uk - 5523219.jpg"
+    },
+    {
+      "folder": "au_australia",
+      "filename": "au_commons_010.png",
+      "reason": "excluded_keyword:federation flag",
+      "title": "File:Australian Federation Flag (Variant based on a pro-Fed Ribbon).png"
+    },
+    {
+      "folder": "au_australia",
+      "filename": "au_commons_013.png",
+      "reason": "excluded_keyword:proposal",
+      "title": "File:Flag of Australia (Plasamas Proposal).png"
+    },
+    {
+      "folder": "au_australia",
+      "filename": "au_commons_014.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Australia 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_004.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 01.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_005.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 02.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_006.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 08.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_007.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 10.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_008.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 13.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_009.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 15.jpg"
+    },
+    {
+      "folder": "az_azerbaijan",
+      "filename": "az_commons_010.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Ilham Aliyev has raised the flag of Azerbaijan in the center of the city of Lachin 19.jpg"
+    },
+    {
+      "folder": "bh_bahrain",
+      "filename": "bh_commons_005.jpg",
+      "reason": "wrong_country:kw_kuwait",
+      "title": "File:Marco Rubio participates in a flag-raising ceremony at Embassy Kuwait City in Kuwait, June 24, 2026 - 10.jpg"
+    },
+    {
+      "folder": "bh_bahrain",
+      "filename": "bh_commons_006.jpg",
+      "reason": "wrong_country:kw_kuwait",
+      "title": "File:Marco Rubio participates in a flag-raising ceremony at Embassy Kuwait City in Kuwait, June 24, 2026 - 11.jpg"
+    },
+    {
+      "folder": "bh_bahrain",
+      "filename": "bh_commons_011.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Bahrain 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "bb_barbados",
+      "filename": "bb_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Aula Magna UMC con banderas.jpg"
+    },
+    {
+      "folder": "bb_barbados",
+      "filename": "bb_commons_010.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Barbados 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "bz_belize",
+      "filename": "bz_commons_008.png",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Flag of Belize City.png"
+    },
+    {
+      "folder": "bj_benin",
+      "filename": "bj_commons_010.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Yoruba Oduduwa People Ethnic Flag Vector.svg"
+    },
+    {
+      "folder": "bo_bolivia",
+      "filename": "bo_commons_007.jpg",
+      "reason": "excluded_keyword:flags of ",
+      "title": "File:Flags of Bolivia.jpg"
+    },
+    {
+      "folder": "bw_botswana",
+      "filename": "bw_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag Day - geograph.org.uk - 3084028.jpg"
+    },
+    {
+      "folder": "bw_botswana",
+      "filename": "bw_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Multiple national flags, 30 June 2011.jpg"
+    },
+    {
+      "folder": "bw_botswana",
+      "filename": "bw_commons_006.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Stamp of Albania - 2012 - Colnect 376209 - Flags United Nations Headquarters.jpeg"
+    },
+    {
+      "folder": "br_brazil",
+      "filename": "br_commons_008.jpg",
+      "reason": "excluded_keyword:protest",
+      "title": "File:Protesters carrying the national flag of Brazil.jpg"
+    },
+    {
+      "folder": "bg_bulgaria",
+      "filename": "bg_commons_002.jpg",
+      "reason": "wrong_country:ar_argentina",
+      "title": "File:Argentina-Flag-Memorial-Lithuania.jpg"
+    },
+    {
+      "folder": "bg_bulgaria",
+      "filename": "bg_commons_009.png",
+      "reason": "excluded_keyword:century",
+      "title": "File:Flag of Bulgaria in 14th century.png"
+    },
+    {
+      "folder": "bi_burundi",
+      "filename": "bi_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Above Regent Street - geograph.org.uk - 3083972.jpg"
+    },
+    {
+      "folder": "bi_burundi",
+      "filename": "bi_commons_009.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Burundi 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "cv_cabo_verde",
+      "filename": "cv_commons_006.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Above Regent Street - geograph.org.uk - 3083972.jpg"
+    },
+    {
+      "folder": "cv_cabo_verde",
+      "filename": "cv_commons_007.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Stamp of Albania - 2012 - Colnect 376209 - Flags United Nations Headquarters.jpeg"
+    },
+    {
+      "folder": "cv_cabo_verde",
+      "filename": "cv_commons_008.jpg",
+      "reason": "city_or_subnational_flag",
+      "title": "File:The flag of Cape Verde Islands in the city center.jpg"
+    },
+    {
+      "folder": "cv_cabo_verde",
+      "filename": "cv_commons_009.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Uganda Soccer Fan with the Uganda Flag.jpg"
+    },
+    {
+      "folder": "ca_canada",
+      "filename": "ca_commons_007.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Canada merged with the Flag of China (2-1).jpg"
+    },
+    {
+      "folder": "cf_central_african_republic",
+      "filename": "cf_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Azande.jpg"
+    },
+    {
+      "folder": "td_chad",
+      "filename": "td_commons_004.png",
+      "reason": "excluded_keyword:abéché",
+      "title": "File:Flag of Abéché, Chad.svg"
+    },
+    {
+      "folder": "cn_china",
+      "filename": "cn_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Canada merged with the Flag of China (2-1).jpg"
+    },
+    {
+      "folder": "km_comoros",
+      "filename": "km_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Above Regent Street - geograph.org.uk - 3083972.jpg"
+    },
+    {
+      "folder": "cg_republic_of_the_congo",
+      "filename": "cg_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:FAR Rabat v TP Mazembe - Flags 3.jpg"
+    },
+    {
+      "folder": "cg_republic_of_the_congo",
+      "filename": "cg_commons_004.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Democratic Republic of Congo 2020.png"
+    },
+    {
+      "folder": "cg_republic_of_the_congo",
+      "filename": "cg_commons_006.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Bakongo Flag.png"
+    },
+    {
+      "folder": "cg_republic_of_the_congo",
+      "filename": "cg_commons_007.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Bakongo flag.png"
+    },
+    {
+      "folder": "cd_democratic_republic_of_the_congo",
+      "filename": "cd_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:FAR Rabat v TP Mazembe - Flags 3.jpg"
+    },
+    {
+      "folder": "cd_democratic_republic_of_the_congo",
+      "filename": "cd_commons_003.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Democratic Republic of Congo 2020.png"
+    },
+    {
+      "folder": "cd_democratic_republic_of_the_congo",
+      "filename": "cd_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Azande.jpg"
+    },
+    {
+      "folder": "cd_democratic_republic_of_the_congo",
+      "filename": "cd_commons_008.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Bakongo Flag.png"
+    },
+    {
+      "folder": "cd_democratic_republic_of_the_congo",
+      "filename": "cd_commons_009.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Bakongo flag.png"
+    },
+    {
+      "folder": "cu_cuba",
+      "filename": "cu_commons_009.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Multiple national flags, 30 June 2011.jpg"
+    },
+    {
+      "folder": "cu_cuba",
+      "filename": "cu_commons_010.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Stripeflags.jpg"
+    },
+    {
+      "folder": "cz_czechia",
+      "filename": "cz_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Multiple national flags, 30 June 2011.jpg"
+    },
+    {
+      "folder": "cz_czechia",
+      "filename": "cz_commons_004.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Czechia 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "dj_djibouti",
+      "filename": "dj_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Multiple national flags, 30 June 2011.jpg"
+    },
+    {
+      "folder": "dj_djibouti",
+      "filename": "dj_commons_007.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Djibouti 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "dm_dominica",
+      "filename": "dm_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Aula Magna UMC con banderas.jpg"
+    },
+    {
+      "folder": "dm_dominica",
+      "filename": "dm_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:View of flags on the roof of Greenwich Market - geograph.org.uk - 5522371.jpg"
+    },
+    {
+      "folder": "do_dominican_republic",
+      "filename": "do_commons_003.png",
+      "reason": "excluded_keyword:army",
+      "title": "File:Army Flag of the Dominican Republic.svg"
+    },
+    {
+      "folder": "do_dominican_republic",
+      "filename": "do_commons_009.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flags in front of Kowa Nishi-Azabu Bldg. (Kowa No. 38 Bldg.).jpg"
+    },
+    {
+      "folder": "gq_equatorial_guinea",
+      "filename": "gq_commons_007.png",
+      "reason": "wrong_country:gn_guinea",
+      "title": "File:Equatorial-Guinea flag icon.png"
+    },
+    {
+      "folder": "sz_eswatini",
+      "filename": "sz_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flags on King Street - geograph.org.uk - 3082575.jpg"
+    },
+    {
+      "folder": "fr_france",
+      "filename": "fr_commons_006.png",
+      "reason": "excluded_keyword:moor's head",
+      "title": "File:Flag of France with a Moor's head in the center.svg"
+    },
+    {
+      "folder": "ga_gabon",
+      "filename": "ga_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag Panorama at the UN-NY Office.jpg"
+    },
+    {
+      "folder": "ga_gabon",
+      "filename": "ga_commons_006.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Stamp of Albania - 2012 - Colnect 376209 - Flags United Nations Headquarters.jpeg"
+    },
+    {
+      "folder": "ga_gabon",
+      "filename": "ga_commons_007.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Bakongo Flag.png"
+    },
+    {
+      "folder": "gm_gambia",
+      "filename": "gm_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag Panorama at the UN-NY Office.jpg"
+    },
+    {
+      "folder": "ge_georgia",
+      "filename": "ge_commons_010.jpg",
+      "reason": "excluded_keyword:stamp of",
+      "title": "File:Stamp of Georgia - 2005 - Colnect 292954 - Flag of Georgia.jpeg"
+    },
+    {
+      "folder": "de_germany",
+      "filename": "de_commons_002.jpg",
+      "reason": "wrong_country:fr_france",
+      "title": "File:Corseul-mairie-drapeaux-France-Allemagne-byRundvald.jpg"
+    },
+    {
+      "folder": "gh_ghana",
+      "filename": "gh_commons_010.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Spejdernes Lejr 2022 - Flag 05.jpg"
+    },
+    {
+      "folder": "gn_guinea",
+      "filename": "gn_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau (WFB 2000).jpg"
+    },
+    {
+      "folder": "gn_guinea",
+      "filename": "gn_commons_004.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau (16-9).png"
+    },
+    {
+      "folder": "gn_guinea",
+      "filename": "gn_commons_005.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "gn_guinea",
+      "filename": "gn_commons_007.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Military flag of Guinea-Bissau.png"
+    },
+    {
+      "folder": "gn_guinea",
+      "filename": "gn_commons_008.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Military flag of Guinea-Bissau.svg"
+    },
+    {
+      "folder": "gw_guinea_bissau",
+      "filename": "gw_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau (WFB 2000).jpg"
+    },
+    {
+      "folder": "gw_guinea_bissau",
+      "filename": "gw_commons_004.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau (16-9).png"
+    },
+    {
+      "folder": "gw_guinea_bissau",
+      "filename": "gw_commons_005.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Guinea-Bissau 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "gw_guinea_bissau",
+      "filename": "gw_commons_006.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Military flag of Guinea-Bissau.png"
+    },
+    {
+      "folder": "gw_guinea_bissau",
+      "filename": "gw_commons_007.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Military flag of Guinea-Bissau.svg"
+    },
+    {
+      "folder": "gy_guyana",
+      "filename": "gy_commons_010.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Guyana 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "hn_honduras",
+      "filename": "hn_commons_007.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flags in front of Kowa Nishi-Azabu Bldg. (Kowa No. 38 Bldg.).jpg"
+    },
+    {
+      "folder": "hu_hungary",
+      "filename": "hu_commons_008.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Spejdernes Lejr 2022 - Flag 05.jpg"
+    },
+    {
+      "folder": "hu_hungary",
+      "filename": "hu_commons_010.png",
+      "reason": "excluded_keyword:hybrid",
+      "title": "File:Hybrid flag of Austria-Hungary.png"
+    },
+    {
+      "folder": "in_india",
+      "filename": "in_commons_002.jpg",
+      "reason": "excluded_keyword:heart-shaped",
+      "title": "File:Banner with a heart-shaped flag of India 🇮🇳 on Republic Day 2024.jpg"
+    },
+    {
+      "folder": "in_india",
+      "filename": "in_commons_004.jpg",
+      "reason": "excluded_keyword:buses with",
+      "title": "File:Buses with flags at Dialogdag - India.JPG"
+    },
+    {
+      "folder": "id_indonesia",
+      "filename": "id_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Drapeau Malagasy.jpg"
+    },
+    {
+      "folder": "id_indonesia",
+      "filename": "id_commons_009.jpg",
+      "reason": "wrong_country:cn_china",
+      "title": "File:Variant flag of the People's Republic of China.jpg"
+    },
+    {
+      "folder": "ie_ireland",
+      "filename": "ie_commons_009.png",
+      "reason": "excluded_keyword:century",
+      "title": "File:Flag of Ireland (Fifth Century).png"
+    },
+    {
+      "folder": "ie_ireland",
+      "filename": "ie_commons_011.png",
+      "reason": "excluded_keyword:century",
+      "title": "File:Flag of Ireland 10th Century.png"
+    },
+    {
+      "folder": "ie_ireland",
+      "filename": "ie_commons_012.png",
+      "reason": "excluded_keyword:500 bc",
+      "title": "File:Flag of Ireland 500 BC.png"
+    },
+    {
+      "folder": "ie_ireland",
+      "filename": "ie_commons_013.png",
+      "reason": "excluded_keyword:defaced",
+      "title": "File:Flag of Ireland defaced.png"
+    },
+    {
+      "folder": "ie_ireland",
+      "filename": "ie_commons_014.png",
+      "reason": "excluded_keyword:rugby",
+      "title": "File:Flag of Ireland rugby.svg"
+    },
+    {
+      "folder": "jm_jamaica",
+      "filename": "jm_commons_010.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Jamaica 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "ke_kenya",
+      "filename": "ke_commons_008.png",
+      "reason": "excluded_keyword:japanese variant",
+      "title": "File:Flag of Kenya 2000s Japanese Variant.svg"
+    },
+    {
+      "folder": "ls_lesotho",
+      "filename": "ls_commons_006.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Over Regent Street - geograph.org.uk - 3080756.jpg"
+    },
+    {
+      "folder": "lr_liberia",
+      "filename": "lr_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Stripeflags.jpg"
+    },
+    {
+      "folder": "lr_liberia",
+      "filename": "lr_commons_007.png",
+      "reason": "excluded_keyword:23px",
+      "title": "File:Flag of Liberia 23px.svg"
+    },
+    {
+      "folder": "ly_libya",
+      "filename": "ly_commons_003.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Russia - Jean Vanier CSS, Toronto, Ontario, Canada.jpg"
+    },
+    {
+      "folder": "ly_libya",
+      "filename": "ly_commons_008.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flag of Israel (darker colors).png"
+    },
+    {
+      "folder": "lt_lithuania",
+      "filename": "lt_commons_008.jpg",
+      "reason": "excluded_keyword:historical",
+      "title": "File:Polish National Green Mountain School No. 36 students at the Lithuanian afforestation festival with the historical state flag of Lithuania Vytis (Waykimas).jpg"
+    },
+    {
+      "folder": "lu_luxembourg",
+      "filename": "lu_commons_010.png",
+      "reason": "city_or_subnational_flag",
+      "title": "File:Flag of Luxembourg (city).png"
+    },
+    {
+      "folder": "mg_madagascar",
+      "filename": "mg_commons_002.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Drapeau Malagasy.jpg"
+    },
+    {
+      "folder": "mt_malta",
+      "filename": "mt_commons_006.jpg",
+      "reason": "wrong_country:lb_lebanon",
+      "title": "File:Lebanon Flag in Rome.JPG"
+    },
+    {
+      "folder": "mt_malta",
+      "filename": "mt_commons_008.png",
+      "reason": "excluded_keyword:century",
+      "title": "File:19th Century Flag of Malta.svg"
+    },
+    {
+      "folder": "mh_marshall_islands",
+      "filename": "mh_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Over Regent Street - geograph.org.uk - 3080756.jpg"
+    },
+    {
+      "folder": "mh_marshall_islands",
+      "filename": "mh_commons_007.png",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:One Year Flag of Iraq.PNG"
+    },
+    {
+      "folder": "mr_mauritania",
+      "filename": "mr_commons_004.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:Flags of Saint Vincent and the Grenadines, Georgia and Mauritania in Astrakhan.jpg"
+    },
+    {
+      "folder": "mr_mauritania",
+      "filename": "mr_commons_005.jpg",
+      "reason": "cross_class_exact_duplicate",
+      "title": "File:National Flags Over Regent Street - geograph.org.uk - 3080756.jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_002.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL45765245).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_003.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043322).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_004.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043414).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_005.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043438).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_006.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043455).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_007.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043474).jpg"
+    },
+    {
+      "folder": "mx_mexico",
+      "filename": "mx_commons_008.jpg",
+      "reason": "wrong_country:il_israel",
+      "title": "File:A forest of national flags welcomed a delegation of US Senators who came to Israel (FL62043496).jpg"
+    }
+  ],
+  "per_country_counts": {
+    "ad_andorra": 11,
+    "ae_united_arab_emirates": 8,
+    "af_afghanistan": 9,
+    "ag_antigua_and_barbuda": 8,
+    "al_albania": 9,
+    "am_armenia": 10,
+    "ao_angola": 5,
+    "ar_argentina": 10,
+    "at_austria": 10,
+    "au_australia": 12,
+    "az_azerbaijan": 8,
+    "ba_bosnia_and_herzegovina": 10,
+    "bb_barbados": 8,
+    "bd_bangladesh": 10,
+    "be_belgium": 10,
+    "bf_burkina_faso": 9,
+    "bg_bulgaria": 8,
+    "bh_bahrain": 10,
+    "bi_burundi": 8,
+    "bj_benin": 9,
+    "bn_brunei": 8,
+    "bo_bolivia": 9,
+    "br_brazil": 9,
+    "bs_bahamas": 10,
+    "bt_bhutan": 10,
+    "bw_botswana": 8,
+    "by_belarus": 10,
+    "bz_belize": 8,
+    "ca_canada": 12,
+    "cd_democratic_republic_of_the_congo": 8,
+    "cf_central_african_republic": 4,
+    "cg_republic_of_the_congo": 6,
+    "ch_switzerland": 10,
+    "ci_cote_divoire": 12,
+    "cl_chile": 10,
+    "cm_cameroon": 10,
+    "cn_china": 9,
+    "co_colombia": 13,
+    "cr_costa_rica": 10,
+    "cu_cuba": 8,
+    "cv_cabo_verde": 8,
+    "cy_cyprus": 8,
+    "cz_czechia": 8,
+    "de_germany": 12,
+    "dj_djibouti": 5,
+    "dk_denmark": 10,
+    "dm_dominica": 8,
+    "do_dominican_republic": 8,
+    "dz_algeria": 8,
+    "ec_ecuador": 14,
+    "ee_estonia": 10,
+    "eg_egypt": 10,
+    "er_eritrea": 10,
+    "es_spain": 9,
+    "et_ethiopia": 10,
+    "fi_finland": 10,
+    "fj_fiji": 10,
+    "fm_micronesia": 8,
+    "fr_france": 12,
+    "ga_gabon": 6,
+    "gb_united_kingdom": 10,
+    "gd_grenada": 8,
+    "ge_georgia": 9,
+    "gh_ghana": 9,
+    "gm_gambia": 5,
+    "gn_guinea": 8,
+    "gq_equatorial_guinea": 8,
+    "gr_greece": 10,
+    "gt_guatemala": 9,
+    "gw_guinea_bissau": 7,
+    "gy_guyana": 9,
+    "hn_honduras": 13,
+    "hr_croatia": 10,
+    "ht_haiti": 9,
+    "hu_hungary": 8,
+    "id_indonesia": 12,
+    "ie_ireland": 12,
+    "il_israel": 10,
+    "in_india": 12,
+    "iq_iraq": 10,
+    "ir_iran": 10,
+    "is_iceland": 14,
+    "it_italy": 10,
+    "jm_jamaica": 9,
+    "jo_jordan": 10,
+    "jp_japan": 12,
+    "ke_kenya": 9,
+    "kg_kyrgyzstan": 10,
+    "kh_cambodia": 10,
+    "ki_kiribati": 7,
+    "km_comoros": 8,
+    "kn_saint_kitts_and_nevis": 5,
+    "kp_north_korea": 10,
+    "kr_south_korea": 10,
+    "kw_kuwait": 10,
+    "kz_kazakhstan": 10,
+    "la_laos": 10,
+    "lb_lebanon": 8,
+    "lc_saint_lucia": 7,
+    "li_liechtenstein": 10,
+    "lk_sri_lanka": 8,
+    "lr_liberia": 5,
+    "ls_lesotho": 7,
+    "lt_lithuania": 9,
+    "lu_luxembourg": 12,
+    "lv_latvia": 10,
+    "ly_libya": 8,
+    "ma_morocco": 10,
+    "mc_monaco": 12,
+    "md_moldova": 13,
+    "me_montenegro": 10,
+    "mg_madagascar": 8,
+    "mh_marshall_islands": 8,
+    "mk_north_macedonia": 10,
+    "ml_mali": 8,
+    "mm_myanmar": 10,
+    "mn_mongolia": 10,
+    "mr_mauritania": 8,
+    "mt_malta": 8,
+    "mu_mauritius": 5,
+    "mv_maldives": 9,
+    "mw_malawi": 9,
+    "mx_mexico": 8,
+    "my_malaysia": 12,
+    "mz_mozambique": 5,
+    "na_namibia": 9,
+    "ne_niger": 10,
+    "ng_nigeria": 10,
+    "ni_nicaragua": 8,
+    "nl_netherlands": 12,
+    "no_norway": 14,
+    "np_nepal": 9,
+    "nr_nauru": 8,
+    "nz_new_zealand": 12,
+    "om_oman": 8,
+    "pa_panama": 9,
+    "pe_peru": 10,
+    "pg_papua_new_guinea": 8,
+    "ph_philippines": 10,
+    "pk_pakistan": 10,
+    "pl_poland": 14,
+    "ps_palestine": 10,
+    "pt_portugal": 10,
+    "pw_palau": 10,
+    "py_paraguay": 10,
+    "qa_qatar": 13,
+    "ro_romania": 10,
+    "rs_serbia": 10,
+    "ru_russia": 12,
+    "rw_rwanda": 9,
+    "sa_saudi_arabia": 10,
+    "sb_solomon_islands": 7,
+    "sc_seychelles": 8,
+    "sd_sudan": 8,
+    "se_sweden": 9,
+    "sg_singapore": 9,
+    "si_slovenia": 13,
+    "sk_slovakia": 12,
+    "sl_sierra_leone": 6,
+    "sm_san_marino": 9,
+    "sn_senegal": 8,
+    "so_somalia": 9,
+    "sr_suriname": 10,
+    "ss_south_sudan": 9,
+    "st_sao_tome_and_principe": 8,
+    "sv_el_salvador": 10,
+    "sy_syria": 9,
+    "sz_eswatini": 9,
+    "td_chad": 3,
+    "tg_togo": 10,
+    "th_thailand": 10,
+    "tj_tajikistan": 10,
+    "tl_timor_leste": 9,
+    "tm_turkmenistan": 10,
+    "tn_tunisia": 8,
+    "to_tonga": 8,
+    "tr_turkey": 10,
+    "tt_trinidad_and_tobago": 9,
+    "tv_tuvalu": 10,
+    "tz_tanzania": 8,
+    "ua_ukraine": 10,
+    "ug_uganda": 8,
+    "us_united_states": 12,
+    "uy_uruguay": 9,
+    "uz_uzbekistan": 10,
+    "va_holy_see": 10,
+    "vc_saint_vincent_and_the_grenadines": 8,
+    "ve_venezuela": 13,
+    "vn_vietnam": 8,
+    "vu_vanuatu": 9,
+    "ws_samoa": 10,
+    "ye_yemen": 7,
+    "za_south_africa": 10,
+    "zm_zambia": 7,
+    "zw_zimbabwe": 8
+  }
+}

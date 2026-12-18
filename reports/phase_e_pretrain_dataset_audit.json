@@ -1,0 +1,221 @@
+{
+  "splits": {
+    "train": {
+      "total": 3510,
+      "classes_present": 195,
+      "min_per_class": 18,
+      "max_per_class": 18,
+      "orig_min": 2,
+      "orig_mean": 6.95,
+      "orig_max": 13,
+      "real_jpg": 817,
+      "illustrations": 344,
+      "official_flagcdn": 195,
+      "synthetic_aug": 2154,
+      "width_min": 140,
+      "width_median": 384,
+      "width_max": 960
+    },
+    "validation": {
+      "total": 217,
+      "classes_present": 195,
+      "min_per_class": 1,
+      "max_per_class": 2,
+      "orig_min": 1,
+      "orig_mean": 1.11,
+      "orig_max": 2,
+      "real_jpg": 149,
+      "illustrations": 68,
+      "official_flagcdn": 0,
+      "synthetic_aug": 0,
+      "width_min": 200,
+      "width_median": 960,
+      "width_max": 960
+    },
+    "test": {
+      "total": 217,
+      "classes_present": 195,
+      "min_per_class": 1,
+      "max_per_class": 2,
+      "orig_min": 1,
+      "orig_mean": 1.11,
+      "orig_max": 2,
+      "real_jpg": 142,
+      "illustrations": 75,
+      "official_flagcdn": 0,
+      "synthetic_aug": 0,
+      "width_min": 200,
+      "width_median": 960,
+      "width_max": 960
+    }
+  },
+  "corrupted": [],
+  "exact_cross_split_leak": [],
+  "near_dup_cross_split_leak": [],
+  "train_real_jpg_distribution": {
+    "0": 4,
+    "1": 24,
+    "2": 34,
+    "3": 28,
+    "4": 16,
+    "5": 19,
+    "6": 23,
+    "7": 37,
+    "8": 6,
+    "9": 3,
+    "10": 1
+  },
+  "train_le_1_real_jpg": [
+    "cf_central_african_republic",
+    "ga_gabon",
+    "gd_grenada",
+    "gm_gambia",
+    "gw_guinea_bissau",
+    "iq_iraq",
+    "km_comoros",
+    "kn_saint_kitts_and_nevis",
+    "lc_saint_lucia",
+    "lr_liberia",
+    "ls_lesotho",
+    "mu_mauritius",
+    "mw_malawi",
+    "mz_mozambique",
+    "ni_nicaragua",
+    "pw_palau",
+    "sb_solomon_islands",
+    "sd_sudan",
+    "sl_sierra_leone",
+    "so_somalia",
+    "ss_south_sudan",
+    "st_sao_tome_and_principe",
+    "sz_eswatini",
+    "td_chad",
+    "to_tonga",
+    "tv_tuvalu",
+    "ye_yemen",
+    "zm_zambia"
+  ],
+  "train_2_real_jpg": [
+    "ad_andorra",
+    "ao_angola",
+    "bb_barbados",
+    "bf_burkina_faso",
+    "bh_bahrain",
+    "bi_burundi",
+    "bn_brunei",
+    "bw_botswana",
+    "bz_belize",
+    "cd_democratic_republic_of_the_congo",
+    "cg_republic_of_the_congo",
+    "cy_cyprus",
+    "dj_djibouti",
+    "dm_dominica",
+    "fm_micronesia",
+    "gt_guatemala",
+    "gy_guyana",
+    "ht_haiti",
+    "ke_kenya",
+    "ki_kiribati",
+    "li_liechtenstein",
+    "mg_madagascar",
+    "mh_marshall_islands",
+    "mk_north_macedonia",
+    "ne_niger",
+    "nr_nauru",
+    "pg_papua_new_guinea",
+    "sm_san_marino",
+    "sn_senegal",
+    "tl_timor_leste",
+    "tz_tanzania",
+    "va_holy_see",
+    "vc_saint_vincent_and_the_grenadines",
+    "zw_zimbabwe"
+  ],
+  "train_similar_and_weak_counts": {
+    "au_australia": {
+      "total": 18,
+      "orig": 7,
+      "real_jpg": 5
+    },
+    "ci_cote_divoire": {
+      "total": 18,
+      "orig": 9,
+      "real_jpg": 6
+    },
+    "gn_guinea": {
+      "total": 18,
+      "orig": 6,
+      "real_jpg": 4
+    },
+    "id_indonesia": {
+      "total": 18,
+      "orig": 12,
+      "real_jpg": 10
+    },
+    "ie_ireland": {
+      "total": 18,
+      "orig": 9,
+      "real_jpg": 6
+    },
+    "lr_liberia": {
+      "total": 18,
+      "orig": 3,
+      "real_jpg": 1
+    },
+    "lu_luxembourg": {
+      "total": 18,
+      "orig": 12,
+      "real_jpg": 8
+    },
+    "mc_monaco": {
+      "total": 18,
+      "orig": 8,
+      "real_jpg": 6
+    },
+    "ml_mali": {
+      "total": 18,
+      "orig": 6,
+      "real_jpg": 3
+    },
+    "nl_netherlands": {
+      "total": 18,
+      "orig": 9,
+      "real_jpg": 8
+    },
+    "nz_new_zealand": {
+      "total": 18,
+      "orig": 7,
+      "real_jpg": 4
+    },
+    "ro_romania": {
+      "total": 18,
+      "orig": 7,
+      "real_jpg": 3
+    },
+    "ru_russia": {
+      "total": 18,
+      "orig": 10,
+      "real_jpg": 8
+    },
+    "si_slovenia": {
+      "total": 18,
+      "orig": 11,
+      "real_jpg": 6
+    },
+    "sk_slovakia": {
+      "total": 18,
+      "orig": 11,
+      "real_jpg": 5
+    },
+    "td_chad": {
+      "total": 18,
+      "orig": 2,
+      "real_jpg": 1
+    },
+    "us_united_states": {
+      "total": 18,
+      "orig": 9,
+      "real_jpg": 8
+    }
+  }
+}

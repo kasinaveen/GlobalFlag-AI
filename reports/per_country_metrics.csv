@@ -1,0 +1,196 @@
+index,code,country,support,precision,recall,f1_score
+0,ad,Andorra,2,0.0,0.0,0.0
+1,ae,United Arab Emirates,1,0.0,0.0,0.0
+2,af,Afghanistan,1,0.0,0.0,0.0
+3,ag,Antigua and Barbuda,1,1.0,1.0,1.0
+4,al,Albania,1,0.0,0.0,0.0
+5,am,Armenia,1,0.0,0.0,0.0
+6,ao,Angola,1,0.0,0.0,0.0
+7,ar,Argentina,1,0.3333,1.0,0.5
+8,at,Austria,1,1.0,1.0,1.0
+9,au,Australia,2,1.0,0.5,0.6667
+10,az,Azerbaijan,1,0.0,0.0,0.0
+11,ba,Bosnia and Herzegovina,1,0.0,0.0,0.0
+12,bb,Barbados,1,1.0,1.0,1.0
+13,bd,Bangladesh,1,1.0,1.0,1.0
+14,be,Belgium,1,0.0,0.0,0.0
+15,bf,Burkina Faso,1,1.0,1.0,1.0
+16,bg,Bulgaria,1,0.0,0.0,0.0
+17,bh,Bahrain,1,0.0,0.0,0.0
+18,bi,Burundi,1,1.0,1.0,1.0
+19,bj,Benin,1,0.0,0.0,0.0
+20,bn,Brunei,1,0.0,0.0,0.0
+21,bo,Bolivia,1,0.0,0.0,0.0
+22,br,Brazil,1,0.3333,1.0,0.5
+23,bs,Bahamas,1,0.5,1.0,0.6667
+24,bt,Bhutan,1,0.0,0.0,0.0
+25,bw,Botswana,1,0.0,0.0,0.0
+26,by,Belarus,1,0.0,0.0,0.0
+27,bz,Belize,1,0.0,0.0,0.0
+28,ca,Canada,2,1.0,0.5,0.6667
+29,cd,Democratic Republic of the Congo,1,0.0,0.0,0.0
+30,cf,Central African Republic,1,0.0,0.0,0.0
+31,cg,Republic of the Congo,1,1.0,1.0,1.0
+32,ch,Switzerland,1,1.0,1.0,1.0
+33,ci,Côte d'Ivoire,2,1.0,0.5,0.6667
+34,cl,Chile,1,0.0,0.0,0.0
+35,cm,Cameroon,1,0.0,0.0,0.0
+36,cn,China,1,0.0,0.0,0.0
+37,co,Colombia,2,0.0,0.0,0.0
+38,cr,Costa Rica,1,0.3333,1.0,0.5
+39,cu,Cuba,1,0.0,0.0,0.0
+40,cv,Cabo Verde,1,0.0,0.0,0.0
+41,cy,Cyprus,1,1.0,1.0,1.0
+42,cz,Czechia,1,0.0,0.0,0.0
+43,de,Germany,2,1.0,1.0,1.0
+44,dj,Djibouti,1,0.0,0.0,0.0
+45,dk,Denmark,1,0.0,0.0,0.0
+46,dm,Dominica,1,1.0,1.0,1.0
+47,do,Dominican Republic,1,0.0,0.0,0.0
+48,dz,Algeria,1,0.0,0.0,0.0
+49,ec,Ecuador,2,0.6667,1.0,0.8
+50,ee,Estonia,1,1.0,1.0,1.0
+51,eg,Egypt,1,0.0,0.0,0.0
+52,er,Eritrea,1,1.0,1.0,1.0
+53,es,Spain,1,0.0,0.0,0.0
+54,et,Ethiopia,1,0.0,0.0,0.0
+55,fi,Finland,1,1.0,1.0,1.0
+56,fj,Fiji,1,1.0,1.0,1.0
+57,fm,Micronesia,1,1.0,1.0,1.0
+58,fr,France,2,0.0,0.0,0.0
+59,ga,Gabon,1,0.5,1.0,0.6667
+60,gb,United Kingdom,1,0.5,1.0,0.6667
+61,gd,Grenada,1,1.0,1.0,1.0
+62,ge,Georgia,1,0.0,0.0,0.0
+63,gh,Ghana,1,0.0,0.0,0.0
+64,gm,Gambia,1,0.0,0.0,0.0
+65,gn,Guinea,1,1.0,1.0,1.0
+66,gq,Equatorial Guinea,1,1.0,1.0,1.0
+67,gr,Greece,1,0.0,0.0,0.0
+68,gt,Guatemala,1,1.0,1.0,1.0
+69,gw,Guinea-Bissau,1,0.0,0.0,0.0
+70,gy,Guyana,1,0.5,1.0,0.6667
+71,hn,Honduras,2,1.0,1.0,1.0
+72,hr,Croatia,1,0.0,0.0,0.0
+73,ht,Haiti,1,1.0,1.0,1.0
+74,hu,Hungary,1,0.0,0.0,0.0
+75,id,Indonesia,2,0.6667,1.0,0.8
+76,ie,Ireland,2,0.0,0.0,0.0
+77,il,Israel,1,0.5,1.0,0.6667
+78,in,India,2,0.0,0.0,0.0
+79,iq,Iraq,1,1.0,1.0,1.0
+80,ir,Iran,1,0.0,0.0,0.0
+81,is,Iceland,2,1.0,1.0,1.0
+82,it,Italy,1,0.5,1.0,0.6667
+83,jm,Jamaica,1,1.0,1.0,1.0
+84,jo,Jordan,1,0.0,0.0,0.0
+85,jp,Japan,2,0.6667,1.0,0.8
+86,ke,Kenya,1,0.5,1.0,0.6667
+87,kg,Kyrgyzstan,1,1.0,1.0,1.0
+88,kh,Cambodia,1,1.0,1.0,1.0
+89,ki,Kiribati,1,1.0,1.0,1.0
+90,km,Comoros,1,0.0,0.0,0.0
+91,kn,Saint Kitts and Nevis,1,1.0,1.0,1.0
+92,kp,North Korea,1,0.0,0.0,0.0
+93,kr,South Korea,1,0.0,0.0,0.0
+94,kw,Kuwait,1,0.0,0.0,0.0
+95,kz,Kazakhstan,1,0.0,0.0,0.0
+96,la,Laos,1,0.0,0.0,0.0
+97,lb,Lebanon,1,0.3333,1.0,0.5
+98,lc,Saint Lucia,1,0.0,0.0,0.0
+99,li,Liechtenstein,1,0.0,0.0,0.0
+100,lk,Sri Lanka,1,0.0,0.0,0.0
+101,lr,Liberia,1,1.0,1.0,1.0
+102,ls,Lesotho,1,1.0,1.0,1.0
+103,lt,Lithuania,1,0.0,0.0,0.0
+104,lu,Luxembourg,2,0.0,0.0,0.0
+105,lv,Latvia,1,0.0,0.0,0.0
+106,ly,Libya,1,0.3333,1.0,0.5
+107,ma,Morocco,1,0.0,0.0,0.0
+108,mc,Monaco,2,0.25,0.5,0.3333
+109,md,Moldova,2,1.0,0.5,0.6667
+110,me,Montenegro,1,0.5,1.0,0.6667
+111,mg,Madagascar,1,0.0,0.0,0.0
+112,mh,Marshall Islands,1,0.0,0.0,0.0
+113,mk,North Macedonia,1,0.5,1.0,0.6667
+114,ml,Mali,1,0.0,0.0,0.0
+115,mm,Myanmar,1,0.0,0.0,0.0
+116,mn,Mongolia,1,1.0,1.0,1.0
+117,mr,Mauritania,1,0.0,0.0,0.0
+118,mt,Malta,1,1.0,1.0,1.0
+119,mu,Mauritius,1,0.2,1.0,0.3333
+120,mv,Maldives,1,1.0,1.0,1.0
+121,mw,Malawi,1,0.0,0.0,0.0
+122,mx,Mexico,1,1.0,1.0,1.0
+123,my,Malaysia,2,1.0,1.0,1.0
+124,mz,Mozambique,1,1.0,1.0,1.0
+125,na,Namibia,1,1.0,1.0,1.0
+126,ne,Niger,1,1.0,1.0,1.0
+127,ng,Nigeria,1,0.0,0.0,0.0
+128,ni,Nicaragua,1,0.3333,1.0,0.5
+129,nl,Netherlands,2,0.0,0.0,0.0
+130,no,Norway,2,0.0,0.0,0.0
+131,np,Nepal,1,0.0,0.0,0.0
+132,nr,Nauru,1,0.5,1.0,0.6667
+133,nz,New Zealand,1,0.5,1.0,0.6667
+134,om,Oman,1,0.5,1.0,0.6667
+135,pa,Panama,1,0.0,0.0,0.0
+136,pe,Peru,1,0.0,0.0,0.0
+137,pg,Papua New Guinea,1,0.0,0.0,0.0
+138,ph,Philippines,1,0.0,0.0,0.0
+139,pk,Pakistan,1,0.0,0.0,0.0
+140,pl,Poland,2,0.5,0.5,0.5
+141,ps,Palestine,1,0.0,0.0,0.0
+142,pt,Portugal,1,0.3333,1.0,0.5
+143,pw,Palau,1,1.0,1.0,1.0
+144,py,Paraguay,1,0.3333,1.0,0.5
+145,qa,Qatar,2,0.0,0.0,0.0
+146,ro,Romania,1,0.0,0.0,0.0
+147,rs,Serbia,1,0.0,0.0,0.0
+148,ru,Russia,2,0.0,0.0,0.0
+149,rw,Rwanda,1,0.1667,1.0,0.2857
+150,sa,Saudi Arabia,1,1.0,1.0,1.0
+151,sb,Solomon Islands,1,0.0,0.0,0.0
+152,sc,Seychelles,1,1.0,1.0,1.0
+153,sd,Sudan,1,1.0,1.0,1.0
+154,se,Sweden,1,0.0,0.0,0.0
+155,sg,Singapore,1,1.0,1.0,1.0
+156,si,Slovenia,2,1.0,0.5,0.6667
+157,sk,Slovakia,2,0.0,0.0,0.0
+158,sl,Sierra Leone,1,0.0,0.0,0.0
+159,sm,San Marino,1,1.0,1.0,1.0
+160,sn,Senegal,1,0.0,0.0,0.0
+161,so,Somalia,1,1.0,1.0,1.0
+162,sr,Suriname,1,0.0,0.0,0.0
+163,ss,South Sudan,1,0.0,0.0,0.0
+164,st,São Tomé and Príncipe,1,0.0,0.0,0.0
+165,sv,El Salvador,1,1.0,1.0,1.0
+166,sy,Syria,1,0.0,0.0,0.0
+167,sz,Eswatini,1,0.5,1.0,0.6667
+168,td,Chad,1,0.0,0.0,0.0
+169,tg,Togo,1,1.0,1.0,1.0
+170,th,Thailand,1,0.1111,1.0,0.2
+171,tj,Tajikistan,1,0.0,0.0,0.0
+172,tl,Timor-Leste,1,1.0,1.0,1.0
+173,tm,Turkmenistan,1,1.0,1.0,1.0
+174,tn,Tunisia,1,1.0,1.0,1.0
+175,to,Tonga,1,1.0,1.0,1.0
+176,tr,Turkey,1,1.0,1.0,1.0
+177,tt,Trinidad and Tobago,1,0.25,1.0,0.4
+178,tv,Tuvalu,1,1.0,1.0,1.0
+179,tz,Tanzania,1,0.0,0.0,0.0
+180,ua,Ukraine,1,0.5,1.0,0.6667
+181,ug,Uganda,1,0.0,0.0,0.0
+182,us,United States,1,0.0,0.0,0.0
+183,uy,Uruguay,1,0.5,1.0,0.6667
+184,uz,Uzbekistan,1,1.0,1.0,1.0
+185,va,Holy See,1,1.0,1.0,1.0
+186,vc,Saint Vincent and the Grenadines,1,1.0,1.0,1.0
+187,ve,Venezuela,2,0.0,0.0,0.0
+188,vn,Vietnam,1,0.0,0.0,0.0
+189,vu,Vanuatu,1,0.0,0.0,0.0
+190,ws,Samoa,1,1.0,1.0,1.0
+191,ye,Yemen,1,1.0,1.0,1.0
+192,za,South Africa,1,0.0,0.0,0.0
+193,zm,Zambia,1,0.0,0.0,0.0
+194,zw,Zimbabwe,1,1.0,1.0,1.0

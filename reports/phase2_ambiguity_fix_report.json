@@ -1,0 +1,763 @@
+{
+  "validation_217": {
+    "total": 217,
+    "top1_correct": 97,
+    "accepted": 102,
+    "accepted_correct": 80,
+    "accepted_incorrect": 22,
+    "accepted_precision": 0.7843,
+    "rejected": 115,
+    "rejection_counts": {
+      "LOW_CLASSIFICATION_CONFIDENCE": 112,
+      "NON_FLAG_IMAGE": 2,
+      "SIMILAR_FLAG_AMBIGUITY": 1
+    },
+    "similar_flag_ambiguity_cases": [
+      "sc->th/tt p1=0.40772 p2=0.369201 sim=False (concentrated_two_way_tie(top1=0.4077 >= 0.35, top2=0.3692 >= 0.28, ratio=1.104 < 1.35, ent=0.3288 <= 0.45))"
+    ]
+  },
+  "test_217": {
+    "total": 217,
+    "top1_correct": 103,
+    "accepted": 108,
+    "accepted_correct": 85,
+    "accepted_incorrect": 23,
+    "accepted_precision": 0.787,
+    "rejected": 109,
+    "rejection_counts": {
+      "LOW_CLASSIFICATION_CONFIDENCE": 107,
+      "NON_FLAG_IMAGE": 2
+    },
+    "similar_flag_ambiguity_cases": []
+  },
+  "official_195": {
+    "total": 195,
+    "top1_correct": 192,
+    "accepted": 193,
+    "accepted_correct": 192,
+    "accepted_incorrect": 1,
+    "accepted_precision": 0.9948,
+    "rejected": 2,
+    "rejection_counts": {
+      "SIMILAR_FLAG_AMBIGUITY": 1,
+      "LOW_CLASSIFICATION_CONFIDENCE": 1
+    },
+    "similar_flag_ambiguity_cases": [
+      "ml->ml/ro p1=0.451838 p2=0.368027 sim=False (concentrated_two_way_tie(top1=0.4518 >= 0.35, top2=0.3680 >= 0.28, ratio=1.228 < 1.35, ent=0.2243 <= 0.45))"
+    ]
+  },
+  "targeted_suite_total": 79,
+  "targeted_suite": [
+    {
+      "group": "official_clear",
+      "expected": "us",
+      "file": "us_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "us",
+      "rejection_code": null,
+      "confidence": 0.991183
+    },
+    {
+      "group": "official_204x120",
+      "expected": "us",
+      "file": "us_204x120.png",
+      "accepted": true,
+      "pred_code": "us",
+      "rejection_code": null,
+      "confidence": 0.995546
+    },
+    {
+      "group": "real_test",
+      "expected": "us",
+      "file": "us_curated_101.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.25974
+    },
+    {
+      "group": "real_validation",
+      "expected": "us",
+      "file": "us_commons_005.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.163859
+    },
+    {
+      "group": "official_clear",
+      "expected": "lr",
+      "file": "lr_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "lr",
+      "rejection_code": null,
+      "confidence": 0.997202
+    },
+    {
+      "group": "official_204x120",
+      "expected": "lr",
+      "file": "lr_204x120.png",
+      "accepted": true,
+      "pred_code": "lr",
+      "rejection_code": null,
+      "confidence": 0.998375
+    },
+    {
+      "group": "real_test",
+      "expected": "lr",
+      "file": "lr_commons_005.png",
+      "accepted": true,
+      "pred_code": "lr",
+      "rejection_code": null,
+      "confidence": 0.996867
+    },
+    {
+      "group": "real_validation",
+      "expected": "lr",
+      "file": "lr_commons_004.png",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.137401
+    },
+    {
+      "group": "official_clear",
+      "expected": "au",
+      "file": "au_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "au",
+      "rejection_code": null,
+      "confidence": 0.987923
+    },
+    {
+      "group": "official_204x120",
+      "expected": "au",
+      "file": "au_204x120.png",
+      "accepted": true,
+      "pred_code": "au",
+      "rejection_code": null,
+      "confidence": 0.980981
+    },
+    {
+      "group": "real_test",
+      "expected": "au",
+      "file": "au_commons_006.jpg",
+      "accepted": true,
+      "pred_code": "kr",
+      "rejection_code": null,
+      "confidence": 0.499002
+    },
+    {
+      "group": "real_test",
+      "expected": "au",
+      "file": "au_commons_007.jpg",
+      "accepted": true,
+      "pred_code": "au",
+      "rejection_code": null,
+      "confidence": 0.775946
+    },
+    {
+      "group": "real_validation",
+      "expected": "au",
+      "file": "au_commons_012.png",
+      "accepted": true,
+      "pred_code": "au",
+      "rejection_code": null,
+      "confidence": 0.795711
+    },
+    {
+      "group": "official_clear",
+      "expected": "nz",
+      "file": "nz_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "nz",
+      "rejection_code": null,
+      "confidence": 0.864439
+    },
+    {
+      "group": "official_204x120",
+      "expected": "nz",
+      "file": "nz_204x120.png",
+      "accepted": true,
+      "pred_code": "nz",
+      "rejection_code": null,
+      "confidence": 0.779834
+    },
+    {
+      "group": "real_test",
+      "expected": "nz",
+      "file": "nz_commons_006.jpg",
+      "accepted": true,
+      "pred_code": "nz",
+      "rejection_code": null,
+      "confidence": 0.986618
+    },
+    {
+      "group": "real_validation",
+      "expected": "nz",
+      "file": "nz_commons_004.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.263689
+    },
+    {
+      "group": "official_clear",
+      "expected": "id",
+      "file": "id_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "id",
+      "rejection_code": null,
+      "confidence": 0.764511
+    },
+    {
+      "group": "official_204x120",
+      "expected": "id",
+      "file": "id_204x120.png",
+      "accepted": true,
+      "pred_code": "id",
+      "rejection_code": null,
+      "confidence": 0.769424
+    },
+    {
+      "group": "real_test",
+      "expected": "id",
+      "file": "id_commons_012.webp",
+      "accepted": true,
+      "pred_code": "id",
+      "rejection_code": null,
+      "confidence": 0.61335
+    },
+    {
+      "group": "real_test",
+      "expected": "id",
+      "file": "id_commons_014.png",
+      "accepted": true,
+      "pred_code": "id",
+      "rejection_code": null,
+      "confidence": 0.728685
+    },
+    {
+      "group": "real_validation",
+      "expected": "id",
+      "file": "id_commons_010.png",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.270971
+    },
+    {
+      "group": "real_validation",
+      "expected": "id",
+      "file": "id_commons_013.png",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.066206
+    },
+    {
+      "group": "official_clear",
+      "expected": "mc",
+      "file": "mc_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "mc",
+      "rejection_code": null,
+      "confidence": 0.398646
+    },
+    {
+      "group": "official_204x120",
+      "expected": "mc",
+      "file": "mc_204x120.png",
+      "accepted": true,
+      "pred_code": "id",
+      "rejection_code": null,
+      "confidence": 0.655237
+    },
+    {
+      "group": "real_test",
+      "expected": "mc",
+      "file": "mc_commons_003.jpg",
+      "accepted": true,
+      "pred_code": "th",
+      "rejection_code": null,
+      "confidence": 0.380339
+    },
+    {
+      "group": "real_test",
+      "expected": "mc",
+      "file": "mc_commons_011.png",
+      "accepted": true,
+      "pred_code": "mc",
+      "rejection_code": null,
+      "confidence": 0.519331
+    },
+    {
+      "group": "real_validation",
+      "expected": "mc",
+      "file": "mc_commons_002.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.093417
+    },
+    {
+      "group": "real_validation",
+      "expected": "mc",
+      "file": "mc_commons_009.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.200505
+    },
+    {
+      "group": "official_clear",
+      "expected": "td",
+      "file": "td_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.788499
+    },
+    {
+      "group": "official_204x120",
+      "expected": "td",
+      "file": "td_204x120.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.648359
+    },
+    {
+      "group": "real_test",
+      "expected": "td",
+      "file": "td_commons_003.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.691044
+    },
+    {
+      "group": "real_validation",
+      "expected": "td",
+      "file": "td_commons_002.jpg",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.754193
+    },
+    {
+      "group": "official_clear",
+      "expected": "ro",
+      "file": "ro_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.844238
+    },
+    {
+      "group": "official_204x120",
+      "expected": "ro",
+      "file": "ro_204x120.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.739538
+    },
+    {
+      "group": "real_test",
+      "expected": "ro",
+      "file": "ro_p2_200.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.223919
+    },
+    {
+      "group": "real_validation",
+      "expected": "ro",
+      "file": "ro_p2_205.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.217491
+    },
+    {
+      "group": "official_clear",
+      "expected": "in",
+      "file": "in_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "in",
+      "rejection_code": null,
+      "confidence": 0.997067
+    },
+    {
+      "group": "official_204x120",
+      "expected": "in",
+      "file": "in_204x120.png",
+      "accepted": true,
+      "pred_code": "in",
+      "rejection_code": null,
+      "confidence": 0.998191
+    },
+    {
+      "group": "real_test",
+      "expected": "in",
+      "file": "in_commons_007.jpg",
+      "accepted": true,
+      "pred_code": "ve",
+      "rejection_code": null,
+      "confidence": 0.62114
+    },
+    {
+      "group": "real_test",
+      "expected": "in",
+      "file": "in_commons_010.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.28336
+    },
+    {
+      "group": "real_validation",
+      "expected": "in",
+      "file": "in_commons_006.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.220638
+    },
+    {
+      "group": "official_clear",
+      "expected": "ca",
+      "file": "ca_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "ca",
+      "rejection_code": null,
+      "confidence": 0.803176
+    },
+    {
+      "group": "official_204x120",
+      "expected": "ca",
+      "file": "ca_204x120.png",
+      "accepted": true,
+      "pred_code": "ca",
+      "rejection_code": null,
+      "confidence": 0.654646
+    },
+    {
+      "group": "real_test",
+      "expected": "ca",
+      "file": "ca_commons_010.jpg",
+      "accepted": true,
+      "pred_code": "ca",
+      "rejection_code": null,
+      "confidence": 0.494319
+    },
+    {
+      "group": "real_validation",
+      "expected": "ca",
+      "file": "ca_commons_002.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.204979
+    },
+    {
+      "group": "real_validation",
+      "expected": "ca",
+      "file": "ca_commons_004.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.272596
+    },
+    {
+      "group": "official_clear",
+      "expected": "jp",
+      "file": "jp_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "jp",
+      "rejection_code": null,
+      "confidence": 0.992483
+    },
+    {
+      "group": "official_204x120",
+      "expected": "jp",
+      "file": "jp_204x120.png",
+      "accepted": true,
+      "pred_code": "jp",
+      "rejection_code": null,
+      "confidence": 0.985681
+    },
+    {
+      "group": "real_test",
+      "expected": "jp",
+      "file": "jp_commons_006.jpg",
+      "accepted": true,
+      "pred_code": "jp",
+      "rejection_code": null,
+      "confidence": 0.347918
+    },
+    {
+      "group": "real_test",
+      "expected": "jp",
+      "file": "jp_commons_010.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.364246
+    },
+    {
+      "group": "real_validation",
+      "expected": "jp",
+      "file": "jp_commons_003.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.292966
+    },
+    {
+      "group": "real_validation",
+      "expected": "jp",
+      "file": "jp_commons_009.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.290259
+    },
+    {
+      "group": "official_clear",
+      "expected": "de",
+      "file": "de_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "de",
+      "rejection_code": null,
+      "confidence": 0.993761
+    },
+    {
+      "group": "official_204x120",
+      "expected": "de",
+      "file": "de_204x120.png",
+      "accepted": true,
+      "pred_code": "de",
+      "rejection_code": null,
+      "confidence": 0.995824
+    },
+    {
+      "group": "real_test",
+      "expected": "de",
+      "file": "de_commons_007.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.298971
+    },
+    {
+      "group": "real_test",
+      "expected": "de",
+      "file": "de_curated_103.png",
+      "accepted": true,
+      "pred_code": "de",
+      "rejection_code": null,
+      "confidence": 0.9904
+    },
+    {
+      "group": "real_validation",
+      "expected": "de",
+      "file": "de_commons_003.jpg",
+      "accepted": true,
+      "pred_code": "de",
+      "rejection_code": null,
+      "confidence": 0.995121
+    },
+    {
+      "group": "real_validation",
+      "expected": "de",
+      "file": "de_commons_005.jpg",
+      "accepted": true,
+      "pred_code": "bd",
+      "rejection_code": null,
+      "confidence": 0.421862
+    },
+    {
+      "group": "official_clear",
+      "expected": "fr",
+      "file": "fr_official_flagcdn.png",
+      "accepted": true,
+      "pred_code": "fr",
+      "rejection_code": null,
+      "confidence": 0.975938
+    },
+    {
+      "group": "official_204x120",
+      "expected": "fr",
+      "file": "fr_204x120.png",
+      "accepted": true,
+      "pred_code": "fr",
+      "rejection_code": null,
+      "confidence": 0.983176
+    },
+    {
+      "group": "real_test",
+      "expected": "fr",
+      "file": "fr_p2_202.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.317441
+    },
+    {
+      "group": "real_validation",
+      "expected": "fr",
+      "file": "fr_commons_005.jpg",
+      "accepted": true,
+      "pred_code": "ec",
+      "rejection_code": null,
+      "confidence": 0.470122
+    },
+    {
+      "group": "real_validation",
+      "expected": "fr",
+      "file": "fr_curated_106.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "confidence": 0.43644
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0001.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0002.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0003.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0004.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0005.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0006.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0007.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0008.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0009.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "non_flag",
+      "expected": "none",
+      "file": "nonflag_0010.jpg",
+      "accepted": false,
+      "pred_code": null,
+      "rejection_code": "NON_FLAG_IMAGE",
+      "confidence": 0.0
+    },
+    {
+      "group": "blurry_flag",
+      "expected": "us",
+      "file": "us_blurry.png",
+      "accepted": true,
+      "pred_code": "us",
+      "rejection_code": null,
+      "confidence": 0.9756
+    },
+    {
+      "group": "blurry_flag",
+      "expected": "in",
+      "file": "in_blurry.png",
+      "accepted": true,
+      "pred_code": "py",
+      "rejection_code": null,
+      "confidence": 0.631099
+    },
+    {
+      "group": "blurry_flag",
+      "expected": "ca",
+      "file": "ca_blurry.png",
+      "accepted": true,
+      "pred_code": "ca",
+      "rejection_code": null,
+      "confidence": 0.852867
+    },
+    {
+      "group": "blurry_flag",
+      "expected": "jp",
+      "file": "jp_blurry.png",
+      "accepted": true,
+      "pred_code": "jp",
+      "rejection_code": null,
+      "confidence": 0.965742
+    },
+    {
+      "group": "ambiguous_td_ro_204x120",
+      "expected": "td/ro",
+      "file": "ambig_blue_204x120.png",
+      "accepted": true,
+      "pred_code": "ro",
+      "rejection_code": null,
+      "confidence": 0.658114
+    }
+  ]
+}

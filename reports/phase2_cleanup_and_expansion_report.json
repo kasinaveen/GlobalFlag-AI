@@ -1,0 +1,61 @@
+{
+  "elapsed_seconds": 523.84,
+  "cleanup": {
+    "moved_count": 0,
+    "moved": []
+  },
+  "expansion": {
+    "targeted_classes": 10,
+    "classes_expanded": 8,
+    "total_downloaded": 14,
+    "added_by_class": {
+      "gw_guinea_bissau": {
+        "train": 0,
+        "validation": 1,
+        "test": 0
+      },
+      "gd_grenada": {
+        "train": 0,
+        "validation": 1,
+        "test": 0
+      },
+      "km_comoros": {
+        "train": 0,
+        "validation": 1,
+        "test": 0
+      },
+      "td_chad": {
+        "train": 2,
+        "validation": 0,
+        "test": 0
+      },
+      "ci_cote_divoire": {
+        "train": 1,
+        "validation": 0,
+        "test": 0
+      },
+      "gm_gambia": {
+        "train": 1,
+        "validation": 0,
+        "test": 0
+      },
+      "cg_republic_of_the_congo": {
+        "train": 1,
+        "validation": 0,
+        "test": 0
+      },
+      "et_ethiopia": {
+        "train": 6,
+        "validation": 0,
+        "test": 0
+      }
+    }
+  },
+  "augmentation_rebuild": {
+    "target_per_class": 18,
+    "removed_old_aug": 1724,
+    "created_new_aug": 2057,
+    "final_train_per_class_min": 18,
+    "final_train_per_class_max": 18
+  }
+}

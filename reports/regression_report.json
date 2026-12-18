@@ -1,0 +1,1160 @@
+{
+  "train_test_sha_leakage": 0,
+  "target_countries_tested": 20,
+  "target_samples_tested": 31,
+  "target_top1_correct": 13,
+  "target_top1_accuracy": 0.4194,
+  "target_accepted_correct": 10,
+  "target_country_results": [
+    {
+      "expected_code": "us",
+      "expected_country": "United States",
+      "test_file": "us_curated_101.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "gr",
+      "top1_confidence_percent": 25.97,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9902,
+        "rejection_code": null
+      },
+      "inference_time_ms": 1194.52,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "lr",
+      "expected_country": "Liberia",
+      "test_file": "lr_commons_005.png",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Liberia",
+      "predicted_code": "lr",
+      "top1_code": "lr",
+      "top1_confidence_percent": 99.69,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 270.01,
+      "message": "Predicted Liberia"
+    },
+    {
+      "expected_code": "au",
+      "expected_country": "Australia",
+      "test_file": "au_commons_006.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "South Korea",
+      "predicted_code": "kr",
+      "top1_code": "kr",
+      "top1_confidence_percent": 49.9,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        1440
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9985,
+        "rejection_code": null
+      },
+      "inference_time_ms": 191.28,
+      "message": "Predicted South Korea"
+    },
+    {
+      "expected_code": "au",
+      "expected_country": "Australia",
+      "test_file": "au_commons_007.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Australia",
+      "predicted_code": "au",
+      "top1_code": "au",
+      "top1_confidence_percent": 77.59,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        1440
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9991,
+        "rejection_code": null
+      },
+      "inference_time_ms": 196.16,
+      "message": "Predicted Australia"
+    },
+    {
+      "expected_code": "nz",
+      "expected_country": "New Zealand",
+      "test_file": "nz_commons_006.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "New Zealand",
+      "predicted_code": "nz",
+      "top1_code": "nz",
+      "top1_confidence_percent": 98.66,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        637
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9996,
+        "rejection_code": null
+      },
+      "inference_time_ms": 166.75,
+      "message": "Predicted New Zealand"
+    },
+    {
+      "expected_code": "in",
+      "expected_country": "India",
+      "test_file": "in_commons_007.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Venezuela",
+      "predicted_code": "ve",
+      "top1_code": "ve",
+      "top1_confidence_percent": 62.11,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": null,
+      "original_dimensions": [
+        208,
+        311
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9937,
+        "rejection_code": null
+      },
+      "inference_time_ms": 137.29,
+      "message": "Predicted Venezuela"
+    },
+    {
+      "expected_code": "in",
+      "expected_country": "India",
+      "test_file": "in_commons_010.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "nl",
+      "top1_confidence_percent": 28.34,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 151.34,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "ca",
+      "expected_country": "Canada",
+      "test_file": "ca_commons_010.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Canada",
+      "predicted_code": "ca",
+      "top1_code": "ca",
+      "top1_confidence_percent": 49.43,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 1.0,
+        "rejection_code": null
+      },
+      "inference_time_ms": 149.29,
+      "message": "Predicted Canada"
+    },
+    {
+      "expected_code": "jp",
+      "expected_country": "Japan",
+      "test_file": "jp_commons_006.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Japan",
+      "predicted_code": "jp",
+      "top1_code": "jp",
+      "top1_confidence_percent": 34.79,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9905,
+        "rejection_code": null
+      },
+      "inference_time_ms": 168.29,
+      "message": "Predicted Japan"
+    },
+    {
+      "expected_code": "jp",
+      "expected_country": "Japan",
+      "test_file": "jp_commons_010.jpg",
+      "status": "uncertain",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "jp",
+      "top1_confidence_percent": 36.42,
+      "top1_correct": true,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.8651,
+        "rejection_code": null
+      },
+      "inference_time_ms": 154.05,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "de",
+      "expected_country": "Germany",
+      "test_file": "de_commons_007.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "de",
+      "top1_confidence_percent": 29.9,
+      "top1_correct": true,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        720
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 1.0,
+        "rejection_code": null
+      },
+      "inference_time_ms": 166.26,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "de",
+      "expected_country": "Germany",
+      "test_file": "de_curated_103.png",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Germany",
+      "predicted_code": "de",
+      "top1_code": "de",
+      "top1_confidence_percent": 99.04,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        576
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 149.75,
+      "message": "Predicted Germany"
+    },
+    {
+      "expected_code": "fr",
+      "expected_country": "France",
+      "test_file": "fr_p2_202.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "tt",
+      "top1_confidence_percent": 31.74,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        1335
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9995,
+        "rejection_code": null
+      },
+      "inference_time_ms": 211.72,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "id",
+      "expected_country": "Indonesia",
+      "test_file": "id_commons_012.webp",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Indonesia",
+      "predicted_code": "id",
+      "top1_code": "id",
+      "top1_confidence_percent": 61.33,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        800,
+        534
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9998,
+        "rejection_code": null
+      },
+      "inference_time_ms": 1109.85,
+      "message": "Predicted Indonesia"
+    },
+    {
+      "expected_code": "id",
+      "expected_country": "Indonesia",
+      "test_file": "id_commons_014.png",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Indonesia",
+      "predicted_code": "id",
+      "top1_code": "id",
+      "top1_confidence_percent": 72.87,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 180.7,
+      "message": "Predicted Indonesia"
+    },
+    {
+      "expected_code": "mc",
+      "expected_country": "Monaco",
+      "test_file": "mc_commons_003.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Thailand",
+      "predicted_code": "th",
+      "top1_code": "th",
+      "top1_confidence_percent": 38.03,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        1280
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9997,
+        "rejection_code": null
+      },
+      "inference_time_ms": 282.77,
+      "message": "Predicted Thailand"
+    },
+    {
+      "expected_code": "mc",
+      "expected_country": "Monaco",
+      "test_file": "mc_commons_011.png",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Monaco",
+      "predicted_code": "mc",
+      "top1_code": "mc",
+      "top1_confidence_percent": 51.93,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        768
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 307.2,
+      "message": "Predicted Monaco"
+    },
+    {
+      "expected_code": "td",
+      "expected_country": "Chad",
+      "test_file": "td_commons_003.png",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Romania",
+      "predicted_code": "ro",
+      "top1_code": "ro",
+      "top1_confidence_percent": 69.1,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": null,
+      "original_dimensions": [
+        200,
+        137
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9975,
+        "rejection_code": null
+      },
+      "inference_time_ms": 167.63,
+      "message": "Predicted Romania"
+    },
+    {
+      "expected_code": "ro",
+      "expected_country": "Romania",
+      "test_file": "ro_p2_200.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "cm",
+      "top1_confidence_percent": 22.39,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        638
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9915,
+        "rejection_code": null
+      },
+      "inference_time_ms": 233.42,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "ie",
+      "expected_country": "Ireland",
+      "test_file": "ie_commons_002.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "gy",
+      "top1_confidence_percent": 12.84,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        692
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.7574,
+        "rejection_code": null
+      },
+      "inference_time_ms": 217.28,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "ci",
+      "expected_country": "Côte d'Ivoire",
+      "test_file": "ci_commons_004.jpg",
+      "status": "confident",
+      "identified": true,
+      "predicted_country": "Côte d'Ivoire",
+      "predicted_code": "ci",
+      "top1_code": "ci",
+      "top1_confidence_percent": 95.94,
+      "top1_correct": true,
+      "accepted_correct": true,
+      "rejection_code": null,
+      "original_dimensions": [
+        960,
+        720
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9971,
+        "rejection_code": null
+      },
+      "inference_time_ms": 214.6,
+      "message": "Predicted Côte d'Ivoire"
+    },
+    {
+      "expected_code": "ci",
+      "expected_country": "Côte d'Ivoire",
+      "test_file": "ci_curated_102.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "il",
+      "top1_confidence_percent": 5.84,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9909,
+        "rejection_code": null
+      },
+      "inference_time_ms": 222.73,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "nl",
+      "expected_country": "Netherlands",
+      "test_file": "nl_commons_004.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "ng",
+      "top1_confidence_percent": 22.12,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        662
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9995,
+        "rejection_code": null
+      },
+      "inference_time_ms": 215.34,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "nl",
+      "expected_country": "Netherlands",
+      "test_file": "nl_commons_012.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "az",
+      "top1_confidence_percent": 12.77,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        1057
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9993,
+        "rejection_code": null
+      },
+      "inference_time_ms": 261.77,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "lu",
+      "expected_country": "Luxembourg",
+      "test_file": "lu_commons_007.png",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "mu",
+      "top1_confidence_percent": 33.55,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        540
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 1.0,
+        "rejection_code": null
+      },
+      "inference_time_ms": 264.01,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "lu",
+      "expected_country": "Luxembourg",
+      "test_file": "lu_commons_008.png",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "uy",
+      "top1_confidence_percent": 12.68,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        480
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9998,
+        "rejection_code": null
+      },
+      "inference_time_ms": 189.56,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "ru",
+      "expected_country": "Russia",
+      "test_file": "ru_commons_006.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "kp",
+      "top1_confidence_percent": 11.41,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.4379,
+        "rejection_code": null
+      },
+      "inference_time_ms": 180.94,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "sk",
+      "expected_country": "Slovakia",
+      "test_file": "sk_commons_003.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "mw",
+      "top1_confidence_percent": 13.16,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        800,
+        600
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9974,
+        "rejection_code": null
+      },
+      "inference_time_ms": 169.09,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "sk",
+      "expected_country": "Slovakia",
+      "test_file": "sk_commons_004.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "id",
+      "top1_confidence_percent": 27.84,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        720
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9039,
+        "rejection_code": null
+      },
+      "inference_time_ms": 189.71,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "si",
+      "expected_country": "Slovenia",
+      "test_file": "si_commons_002.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "si",
+      "top1_confidence_percent": 12.65,
+      "top1_correct": true,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        720
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 178.84,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    },
+    {
+      "expected_code": "si",
+      "expected_country": "Slovenia",
+      "test_file": "si_commons_009.jpg",
+      "status": "unidentifiable",
+      "identified": false,
+      "predicted_country": null,
+      "predicted_code": null,
+      "top1_code": "se",
+      "top1_confidence_percent": 10.06,
+      "top1_correct": false,
+      "accepted_correct": false,
+      "rejection_code": "LOW_CLASSIFICATION_CONFIDENCE",
+      "original_dimensions": [
+        960,
+        1440
+      ],
+      "processed_dimensions": [
+        224,
+        224
+      ],
+      "flag_validation_result": {
+        "is_valid": true,
+        "status": "valid",
+        "flag_probability": 0.9999,
+        "rejection_code": null
+      },
+      "inference_time_ms": 226.71,
+      "message": "The flag was detected, but the country could not be identified reliably."
+    }
+  ],
+  "transform_stress_results": [
+    {
+      "case": "us_rotated_12deg",
+      "expected_code": "us",
+      "status": "unidentifiable",
+      "top1_code": "lt",
+      "top1_correct": false
+    },
+    {
+      "case": "us_sky_background",
+      "expected_code": "us",
+      "status": "unidentifiable",
+      "top1_code": "kh",
+      "top1_correct": false
+    },
+    {
+      "case": "in_rotated_12deg",
+      "expected_code": "in",
+      "status": "confident",
+      "top1_code": "ve",
+      "top1_correct": false
+    },
+    {
+      "case": "in_sky_background",
+      "expected_code": "in",
+      "status": "confident",
+      "top1_code": "ve",
+      "top1_correct": false
+    },
+    {
+      "case": "ca_rotated_12deg",
+      "expected_code": "ca",
+      "status": "confident",
+      "top1_code": "ca",
+      "top1_correct": true
+    },
+    {
+      "case": "ca_sky_background",
+      "expected_code": "ca",
+      "status": "confident",
+      "top1_code": "ca",
+      "top1_correct": true
+    },
+    {
+      "case": "au_rotated_12deg",
+      "expected_code": "au",
+      "status": "unidentifiable",
+      "top1_code": "au",
+      "top1_correct": true
+    },
+    {
+      "case": "au_sky_background",
+      "expected_code": "au",
+      "status": "confident",
+      "top1_code": "au",
+      "top1_correct": true
+    },
+    {
+      "case": "jp_rotated_12deg",
+      "expected_code": "jp",
+      "status": "unidentifiable",
+      "top1_code": "ae",
+      "top1_correct": false
+    },
+    {
+      "case": "jp_sky_background",
+      "expected_code": "jp",
+      "status": "unidentifiable",
+      "top1_code": "jp",
+      "top1_correct": true
+    }
+  ],
+  "non_flag_rejection_total": 17,
+  "non_flag_rejected_count": 17,
+  "non_flag_checks": [
+    {
+      "case": "nonflag_0001.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0002.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0003.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0004.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0005.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0006.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0007.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0008.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0009.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0010.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0011.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0012.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0013.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0014.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "nonflag_0015.jpg",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "random_noise",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    },
+    {
+      "case": "blank_white",
+      "status": "non_flag",
+      "identified": false,
+      "rejected": true,
+      "message": "This image does not appear to contain a recognizable national flag."
+    }
+  ],
+  "unclear_and_corrupted_checks": [
+    {
+      "case": "corrupted_bytes",
+      "rejected": true
+    },
+    {
+      "case": "very_small_24x16",
+      "status": "unclear",
+      "rejected": true,
+      "message": "The image resolution is too low."
+    },
+    {
+      "case": "blurry_flag",
+      "status": "unclear",
+      "rejected": true,
+      "message": "The image is too blurry to identify the flag."
+    },
+    {
+      "case": "partially_visible_72pct_occluded",
+      "status": "unclear",
+      "rejected_or_uncertain": true,
+      "message": "The flag is only partially visible."
+    }
+  ],
+  "missing_official_flag_assets": []
+}

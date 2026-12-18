@@ -1,0 +1,222 @@
+{
+  "phase_b_leakage": {
+    "exact_cross_split": 0,
+    "near_dup_cross_split": 0
+  },
+  "prod_v2_on_cleaned_splits": {
+    "validation": {
+      "total": 217,
+      "top1_accuracy": 0.447,
+      "top3_accuracy": 0.5622,
+      "accepted_count": 99,
+      "accepted_coverage": 0.4562,
+      "accepted_precision": 0.8081,
+      "correct_coverage": 0.3687,
+      "false_acceptance_rate": 0.0876,
+      "false_rejection_of_top1_correct": 17
+    },
+    "test": {
+      "total": 217,
+      "top1_accuracy": 0.4747,
+      "top3_accuracy": 0.576,
+      "accepted_count": 106,
+      "accepted_coverage": 0.4885,
+      "accepted_precision": 0.783,
+      "correct_coverage": 0.3825,
+      "false_acceptance_rate": 0.106,
+      "false_rejection_of_top1_correct": 20
+    }
+  },
+  "similar_flag_groups_val_plus_test": {
+    "US_vs_Liberia": {
+      "per_country": {
+        "us_united_states": {
+          "total": 2,
+          "top1_correct": 1,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 0,
+          "accepted_correct": 0
+        },
+        "lr_liberia": {
+          "total": 2,
+          "top1_correct": 1,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 1
+        }
+      },
+      "total": 4,
+      "top1_correct": 2,
+      "accepted_correct": 1,
+      "accepted": 1,
+      "sibling_confused": 0,
+      "top1_acc": 0.5
+    },
+    "Australia_vs_NZ": {
+      "per_country": {
+        "au_australia": {
+          "total": 3,
+          "top1_correct": 2,
+          "top1_acc": 0.6667,
+          "sibling_confused": 0,
+          "accepted": 3,
+          "accepted_correct": 2
+        },
+        "nz_new_zealand": {
+          "total": 2,
+          "top1_correct": 1,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 1
+        }
+      },
+      "total": 5,
+      "top1_correct": 3,
+      "accepted_correct": 3,
+      "accepted": 4,
+      "sibling_confused": 0,
+      "top1_acc": 0.6
+    },
+    "Indonesia_vs_Monaco": {
+      "per_country": {
+        "id_indonesia": {
+          "total": 4,
+          "top1_correct": 2,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 2,
+          "accepted_correct": 2
+        },
+        "mc_monaco": {
+          "total": 4,
+          "top1_correct": 1,
+          "top1_acc": 0.25,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 0
+        }
+      },
+      "total": 8,
+      "top1_correct": 3,
+      "accepted_correct": 2,
+      "accepted": 3,
+      "sibling_confused": 0,
+      "top1_acc": 0.375
+    },
+    "Chad_vs_Romania": {
+      "per_country": {
+        "td_chad": {
+          "total": 2,
+          "top1_correct": 0,
+          "top1_acc": 0.0,
+          "sibling_confused": 2,
+          "accepted": 2,
+          "accepted_correct": 0
+        },
+        "ro_romania": {
+          "total": 2,
+          "top1_correct": 0,
+          "top1_acc": 0.0,
+          "sibling_confused": 0,
+          "accepted": 0,
+          "accepted_correct": 0
+        }
+      },
+      "total": 4,
+      "top1_correct": 0,
+      "accepted_correct": 0,
+      "accepted": 2,
+      "sibling_confused": 2,
+      "top1_acc": 0.0
+    },
+    "Ireland_vs_Cote_dIvoire": {
+      "per_country": {
+        "ie_ireland": {
+          "total": 3,
+          "top1_correct": 0,
+          "top1_acc": 0.0,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 0
+        },
+        "ci_cote_divoire": {
+          "total": 4,
+          "top1_correct": 2,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 2,
+          "accepted_correct": 2
+        }
+      },
+      "total": 7,
+      "top1_correct": 2,
+      "accepted_correct": 2,
+      "accepted": 3,
+      "sibling_confused": 0,
+      "top1_acc": 0.2857
+    },
+    "Netherlands_vs_Luxembourg": {
+      "per_country": {
+        "nl_netherlands": {
+          "total": 3,
+          "top1_correct": 0,
+          "top1_acc": 0.0,
+          "sibling_confused": 0,
+          "accepted": 0,
+          "accepted_correct": 0
+        },
+        "lu_luxembourg": {
+          "total": 4,
+          "top1_correct": 0,
+          "top1_acc": 0.0,
+          "sibling_confused": 1,
+          "accepted": 0,
+          "accepted_correct": 0
+        }
+      },
+      "total": 7,
+      "top1_correct": 0,
+      "accepted_correct": 0,
+      "accepted": 0,
+      "sibling_confused": 1,
+      "top1_acc": 0.0
+    },
+    "Russia_vs_Slovakia_vs_Slovenia": {
+      "per_country": {
+        "ru_russia": {
+          "total": 3,
+          "top1_correct": 1,
+          "top1_acc": 0.3333,
+          "sibling_confused": 1,
+          "accepted": 1,
+          "accepted_correct": 1
+        },
+        "sk_slovakia": {
+          "total": 4,
+          "top1_correct": 1,
+          "top1_acc": 0.25,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 1
+        },
+        "si_slovenia": {
+          "total": 4,
+          "top1_correct": 2,
+          "top1_acc": 0.5,
+          "sibling_confused": 0,
+          "accepted": 1,
+          "accepted_correct": 1
+        }
+      },
+      "total": 11,
+      "top1_correct": 4,
+      "accepted_correct": 3,
+      "accepted": 3,
+      "sibling_confused": 1,
+      "top1_acc": 0.3636
+    }
+  }
+}

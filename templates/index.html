@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GlobalFlag AI — Country Flag Recognition</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body
+  data-max-upload-bytes="{{ max_upload_mb * 1024 * 1024 }}"
+  data-allowed-extensions="{{ allowed_extensions | join(',') }}"
+  data-flag-base-url="{{ url_for('static', filename='flags/') }}"
+  data-device-token="{{ device_token or '' }}"
+>
+  <div class="app-shell">
+    <header class="top-nav">
+      <div class="nav-inner">
+        <a href="#home" class="brand" id="brand-home-link" aria-label="GlobalFlag AI Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 22V4" />
+              <path d="M4 4h11l-1.5 4.5L19 13H4" />
+            </svg>
+          </span>
+          <span class="brand-text">GlobalFlag AI</span>
+        </a>
+
+        <nav class="liquid-tabs" role="tablist" aria-label="Primary navigation">
+          <div class="liquid-indicator" id="liquid-indicator" aria-hidden="true"></div>
+          <button
+            type="button"
+            class="liquid-tab is-active"
+            id="tab-home"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-home"
+            data-tab="home"
+          >
+            Home
+          </button>
+          <button
+            type="button"
+            class="liquid-tab"
+            id="tab-history"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-history"
+            data-tab="history"
+          >
+            History
+          </button>
+          <button
+            type="button"
+            class="liquid-tab"
+            id="tab-about"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-about"
+            data-tab="about"
+          >
+            About
+          </button>
+        </nav>
+
+        <div class="nav-controls">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="mercury-toggle"
+            role="switch"
+            aria-checked="true"
+            aria-label="Toggle dark mode"
+            title="Switch theme"
+          >
+            <span class="mercury-track">
+              <span class="mercury-icon mercury-icon-sun" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                </svg>
+              </span>
+              <span class="mercury-icon mercury-icon-moon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+                </svg>
+              </span>
+              <span class="mercury-thumb" aria-hidden="true"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <div class="panels-viewport" id="panels-viewport">
+        <!-- HOME TAB -->
+        <section
+          id="panel-home"
+          class="tab-panel is-active home-panel"
+          role="tabpanel"
+          aria-labelledby="tab-home"
+        >
+          <div class="hero-block">
+            <h1 class="hero-title">GlobalFlag AI</h1>
+            <p class="hero-subtitle">Discover the country behind every flag.</p>
+          </div>
+
+          <div class="stage-area" id="stage-area">
+            <!-- Idle State -->
+            <div id="stage-idle" class="stage-card stage-idle">
+              <div class="idle-reticle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 8V6a2 2 0 0 1 2-2h2" />
+                  <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+                  <path d="M20 16v2a2 2 0 0 1-2 2h-2" />
+                  <path d="M8 20H6a2 2 0 0 1-2-2v-2" />
+                  <path d="M8 15V7h7l-1.2 3L17 13H8" />
+                </svg>
+              </div>
+              <p class="idle-headline">Ready to identify a national flag</p>
+              <p class="idle-hint">
+                Attach, drop, or paste (Ctrl+V) a flag image below ({{ allowed_extensions|join(', ')|upper }} &bull; max {{ max_upload_mb }} MB).
+              </p>
+            </div>
+
+            <!-- Face ID-Inspired Scanning State -->
+            <div id="stage-scanning" class="stage-card stage-scanning hidden" aria-live="polite">
+              <div class="scan-frame">
+                <span class="scan-corner corner-tl" aria-hidden="true"></span>
+                <span class="scan-corner corner-tr" aria-hidden="true"></span>
+                <span class="scan-corner corner-bl" aria-hidden="true"></span>
+                <span class="scan-corner corner-br" aria-hidden="true"></span>
+                <img id="scan-preview-img" class="scan-preview-img" alt="Flag currently being scanned" />
+                <div class="scan-beam" id="scan-beam" aria-hidden="true"></div>
+              </div>
+              <div class="scan-status">
+                <span class="scan-status-text">Identifying country</span>
+                <span class="bouncing-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Result State (Confident or Unidentifiable) -->
+            <div id="stage-result" class="stage-card stage-result hidden" aria-live="polite">
+              <!-- Confident Result -->
+              <div id="result-identified" class="result-identified hidden">
+                <p class="result-kicker">Country</p>
+                <div class="result-country-row">
+                  <h2 id="result-country-name" class="result-country-name">—</h2>
+                  <button
+                    type="button"
+                    id="copy-country-btn"
+                    class="copy-country-btn"
+                    aria-label="Copy predicted country name"
+                    title="Copy country name"
+                  >
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                  <span id="copy-country-feedback" class="copy-feedback hidden" role="status">Copied</span>
+                </div>
+
+                <div class="result-flag-wrap">
+                  <img id="result-flag-img" class="result-flag-img" alt="" />
+                  <span id="result-flag-fallback" class="result-flag-fallback hidden">Official flag image unavailable</span>
+                </div>
+
+                <div class="confidence-block">
+                  <div class="confidence-ring-row">
+                    <div class="confidence-ring" aria-hidden="true">
+                      <svg viewBox="0 0 44 44" width="44" height="44">
+                        <circle class="ring-track" cx="22" cy="22" r="18" />
+                        <circle class="ring-progress" id="confidence-ring-circle" cx="22" cy="22" r="18" />
+                      </svg>
+                    </div>
+                    <div class="confidence-text-group">
+                      <span class="confidence-label">Confidence</span>
+                      <strong id="result-confidence-pct" class="result-confidence-pct">0%</strong>
+                    </div>
+                  </div>
+                  <div class="confidence-bar-track" aria-hidden="true">
+                    <div id="result-confidence-bar" class="confidence-bar-fill"></div>
+                  </div>
+                </div>
+
+                <button type="button" id="scan-another-btn" class="btn-reset-scan">
+                  Scan Another Flag
+                </button>
+                <p id="diagnostic-dims" class="diagnostic-dims hidden"></p>
+              </div>
+
+              <!-- Uncertain / Unidentifiable Result -->
+              <div id="result-unidentifiable" class="result-unidentifiable hidden">
+                <div class="unidentifiable-badge" aria-hidden="true">!</div>
+                <h2 id="unidentifiable-message" class="unidentifiable-title">The flag was detected, but the country could not be identified reliably.</h2>
+                <p id="unidentifiable-reason" class="unidentifiable-reason hidden"></p>
+                <button type="button" id="retry-another-btn" class="btn-reset-scan">
+                  Try Another Image
+                </button>
+                <p id="unidentifiable-dims" class="diagnostic-dims hidden"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HISTORY TAB -->
+        <section
+          id="panel-history"
+          class="tab-panel hidden"
+          role="tabpanel"
+          aria-labelledby="tab-history"
+        >
+          <div class="panel-card history-panel">
+            <div class="history-top-row">
+              <div>
+                <h2 class="panel-title">Prediction History</h2>
+                <p class="panel-desc">Private per-device history stored locally in SQLite. Uploaded files are never saved.</p>
+              </div>
+              <div class="history-header-actions">
+                <span class="stat-pill">
+                  Total: <strong id="total-predictions-count">0</strong>
+                </span>
+                <button
+                  type="button"
+                  id="clear-history-btn"
+                  class="btn-outline-danger"
+                  disabled
+                >
+                  Clear History
+                </button>
+              </div>
+            </div>
+
+            <div id="clear-confirm-bar" class="confirm-banner hidden" role="region" aria-label="Confirm clearing history">
+              <span>Permanently clear prediction history for this device?</span>
+              <div class="confirm-actions">
+                <button type="button" id="confirm-clear-btn" class="btn-solid-danger">Confirm Clear</button>
+                <button type="button" id="cancel-clear-btn" class="btn-subtle">Cancel</button>
+              </div>
+            </div>
+
+            <div class="frequent-countries-row">
+              <span class="frequent-label">Most Predicted:</span>
+              <div id="top-countries-list" class="frequent-chips">
+                <span class="muted-text">No predictions recorded yet.</span>
+              </div>
+            </div>
+
+            <div class="history-toolbar">
+              <input
+                id="history-search"
+                class="toolbar-input"
+                type="search"
+                placeholder="Search country or filename..."
+                aria-label="Search prediction history"
+              />
+              <select
+                id="history-confidence-filter"
+                class="toolbar-select"
+                aria-label="Filter by confidence"
+              >
+                <option value="">All Confidence</option>
+                <option value="high">High (&ge; 80%)</option>
+                <option value="confident">Confident (&ge; 60%)</option>
+                <option value="uncertain">Uncertain (&lt; 60%)</option>
+              </select>
+              <input
+                id="history-date-filter"
+                class="toolbar-date"
+                type="date"
+                aria-label="Filter by date"
+              />
+              <button type="button" id="reset-filters-btn" class="btn-subtle">Reset</button>
+            </div>
+
+            <div id="history-loading" class="history-loading hidden" aria-live="polite">
+              <span class="flipping-square" aria-hidden="true"></span>
+              <span>Loading history...</span>
+            </div>
+
+            <div id="history-empty" class="history-empty">
+              <p>No prediction records match this device's current view.</p>
+            </div>
+
+            <div id="history-table-wrap" class="history-table-wrap hidden">
+              <table class="history-table">
+                <thead>
+                  <tr>
+                    <th>Country</th>
+                    <th>Confidence</th>
+                    <th>Filename</th>
+                    <th>Date &amp; Time</th>
+                    <th class="col-action">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="history-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT TAB -->
+        <section
+          id="panel-about"
+          class="tab-panel hidden"
+          role="tabpanel"
+          aria-labelledby="tab-about"
+        >
+          <div class="panel-card about-panel">
+            <div class="about-header-row">
+              <div>
+                <h2 class="panel-title">About GlobalFlag AI</h2>
+                <p class="about-lead">
+                  GlobalFlag AI is an AI-powered national flag recognition application designed to analyze uploaded images and predict the most likely country across <strong>{{ num_classes if model_ready else 195 }} country classes</strong> based on learned visual patterns.
+                </p>
+              </div>
+              <button type="button" id="open-disclaimer-from-about-btn" class="btn-about-disclaimer">
+                View Complete Disclaimer
+              </button>
+            </div>
+
+            <div class="about-grid">
+              <article class="about-item">
+                <h3>Purpose &amp; Overview</h3>
+                <p>
+                  Built for educational, experimental, and informational exploration, GlobalFlag AI identifies national flags from clean illustrations and everyday photographs. Because real-world conditions vary widely, the system does not claim to recognize every flag perfectly and reports uncertainty when evidence is insufficient.
+                </p>
+              </article>
+
+              <article class="about-item">
+                <h3>Model &amp; Training Data</h3>
+                <p>
+                  Powered by a <strong>MobileNetV2</strong> convolutional neural network trained via <strong>Transfer Learning</strong> on a curated dataset of <strong>3,000+ training images</strong> covering <strong>{{ num_classes if model_ready else 195 }}</strong> sovereign country classes, analyzing colors, stripes, cantons, emblems, and spatial proportions.
+                </p>
+              </article>
+
+              <article class="about-item">
+                <h3>Image Recognition Process</h3>
+                <p>
+                  Uploaded or pasted images (with optional manual <strong>Crop Flag</strong> framing) undergo in-memory validation for format, resolution, clarity, and flag presence, aspect-ratio-preserving resizing to 224&times;224 RGB, MobileNetV2 inference, and confidence calibration. Uploaded files are never written to disk.
+                </p>
+              </article>
+
+              <article class="about-item">
+                <h3>Similar-Flag Verification</h3>
+                <p>
+                  Dedicated <strong>20-group visual disambiguation</strong> logic inspects subtle distinguishing cues—such as star counts and positions, coats of arms, stripe proportions, and blue/red shade differences—across closely resembling flags (for example, USA vs. Liberia, Australia vs. New Zealand, and Indonesia vs. Monaco).
+                </p>
+              </article>
+
+              <article class="about-item">
+                <h3>Accuracy Limitations</h3>
+                <p>
+                  Damaged, blurry, wrinkled, poorly lit, distant, partially occluded, or modified flags, as well as multi-flag or cluttered scenes and non-sovereign historical/regional designs, can reduce accuracy or trigger uncertainty warnings. Historical evaluations measured ~98.46% Top-1 on clean official flag assets and ~41.55% Top-1 on an earlier independent real-world photo set; results depend heavily on image quality.
+                </p>
+              </article>
+
+              <article class="about-item">
+                <h3>Technologies Used</h3>
+                <div class="tech-pills" aria-label="Technologies used">
+                  <span class="tech-pill">Python</span>
+                  <span class="tech-pill">TensorFlow / Keras</span>
+                  <span class="tech-pill">MobileNetV2</span>
+                  <span class="tech-pill">Transfer Learning</span>
+                  <span class="tech-pill">OpenCV</span>
+                  <span class="tech-pill">Flask</span>
+                  <span class="tech-pill">HTML, CSS &amp; JavaScript</span>
+                  <span class="tech-pill">SQLite</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="about-disclaimer-box" id="about-disclaimer-section">
+              <div class="about-disclaimer-head">
+                <h3>Disclaimer Summary</h3>
+                <span class="about-meta">
+                  Model Status: <strong>{{ 'Ready' if model_ready else 'Unavailable' }}</strong> &bull; Version {{ model_version }}
+                </span>
+              </div>
+              <p>
+                GlobalFlag AI predictions and confidence percentages are probabilistic estimates rather than guarantees. Confident results are stored privately per device in local SQLite history. Please verify critical flag identifications independently, or click <strong>View Complete Disclaimer</strong> above to inspect the full notice.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Fixed ChatGPT-Style Bottom Image Composer (visible across Result and History views) -->
+      <div class="composer-dock" id="composer-dock">
+        <div
+          id="composer-box"
+          class="composer-box"
+          aria-label="Flag image upload composer"
+        >
+          <input
+            id="file-input"
+            type="file"
+            accept=".png,.jpg,.jpeg,.webp,.bmp,image/png,image/jpeg,image/webp,image/bmp"
+            hidden
+          />
+
+          <div id="composer-preview-row" class="composer-preview-row hidden">
+            <div class="composer-thumb-card">
+              <img id="composer-thumb-img" class="composer-thumb-img" alt="Selected flag preview" />
+              <button
+                type="button"
+                id="remove-image-btn"
+                class="remove-image-btn"
+                aria-label="Remove selected image"
+                title="Remove image"
+              >
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div class="composer-file-meta">
+              <div class="composer-file-title-row">
+                <span id="composer-file-name" class="composer-file-name"></span>
+                <span id="composer-cropped-badge" class="crop-status-badge hidden">Cropped</span>
+              </div>
+              <span id="composer-file-size" class="composer-file-size"></span>
+            </div>
+            <div class="composer-preview-actions">
+              <button
+                type="button"
+                id="crop-flag-btn"
+                class="btn-composer-action"
+                aria-label="Crop flag region"
+                title="Select and crop flag region"
+              >
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2v14a2 2 0 0 0 2 2h14" />
+                  <path d="M18 22V8a2 2 0 0 0-2-2H2" />
+                </svg>
+                <span>Crop Flag</span>
+              </button>
+              <button
+                type="button"
+                id="restore-original-btn"
+                class="btn-composer-action btn-composer-restore hidden"
+                aria-label="Restore original uploaded image"
+                title="Restore original image"
+              >
+                Restore Original
+              </button>
+            </div>
+          </div>
+
+          <div class="composer-bar">
+            <button
+              type="button"
+              id="attach-btn"
+              class="attach-btn"
+              aria-label="Attach flag image"
+              title="Attach flag image"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+              </svg>
+            </button>
+
+            <div
+              id="composer-drop-prompt"
+              class="composer-drop-prompt"
+              role="button"
+              tabindex="0"
+              aria-label="Select or drag a flag image to identify"
+            >
+              <span id="composer-prompt-text">Drop, paste (Ctrl+V), or click to attach a flag image...</span>
+            </div>
+
+            <button
+              type="button"
+              id="clear-composer-btn"
+              class="clear-composer-btn hidden"
+              aria-label="Clear selected image"
+              title="Clear"
+            >
+              Clear
+            </button>
+
+            <!-- WhatsApp-Style Circular Send Button -->
+            <button
+              type="button"
+              id="send-btn"
+              class="whatsapp-send-btn"
+              aria-label="Send flag image for identification"
+              title="Identify flag"
+              disabled
+            >
+              <svg class="send-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- 3D Glassmorphic Welcome & Disclaimer Modal (Appears on First Entry & Every Full Refresh) -->
+  <div
+    id="disclaimer-modal"
+    class="disclaimer-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="disclaimer-title"
+  >
+    <div class="disclaimer-scene">
+      <div class="disclaimer-dialog">
+        <div class="disclaimer-header">
+          <div class="disclaimer-header-badge">
+            <span class="disclaimer-shield-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 22V4" />
+                <path d="M4 4h11l-1.5 4.5L19 13H4" />
+              </svg>
+            </span>
+            <div>
+              <h2 id="disclaimer-title" class="disclaimer-title">Welcome to GlobalFlag AI</h2>
+              <p class="disclaimer-lead">
+                GlobalFlag AI is an AI-powered national flag recognition application designed to identify flags belonging to 195 countries.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="disclaimer-body">
+          <div class="disclaimer-tech-grid">
+            <div class="d3d-card">
+              <span class="d3d-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                </svg>
+              </span>
+              <h3>1. MobileNetV2 Architecture</h3>
+              <p>A lightweight convolutional neural network architecture designed for efficient image recognition.</p>
+            </div>
+
+            <div class="d3d-card">
+              <span class="d3d-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </span>
+              <h3>2. Transfer Learning</h3>
+              <p>A pretrained model is adapted to recognize national flag patterns and visual characteristics.</p>
+            </div>
+
+            <div class="d3d-card">
+              <span class="d3d-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                </svg>
+              </span>
+              <h3>3. Training Dataset</h3>
+              <p>The model was trained using more than 3,000 flag images representing 195 countries.</p>
+            </div>
+
+            <div class="d3d-card">
+              <span class="d3d-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </span>
+              <h3>4. Visual Recognition</h3>
+              <p>It analyzes image characteristics such as colors, patterns, symbols, shapes, and other distinguishing features to predict the corresponding country.</p>
+            </div>
+
+            <div class="d3d-card d3d-card-wide">
+              <span class="d3d-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="8" cy="12" r="5" />
+                  <circle cx="16" cy="12" r="5" />
+                </svg>
+              </span>
+              <h3>5. Similar-Flag Analysis</h3>
+              <p>Additional visual verification logic helps distinguish visually similar national flags across overlapping color stripes, star layouts, and national emblems.</p>
+            </div>
+          </div>
+
+          <div class="disclaimer-callout-grid">
+            <div class="d3d-card d3d-card-warning">
+              <div class="d3d-section-head">
+                <span class="d3d-icon d3d-icon-warn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                </span>
+                <h3>Important Disclaimer</h3>
+              </div>
+              <ul class="disclaimer-list">
+                <li>AI predictions are not guaranteed to be correct.</li>
+                <li>Damaged, blurred, cropped, distorted, poorly illuminated, or low-resolution flags may produce incorrect results.</li>
+                <li>Images containing multiple flags, complex backgrounds, partial flags, or irrelevant objects may affect recognition.</li>
+                <li>Flags with very similar colors and designs may be difficult to distinguish.</li>
+                <li>Historical flag designs, regional flags, unofficial flags, and modified flag designs may not be recognized correctly.</li>
+                <li>An image that does not contain a national flag may be rejected or incorrectly classified.</li>
+                <li>The displayed confidence score represents the model's prediction confidence, not a guarantee of correctness.</li>
+              </ul>
+            </div>
+
+            <div class="d3d-card d3d-card-accuracy">
+              <div class="d3d-section-head">
+                <span class="d3d-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18" />
+                    <path d="M18 9l-5 5-4-4-3 3" />
+                  </svg>
+                </span>
+                <h3>Accuracy Information</h3>
+              </div>
+              <div class="accuracy-metrics">
+                <div class="accuracy-stat">
+                  <span class="accuracy-stat-label">Clean official flag evaluation</span>
+                  <strong class="accuracy-stat-value">~98.46% Top-1</strong>
+                  <span class="accuracy-stat-note">Previously reported internal clean-asset evaluation</span>
+                </div>
+                <div class="accuracy-stat">
+                  <span class="accuracy-stat-label">Real-world photograph evaluation</span>
+                  <strong class="accuracy-stat-value">~41.55% Top-1</strong>
+                  <span class="accuracy-stat-note">Earlier independent real-world test set</span>
+                </div>
+              </div>
+              <p class="accuracy-caveat">
+                Results vary significantly depending on image quality, framing, dataset composition, and evaluation conditions. Historical benchmark figures are shared for transparency and do not represent guaranteed performance on every uploaded photo.
+              </p>
+              <div class="final-notice-box">
+                <strong>Final Notice:</strong> GlobalFlag AI is developed for educational, experimental, and informational purposes. Users should independently verify important identification results.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="disclaimer-footer">
+          <button type="button" id="disclaimer-close-btn" class="btn-disclaimer-close">
+            Close
+          </button>
+          <button type="button" id="disclaimer-agree-btn" class="btn-disclaimer-agree">
+            Agree &amp; Continue
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Manual Flag Crop Dialog -->
+  <div
+    id="crop-modal"
+    class="crop-modal hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="crop-modal-title"
+  >
+    <div class="crop-dialog">
+      <div class="crop-header">
+        <div>
+          <h2 id="crop-modal-title" class="crop-title">Crop Flag Region</h2>
+          <p class="crop-subtitle">Move or resize the box so the national flag fills the selection.</p>
+        </div>
+        <button
+          type="button"
+          id="crop-close-btn"
+          class="crop-close-btn"
+          aria-label="Cancel crop"
+          title="Close"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="crop-viewport" class="crop-viewport">
+        <div id="crop-image-wrap" class="crop-image-wrap">
+          <img id="crop-source-img" class="crop-source-img" alt="Original image for flag cropping" draggable="false" />
+          <div id="crop-selection" class="crop-selection" tabindex="0" aria-label="Movable crop selection box">
+            <span class="crop-grid" aria-hidden="true"></span>
+            <span class="crop-handle handle-nw" data-handle="nw" aria-label="Resize top-left"></span>
+            <span class="crop-handle handle-n" data-handle="n" aria-label="Resize top"></span>
+            <span class="crop-handle handle-ne" data-handle="ne" aria-label="Resize top-right"></span>
+            <span class="crop-handle handle-e" data-handle="e" aria-label="Resize right"></span>
+            <span class="crop-handle handle-se" data-handle="se" aria-label="Resize bottom-right"></span>
+            <span class="crop-handle handle-s" data-handle="s" aria-label="Resize bottom"></span>
+            <span class="crop-handle handle-sw" data-handle="sw" aria-label="Resize bottom-left"></span>
+            <span class="crop-handle handle-w" data-handle="w" aria-label="Resize left"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="crop-info-bar">
+        <div class="crop-live-wrap">
+          <canvas id="crop-live-canvas" class="crop-live-canvas" width="96" height="64" aria-label="Live cropped flag preview"></canvas>
+          <div class="crop-dims-group">
+            <span class="crop-live-label">Crop Preview</span>
+            <span id="crop-dims-label" class="crop-dims-label">—</span>
+          </div>
+        </div>
+        <div class="crop-actions">
+          <button type="button" id="crop-reset-btn" class="btn-crop-secondary">Reset Crop</button>
+          <button type="button" id="crop-cancel-btn" class="btn-crop-secondary">Cancel</button>
+          <button type="button" id="crop-apply-btn" class="btn-crop-primary">Apply Crop</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

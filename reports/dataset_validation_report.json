@@ -1,0 +1,1566 @@
+{
+  "configured_countries": 195,
+  "countries_with_images": 195,
+  "missing_country_folders": [],
+  "unknown_folders": [],
+  "total_valid_images": 1895,
+  "corrupted_images_count": 0,
+  "corrupted_files": [],
+  "exact_duplicates_within_count": 0,
+  "exact_duplicates_cross_count": 36,
+  "near_duplicates_within_count": 0,
+  "near_duplicates_cross_count": 784,
+  "min_images_per_country": 4,
+  "max_images_per_country": 14,
+  "mean_images_per_country": 9.72,
+  "underrepresented_threshold": 6,
+  "underrepresented_count": 3,
+  "underrepresented_classes": [
+    {
+      "code": "cf",
+      "name": "Central African Republic",
+      "folder": "cf_central_african_republic",
+      "count": 5
+    },
+    {
+      "code": "mu",
+      "name": "Mauritius",
+      "folder": "mu_mauritius",
+      "count": 4
+    },
+    {
+      "code": "td",
+      "name": "Chad",
+      "folder": "td_chad",
+      "count": 4
+    }
+  ],
+  "unsplittable_threshold": 3,
+  "unsplittable_count": 0,
+  "unsplittable_classes": [],
+  "similar_flag_pair_coverage": [
+    {
+      "pair": "Chad (td) vs Romania (ro)",
+      "count_a": 4,
+      "count_b": 7
+    },
+    {
+      "pair": "Indonesia (id) vs Monaco (mc)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Indonesia (id) vs Poland (pl)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Monaco (mc) vs Poland (pl)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Ireland (ie) vs Côte d'Ivoire (ci)",
+      "count_a": 14,
+      "count_b": 9
+    },
+    {
+      "pair": "Netherlands (nl) vs Luxembourg (lu)",
+      "count_a": 14,
+      "count_b": 12
+    },
+    {
+      "pair": "Australia (au) vs New Zealand (nz)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Slovenia (si) vs Slovakia (sk)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Andorra (ad) vs Moldova (md)",
+      "count_a": 11,
+      "count_b": 14
+    },
+    {
+      "pair": "Mali (ml) vs Guinea (gn)",
+      "count_a": 8,
+      "count_b": 8
+    },
+    {
+      "pair": "Bahrain (bh) vs Qatar (qa)",
+      "count_a": 13,
+      "count_b": 14
+    },
+    {
+      "pair": "Norway (no) vs Iceland (is)",
+      "count_a": 14,
+      "count_b": 14
+    },
+    {
+      "pair": "Colombia (co) vs Ecuador (ec)",
+      "count_a": 13,
+      "count_b": 14
+    },
+    {
+      "pair": "Colombia (co) vs Venezuela (ve)",
+      "count_a": 13,
+      "count_b": 14
+    },
+    {
+      "pair": "El Salvador (sv) vs Honduras (hn)",
+      "count_a": 10,
+      "count_b": 14
+    },
+    {
+      "pair": "El Salvador (sv) vs Nicaragua (ni)",
+      "count_a": 10,
+      "count_b": 8
+    }
+  ],
+  "exact_duplicates_within": [],
+  "exact_duplicates_cross": [
+    {
+      "sha256": "90a139d542de56046a7b0e1c819d46ab568349213ead9062d31bbef4006ee5de",
+      "occurrences": [
+        {
+          "folder": "ag_antigua_and_barbuda",
+          "filename": "ag_commons_006.jpg"
+        },
+        {
+          "folder": "dm_dominica",
+          "filename": "dm_commons_005.jpg"
+        },
+        {
+          "folder": "lc_saint_lucia",
+          "filename": "lc_commons_004.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "57faf427c608f8959d54a181f9b3671d7b3bcf9b5aa2ed9bf09c84c0a447b434",
+      "occurrences": [
+        {
+          "folder": "ag_antigua_and_barbuda",
+          "filename": "ag_commons_007.jpg"
+        },
+        {
+          "folder": "lc_saint_lucia",
+          "filename": "lc_commons_005.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "f1faec059e47fa47997c9469fae889ee709edc3faf3087c5b08a8c6cde1c1740",
+      "occurrences": [
+        {
+          "folder": "ao_angola",
+          "filename": "ao_commons_003.jpg"
+        },
+        {
+          "folder": "bw_botswana",
+          "filename": "bw_commons_005.jpg"
+        },
+        {
+          "folder": "cu_cuba",
+          "filename": "cu_commons_009.jpg"
+        },
+        {
+          "folder": "cz_czechia",
+          "filename": "cz_commons_003.jpg"
+        },
+        {
+          "folder": "dj_djibouti",
+          "filename": "dj_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "41931bd27654139b00aa439643ccbd90c4236b495edec28bdc12b9bfa1952ea4",
+      "occurrences": [
+        {
+          "folder": "bb_barbados",
+          "filename": "bb_commons_002.jpg"
+        },
+        {
+          "folder": "dm_dominica",
+          "filename": "dm_commons_002.jpg"
+        },
+        {
+          "folder": "kn_saint_kitts_and_nevis",
+          "filename": "kn_commons_006.jpg"
+        },
+        {
+          "folder": "lc_saint_lucia",
+          "filename": "lc_commons_002.jpg"
+        },
+        {
+          "folder": "tt_trinidad_and_tobago",
+          "filename": "tt_commons_002.jpg"
+        },
+        {
+          "folder": "vc_saint_vincent_and_the_grenadines",
+          "filename": "vc_commons_002.jpg"
+        },
+        {
+          "folder": "ve_venezuela",
+          "filename": "ve_commons_002.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "ed3482ebb80e7ef4ae97f5263d7a119eae28f32cc32680a6a83b9ee658cef6b6",
+      "occurrences": [
+        {
+          "folder": "bi_burundi",
+          "filename": "bi_commons_004.jpg"
+        },
+        {
+          "folder": "cv_cabo_verde",
+          "filename": "cv_commons_006.jpg"
+        },
+        {
+          "folder": "km_comoros",
+          "filename": "km_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "3c0159cdc9ca1780fcc166195152f8c3d1dc92261bf2d7f142c8e62356fad539",
+      "occurrences": [
+        {
+          "folder": "bj_benin",
+          "filename": "bj_commons_010.png"
+        },
+        {
+          "folder": "sl_sierra_leone",
+          "filename": "sl_commons_007.png"
+        }
+      ]
+    },
+    {
+      "sha256": "3a012f3186f789084aa0d84e430f616822a119f60d4de6288bf0f55957126b5c",
+      "occurrences": [
+        {
+          "folder": "bw_botswana",
+          "filename": "bw_commons_003.jpg"
+        },
+        {
+          "folder": "na_namibia",
+          "filename": "na_commons_002.jpg"
+        },
+        {
+          "folder": "nr_nauru",
+          "filename": "nr_commons_002.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "5e25d36939007ad2722454f27be5be904d8c5e542799aaf46ea4e8ae39fb62a7",
+      "occurrences": [
+        {
+          "folder": "bw_botswana",
+          "filename": "bw_commons_006.jpg"
+        },
+        {
+          "folder": "cv_cabo_verde",
+          "filename": "cv_commons_007.jpg"
+        },
+        {
+          "folder": "ga_gabon",
+          "filename": "ga_commons_006.jpg"
+        },
+        {
+          "folder": "ye_yemen",
+          "filename": "ye_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "4658cdab04b1e786dee5f5d7dfd96aa61029b63f7f55678e2685d49790f7cd05",
+      "occurrences": [
+        {
+          "folder": "ca_canada",
+          "filename": "ca_commons_007.jpg"
+        },
+        {
+          "folder": "cn_china",
+          "filename": "cn_commons_004.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "081ac7937ba80e4f903e4c880bae875f80d67f44eabf98db617b00169070f664",
+      "occurrences": [
+        {
+          "folder": "cd_democratic_republic_of_the_congo",
+          "filename": "cd_commons_002.jpg"
+        },
+        {
+          "folder": "cg_republic_of_the_congo",
+          "filename": "cg_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "ff195badc35cb9080d49dbfaa1a9408028d768047e40f59053fb81106b0ac6ba",
+      "occurrences": [
+        {
+          "folder": "cd_democratic_republic_of_the_congo",
+          "filename": "cd_commons_003.png"
+        },
+        {
+          "folder": "cg_republic_of_the_congo",
+          "filename": "cg_commons_004.png"
+        }
+      ]
+    },
+    {
+      "sha256": "74859e99ce9caaf1205b791bc9309d013ebed8654da6fd21f8acae909e90c144",
+      "occurrences": [
+        {
+          "folder": "cd_democratic_republic_of_the_congo",
+          "filename": "cd_commons_005.jpg"
+        },
+        {
+          "folder": "cf_central_african_republic",
+          "filename": "cf_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "d6da2b450196f0bf6fc8a6d9fdb02dd224ada53d27b7467d7864d1099a6b7289",
+      "occurrences": [
+        {
+          "folder": "cd_democratic_republic_of_the_congo",
+          "filename": "cd_commons_008.png"
+        },
+        {
+          "folder": "cg_republic_of_the_congo",
+          "filename": "cg_commons_006.png"
+        },
+        {
+          "folder": "ga_gabon",
+          "filename": "ga_commons_007.png"
+        }
+      ]
+    },
+    {
+      "sha256": "95ad0fde2faf3f520ec7cff2e846ef2f017dc31cf8e0781055b6d15518bbbe2b",
+      "occurrences": [
+        {
+          "folder": "cd_democratic_republic_of_the_congo",
+          "filename": "cd_commons_009.png"
+        },
+        {
+          "folder": "cg_republic_of_the_congo",
+          "filename": "cg_commons_007.png"
+        }
+      ]
+    },
+    {
+      "sha256": "9bbc55b992493fa396ff6e257084afdffb2201bd9dc0b02037d3b934abf429bd",
+      "occurrences": [
+        {
+          "folder": "cu_cuba",
+          "filename": "cu_commons_010.jpg"
+        },
+        {
+          "folder": "lr_liberia",
+          "filename": "lr_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "8b583a387c48644bc870faac0d8bd195cd06a9b2e6c28dff328bb75f35d31d46",
+      "occurrences": [
+        {
+          "folder": "cv_cabo_verde",
+          "filename": "cv_commons_009.jpg"
+        },
+        {
+          "folder": "ug_uganda",
+          "filename": "ug_commons_008.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "21de58872a05dde87f4a9576c0ddf525f61b413bf1afcc71d94fc21b8b696a0e",
+      "occurrences": [
+        {
+          "folder": "do_dominican_republic",
+          "filename": "do_commons_009.jpg"
+        },
+        {
+          "folder": "hn_honduras",
+          "filename": "hn_commons_007.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "3d34edba1247763da33f7087697ceb753b264a5147f7e9ccc55d5545d0a7ed50",
+      "occurrences": [
+        {
+          "folder": "dz_algeria",
+          "filename": "dz_commons_005.jpg"
+        },
+        {
+          "folder": "sn_senegal",
+          "filename": "sn_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "b88a1c5ff3774824594e71b079a93ec235f0c3c009c2a5784adcaefe3e983883",
+      "occurrences": [
+        {
+          "folder": "ga_gabon",
+          "filename": "ga_commons_005.jpg"
+        },
+        {
+          "folder": "gm_gambia",
+          "filename": "gm_commons_002.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "8d750594f78721710d98ec84eb6c678a2f8676302a981f97b870c6681e29c018",
+      "occurrences": [
+        {
+          "folder": "gh_ghana",
+          "filename": "gh_commons_010.jpg"
+        },
+        {
+          "folder": "hu_hungary",
+          "filename": "hu_commons_008.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "4491255b9092e31fcc0a191c29aa11983e09625d78a4ed712edc333373370fca",
+      "occurrences": [
+        {
+          "folder": "gn_guinea",
+          "filename": "gn_commons_003.jpg"
+        },
+        {
+          "folder": "gw_guinea_bissau",
+          "filename": "gw_commons_002.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "2e02c206d9584a130047061fbe69565d44149565439073c2804692bd11c10782",
+      "occurrences": [
+        {
+          "folder": "gn_guinea",
+          "filename": "gn_commons_004.png"
+        },
+        {
+          "folder": "gw_guinea_bissau",
+          "filename": "gw_commons_004.png"
+        }
+      ]
+    },
+    {
+      "sha256": "03372b6e03add0ac16b0043438133b9fb41aa563f8c6591422b7114e92ce516d",
+      "occurrences": [
+        {
+          "folder": "gn_guinea",
+          "filename": "gn_commons_005.png"
+        },
+        {
+          "folder": "gw_guinea_bissau",
+          "filename": "gw_commons_005.png"
+        }
+      ]
+    },
+    {
+      "sha256": "7daf4d4a93d9a7f19998ed14ea8bfe8505d4607dd3cd66b14c2a058cfea15a21",
+      "occurrences": [
+        {
+          "folder": "gn_guinea",
+          "filename": "gn_commons_007.png"
+        },
+        {
+          "folder": "gw_guinea_bissau",
+          "filename": "gw_commons_006.png"
+        }
+      ]
+    },
+    {
+      "sha256": "aac9d43b923294f1f23ba9e391c16aa94da2c86bd3175424ca87b2965413f2af",
+      "occurrences": [
+        {
+          "folder": "gn_guinea",
+          "filename": "gn_commons_008.png"
+        },
+        {
+          "folder": "gw_guinea_bissau",
+          "filename": "gw_commons_007.png"
+        }
+      ]
+    },
+    {
+      "sha256": "fd56d7ce6d6645b3116e9e0532d7d2f94f514325b55e2478de4c3c8adc910c72",
+      "occurrences": [
+        {
+          "folder": "id_indonesia",
+          "filename": "id_commons_004.jpg"
+        },
+        {
+          "folder": "mg_madagascar",
+          "filename": "mg_commons_002.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "0352231db27bf3ba2fa787caf5b6015248eea7b62d47714f64ec28058a3ce89c",
+      "occurrences": [
+        {
+          "folder": "lk_sri_lanka",
+          "filename": "lk_commons_007.jpg"
+        },
+        {
+          "folder": "sb_solomon_islands",
+          "filename": "sb_commons_007.jpg"
+        },
+        {
+          "folder": "sz_eswatini",
+          "filename": "sz_commons_004.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "bdd8269000229e51c56610dc8ba7d58e2d4e0d06cfd75bc8b3cb9ee34cbc225b",
+      "occurrences": [
+        {
+          "folder": "ls_lesotho",
+          "filename": "ls_commons_006.jpg"
+        },
+        {
+          "folder": "mh_marshall_islands",
+          "filename": "mh_commons_004.jpg"
+        },
+        {
+          "folder": "mr_mauritania",
+          "filename": "mr_commons_005.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "a2deff24176fb1f5d48f34b0fce8d35713f8be542c559089b0a39201840badb2",
+      "occurrences": [
+        {
+          "folder": "ly_libya",
+          "filename": "ly_commons_003.jpg"
+        },
+        {
+          "folder": "zw_zimbabwe",
+          "filename": "zw_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "4c06fdc74235af890eb9d2041ab63ecd6cff0cae4d73174d05f3dbb6096b8890",
+      "occurrences": [
+        {
+          "folder": "ly_libya",
+          "filename": "ly_commons_008.png"
+        },
+        {
+          "folder": "ye_yemen",
+          "filename": "ye_commons_005.png"
+        }
+      ]
+    },
+    {
+      "sha256": "e34917fdce377a60f9a7778118f24b1cbe297fefb4a0f2aeb19cf10dfd4f18f2",
+      "occurrences": [
+        {
+          "folder": "mh_marshall_islands",
+          "filename": "mh_commons_007.png"
+        },
+        {
+          "folder": "ss_south_sudan",
+          "filename": "ss_commons_010.png"
+        }
+      ]
+    },
+    {
+      "sha256": "d70106f4ca9583ff0ff4d92c74c38a5cef80ea09cb923a379efcef39c9adfede",
+      "occurrences": [
+        {
+          "folder": "mr_mauritania",
+          "filename": "mr_commons_004.jpg"
+        },
+        {
+          "folder": "vc_saint_vincent_and_the_grenadines",
+          "filename": "vc_commons_005.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "89a739893ef500f2e7ab7118459a0ec82fd2aaa7bb8547aa0e5e8e5b8358be21",
+      "occurrences": [
+        {
+          "folder": "sb_solomon_islands",
+          "filename": "sb_commons_005.jpg"
+        },
+        {
+          "folder": "si_slovenia",
+          "filename": "si_commons_005.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "40f651dba1787adbb663c349f2fa79f694879714656726b54d5874b8151cdf34",
+      "occurrences": [
+        {
+          "folder": "sc_seychelles",
+          "filename": "sc_commons_005.jpg"
+        },
+        {
+          "folder": "sn_senegal",
+          "filename": "sn_commons_005.jpg"
+        },
+        {
+          "folder": "st_sao_tome_and_principe",
+          "filename": "st_commons_003.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "d17d09b3752cba1c5ec399b594058b6bf1f22bc9c6d218e3e2b0fdc17071acf4",
+      "occurrences": [
+        {
+          "folder": "tn_tunisia",
+          "filename": "tn_commons_006.jpg"
+        },
+        {
+          "folder": "ug_uganda",
+          "filename": "ug_commons_005.jpg"
+        },
+        {
+          "folder": "zw_zimbabwe",
+          "filename": "zw_commons_006.jpg"
+        }
+      ]
+    },
+    {
+      "sha256": "5fdebcb9a5447cda79f4f71a65c0abab19dec227c5738a54a978c7bc83e37d73",
+      "occurrences": [
+        {
+          "folder": "tn_tunisia",
+          "filename": "tn_commons_007.jpg"
+        },
+        {
+          "folder": "zw_zimbabwe",
+          "filename": "zw_commons_007.jpg"
+        }
+      ]
+    }
+  ],
+  "near_duplicates_within": [],
+  "near_duplicates_cross": [
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_007.png",
+      "folder_b": "md_moldova",
+      "file_b": "md_commons_011.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "at_austria",
+      "file_b": "at_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "be_belgium",
+      "file_b": "be_official_flagcdn.png",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "bn_brunei",
+      "file_b": "bn_commons_006.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "ci_cote_divoire",
+      "file_b": "ci_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "fr_france",
+      "file_b": "fr_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "gn_guinea",
+      "file_b": "gn_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "ie_ireland",
+      "file_b": "ie_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "it_italy",
+      "file_b": "it_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "lv_latvia",
+      "file_b": "lv_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "md_moldova",
+      "file_b": "md_commons_009.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "ml_mali",
+      "file_b": "ml_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "ng_nigeria",
+      "file_b": "ng_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "pe_peru",
+      "file_b": "pe_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "ro_romania",
+      "file_b": "ro_official_flagcdn.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "sv_el_salvador",
+      "file_b": "sv_commons_002.jpg",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "td_chad",
+      "file_b": "td_official_flagcdn.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_commons_009.png",
+      "folder_b": "th_thailand",
+      "file_b": "th_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ad_andorra",
+      "file_a": "ad_official_flagcdn.png",
+      "folder_b": "md_moldova",
+      "file_b": "md_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ag_antigua_and_barbuda",
+      "file_a": "ag_commons_006.jpg",
+      "folder_b": "dm_dominica",
+      "file_b": "dm_commons_005.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ag_antigua_and_barbuda",
+      "file_a": "ag_commons_006.jpg",
+      "folder_b": "lc_saint_lucia",
+      "file_b": "lc_commons_004.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ag_antigua_and_barbuda",
+      "file_a": "ag_commons_007.jpg",
+      "folder_b": "lc_saint_lucia",
+      "file_b": "lc_commons_005.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "bg_bulgaria",
+      "file_b": "bg_commons_007.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "bg_bulgaria",
+      "file_b": "bg_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "bn_brunei",
+      "file_b": "bn_commons_006.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "bo_bolivia",
+      "file_b": "bo_commons_010.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "bw_botswana",
+      "file_b": "bw_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "co_colombia",
+      "file_b": "co_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "de_germany",
+      "file_b": "de_official_flagcdn.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "dz_algeria",
+      "file_b": "dz_commons_010.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "ee_estonia",
+      "file_b": "ee_official_flagcdn.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "ga_gabon",
+      "file_b": "ga_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "gm_gambia",
+      "file_b": "gm_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "ht_haiti",
+      "file_b": "ht_commons_008.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "hu_hungary",
+      "file_b": "hu_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "id_indonesia",
+      "file_b": "id_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "lt_lithuania",
+      "file_b": "lt_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "lu_luxembourg",
+      "file_b": "lu_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "mc_monaco",
+      "file_b": "mc_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "mu_mauritius",
+      "file_b": "mu_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "pl_poland",
+      "file_b": "pl_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "rs_serbia",
+      "file_b": "rs_commons_009.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "ru_russia",
+      "file_b": "ru_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "th_thailand",
+      "file_b": "th_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "tj_tajikistan",
+      "file_b": "tj_commons_007.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "to_tonga",
+      "file_b": "to_commons_004.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "am_armenia",
+      "file_a": "am_official_flagcdn.png",
+      "folder_b": "ua_ukraine",
+      "file_b": "ua_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "ao_angola",
+      "file_a": "ao_commons_003.jpg",
+      "folder_b": "bw_botswana",
+      "file_b": "bw_commons_005.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ao_angola",
+      "file_a": "ao_commons_003.jpg",
+      "folder_b": "cu_cuba",
+      "file_b": "cu_commons_009.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ao_angola",
+      "file_a": "ao_commons_003.jpg",
+      "folder_b": "cz_czechia",
+      "file_b": "cz_commons_003.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "ao_angola",
+      "file_a": "ao_commons_003.jpg",
+      "folder_b": "dj_djibouti",
+      "file_b": "dj_commons_003.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_commons_010.png",
+      "folder_b": "ch_switzerland",
+      "file_b": "ch_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_commons_010.png",
+      "folder_b": "lv_latvia",
+      "file_b": "lv_commons_010.png",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "be_belgium",
+      "file_b": "be_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "bg_bulgaria",
+      "file_b": "bg_commons_007.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "bn_brunei",
+      "file_b": "bn_commons_006.png",
+      "phash_distance": 1
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "bo_bolivia",
+      "file_b": "bo_commons_010.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "bw_botswana",
+      "file_b": "bw_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ci_cote_divoire",
+      "file_b": "ci_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "co_colombia",
+      "file_b": "co_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "de_germany",
+      "file_b": "de_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "dz_algeria",
+      "file_b": "dz_commons_010.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ee_estonia",
+      "file_b": "ee_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "et_ethiopia",
+      "file_b": "et_commons_005.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "fr_france",
+      "file_b": "fr_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ga_gabon",
+      "file_b": "ga_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "gm_gambia",
+      "file_b": "gm_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "gn_guinea",
+      "file_b": "gn_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ht_haiti",
+      "file_b": "ht_commons_008.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "hu_hungary",
+      "file_b": "hu_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ie_ireland",
+      "file_b": "ie_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "it_italy",
+      "file_b": "it_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "kg_kyrgyzstan",
+      "file_b": "kg_commons_010.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "lu_luxembourg",
+      "file_b": "lu_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "lv_latvia",
+      "file_b": "lv_official_flagcdn.png",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "mh_marshall_islands",
+      "file_b": "mh_commons_002.jpg",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ml_mali",
+      "file_b": "ml_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "mu_mauritius",
+      "file_b": "mu_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ne_niger",
+      "file_b": "ne_commons_010.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ng_nigeria",
+      "file_b": "ng_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "nl_netherlands",
+      "file_b": "nl_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "pe_peru",
+      "file_b": "pe_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ro_romania",
+      "file_b": "ro_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "rs_serbia",
+      "file_b": "rs_commons_009.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "sl_sierra_leone",
+      "file_b": "sl_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "sv_el_salvador",
+      "file_b": "sv_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "td_chad",
+      "file_b": "td_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "th_thailand",
+      "file_b": "th_official_flagcdn.png",
+      "phash_distance": 2
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "tj_tajikistan",
+      "file_b": "tj_commons_007.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ua_ukraine",
+      "file_b": "ua_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "at_austria",
+      "file_a": "at_official_flagcdn.png",
+      "folder_b": "ye_yemen",
+      "file_b": "ye_official_flagcdn.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "dm_dominica",
+      "file_b": "dm_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "kn_saint_kitts_and_nevis",
+      "file_b": "kn_commons_006.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "lc_saint_lucia",
+      "file_b": "lc_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "tt_trinidad_and_tobago",
+      "file_b": "tt_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "vc_saint_vincent_and_the_grenadines",
+      "file_b": "vc_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "bb_barbados",
+      "file_a": "bb_commons_002.jpg",
+      "folder_b": "ve_venezuela",
+      "file_b": "ve_commons_002.jpg",
+      "phash_distance": 0
+    },
+    {
+      "folder_a": "be_belgium",
+      "file_a": "be_official_flagcdn.png",
+      "folder_b": "bn_brunei",
+      "file_b": "bn_commons_006.png",
+      "phash_distance": 3
+    },
+    {
+      "folder_a": "be_belgium",
+      "file_a": "be_official_flagcdn.png",
+      "folder_b": "ci_cote_divoire",
+      "file_b": "ci_official_flagcdn.png",
+      "phash_distance": 4
+    },
+    {
+      "folder_a": "be_belgium",
+      "file_a": "be_official_flagcdn.png",
+      "folder_b": "fr_france",
+      "file_b": "fr_official_flagcdn.png",
+      "phash_distance": 2
+    }
+  ],
+  "per_country_counts": {
+    "ad_andorra": 11,
+    "ae_united_arab_emirates": 7,
+    "af_afghanistan": 10,
+    "ag_antigua_and_barbuda": 10,
+    "al_albania": 10,
+    "am_armenia": 10,
+    "ao_angola": 8,
+    "ar_argentina": 10,
+    "at_austria": 10,
+    "au_australia": 14,
+    "az_azerbaijan": 10,
+    "ba_bosnia_and_herzegovina": 10,
+    "bb_barbados": 10,
+    "bd_bangladesh": 10,
+    "be_belgium": 10,
+    "bf_burkina_faso": 9,
+    "bg_bulgaria": 10,
+    "bh_bahrain": 13,
+    "bi_burundi": 10,
+    "bj_benin": 10,
+    "bn_brunei": 6,
+    "bo_bolivia": 10,
+    "br_brazil": 10,
+    "bs_bahamas": 10,
+    "bt_bhutan": 10,
+    "bw_botswana": 8,
+    "by_belarus": 10,
+    "bz_belize": 9,
+    "ca_canada": 10,
+    "cd_democratic_republic_of_the_congo": 10,
+    "cf_central_african_republic": 5,
+    "cg_republic_of_the_congo": 9,
+    "ch_switzerland": 10,
+    "ci_cote_divoire": 9,
+    "cl_chile": 10,
+    "cm_cameroon": 10,
+    "cn_china": 10,
+    "co_colombia": 13,
+    "cr_costa_rica": 10,
+    "cu_cuba": 10,
+    "cv_cabo_verde": 10,
+    "cy_cyprus": 7,
+    "cz_czechia": 10,
+    "de_germany": 10,
+    "dj_djibouti": 7,
+    "dk_denmark": 10,
+    "dm_dominica": 10,
+    "do_dominican_republic": 10,
+    "dz_algeria": 10,
+    "ec_ecuador": 14,
+    "ee_estonia": 10,
+    "eg_egypt": 10,
+    "er_eritrea": 10,
+    "es_spain": 10,
+    "et_ethiopia": 10,
+    "fi_finland": 10,
+    "fj_fiji": 10,
+    "fm_micronesia": 6,
+    "fr_france": 6,
+    "ga_gabon": 9,
+    "gb_united_kingdom": 10,
+    "gd_grenada": 7,
+    "ge_georgia": 10,
+    "gh_ghana": 10,
+    "gm_gambia": 6,
+    "gn_guinea": 8,
+    "gq_equatorial_guinea": 8,
+    "gr_greece": 10,
+    "gt_guatemala": 9,
+    "gw_guinea_bissau": 7,
+    "gy_guyana": 10,
+    "hn_honduras": 14,
+    "hr_croatia": 10,
+    "ht_haiti": 9,
+    "hu_hungary": 10,
+    "id_indonesia": 14,
+    "ie_ireland": 14,
+    "il_israel": 10,
+    "in_india": 10,
+    "iq_iraq": 10,
+    "ir_iran": 10,
+    "is_iceland": 14,
+    "it_italy": 10,
+    "jm_jamaica": 10,
+    "jo_jordan": 10,
+    "jp_japan": 10,
+    "ke_kenya": 10,
+    "kg_kyrgyzstan": 10,
+    "kh_cambodia": 10,
+    "ki_kiribati": 6,
+    "km_comoros": 9,
+    "kn_saint_kitts_and_nevis": 6,
+    "kp_north_korea": 10,
+    "kr_south_korea": 10,
+    "kw_kuwait": 10,
+    "kz_kazakhstan": 10,
+    "la_laos": 10,
+    "lb_lebanon": 8,
+    "lc_saint_lucia": 10,
+    "li_liechtenstein": 10,
+    "lk_sri_lanka": 10,
+    "lr_liberia": 7,
+    "ls_lesotho": 7,
+    "lt_lithuania": 10,
+    "lu_luxembourg": 12,
+    "lv_latvia": 10,
+    "ly_libya": 10,
+    "ma_morocco": 10,
+    "mc_monaco": 14,
+    "md_moldova": 14,
+    "me_montenegro": 10,
+    "mg_madagascar": 8,
+    "mh_marshall_islands": 7,
+    "mk_north_macedonia": 10,
+    "ml_mali": 8,
+    "mm_myanmar": 10,
+    "mn_mongolia": 10,
+    "mr_mauritania": 10,
+    "mt_malta": 10,
+    "mu_mauritius": 4,
+    "mv_maldives": 9,
+    "mw_malawi": 9,
+    "mx_mexico": 10,
+    "my_malaysia": 10,
+    "mz_mozambique": 6,
+    "na_namibia": 10,
+    "ne_niger": 10,
+    "ng_nigeria": 10,
+    "ni_nicaragua": 8,
+    "nl_netherlands": 14,
+    "no_norway": 14,
+    "np_nepal": 10,
+    "nr_nauru": 8,
+    "nz_new_zealand": 14,
+    "om_oman": 8,
+    "pa_panama": 10,
+    "pe_peru": 10,
+    "pg_papua_new_guinea": 7,
+    "ph_philippines": 10,
+    "pk_pakistan": 10,
+    "pl_poland": 14,
+    "ps_palestine": 10,
+    "pt_portugal": 10,
+    "pw_palau": 10,
+    "py_paraguay": 10,
+    "qa_qatar": 14,
+    "ro_romania": 7,
+    "rs_serbia": 10,
+    "ru_russia": 10,
+    "rw_rwanda": 9,
+    "sa_saudi_arabia": 10,
+    "sb_solomon_islands": 10,
+    "sc_seychelles": 7,
+    "sd_sudan": 9,
+    "se_sweden": 10,
+    "sg_singapore": 10,
+    "si_slovenia": 14,
+    "sk_slovakia": 14,
+    "sl_sierra_leone": 7,
+    "sm_san_marino": 10,
+    "sn_senegal": 10,
+    "so_somalia": 10,
+    "sr_suriname": 10,
+    "ss_south_sudan": 10,
+    "st_sao_tome_and_principe": 8,
+    "sv_el_salvador": 10,
+    "sy_syria": 10,
+    "sz_eswatini": 10,
+    "td_chad": 4,
+    "tg_togo": 10,
+    "th_thailand": 10,
+    "tj_tajikistan": 10,
+    "tl_timor_leste": 10,
+    "tm_turkmenistan": 10,
+    "tn_tunisia": 10,
+    "to_tonga": 7,
+    "tr_turkey": 10,
+    "tt_trinidad_and_tobago": 10,
+    "tv_tuvalu": 10,
+    "tz_tanzania": 8,
+    "ua_ukraine": 10,
+    "ug_uganda": 10,
+    "us_united_states": 10,
+    "uy_uruguay": 10,
+    "uz_uzbekistan": 10,
+    "va_holy_see": 10,
+    "vc_saint_vincent_and_the_grenadines": 9,
+    "ve_venezuela": 14,
+    "vn_vietnam": 10,
+    "vu_vanuatu": 10,
+    "ws_samoa": 10,
+    "ye_yemen": 7,
+    "za_south_africa": 10,
+    "zm_zambia": 6,
+    "zw_zimbabwe": 10
+  }
+}

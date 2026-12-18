@@ -1,0 +1,6277 @@
+{
+  "group_summary": {
+    "01_td_ro": {
+      "codes": [
+        "td",
+        "ro"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 0,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 0,
+      "within_group_top1_swaps": 2
+    },
+    "02_id_mc": {
+      "codes": [
+        "id",
+        "mc"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 8,
+      "unseen_top1": 3,
+      "unseen_acc": 4,
+      "unseen_acc_ok": 3,
+      "within_group_top1_swaps": 0
+    },
+    "03_nl_lu": {
+      "codes": [
+        "nl",
+        "lu"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 7,
+      "unseen_top1": 0,
+      "unseen_acc": 0,
+      "unseen_acc_ok": 0,
+      "within_group_top1_swaps": 1
+    },
+    "04_td_ro_ad_md": {
+      "codes": [
+        "td",
+        "ro",
+        "ad",
+        "md"
+      ],
+      "official_ok": "4/4",
+      "rot12_ok": "4/4",
+      "unseen_tot": 11,
+      "unseen_top1": 2,
+      "unseen_acc": 7,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 4
+    },
+    "05_ml_sn": {
+      "codes": [
+        "ml",
+        "sn"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 0,
+      "unseen_acc": 1,
+      "unseen_acc_ok": 0,
+      "within_group_top1_swaps": 0
+    },
+    "06_it_mx": {
+      "codes": [
+        "it",
+        "mx"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 3,
+      "unseen_acc": 0,
+      "unseen_acc_ok": 0,
+      "within_group_top1_swaps": 0
+    },
+    "07_au_nz": {
+      "codes": [
+        "au",
+        "nz"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 5,
+      "unseen_top1": 3,
+      "unseen_acc": 4,
+      "unseen_acc_ok": 3,
+      "within_group_top1_swaps": 0
+    },
+    "08_bo_gh": {
+      "codes": [
+        "bo",
+        "gh"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 1,
+      "unseen_acc": 3,
+      "unseen_acc_ok": 1,
+      "within_group_top1_swaps": 0
+    },
+    "09_in_ne": {
+      "codes": [
+        "in",
+        "ne"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 5,
+      "unseen_top1": 2,
+      "unseen_acc": 3,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 1
+    },
+    "10_bh_qa": {
+      "codes": [
+        "bh",
+        "qa"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 6,
+      "unseen_top1": 2,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 1
+    },
+    "11_ru_si_sk": {
+      "codes": [
+        "ru",
+        "si",
+        "sk"
+      ],
+      "official_ok": "3/3",
+      "rot12_ok": "3/3",
+      "unseen_tot": 11,
+      "unseen_top1": 4,
+      "unseen_acc": 3,
+      "unseen_acc_ok": 3,
+      "within_group_top1_swaps": 1
+    },
+    "12_co_ec_ve": {
+      "codes": [
+        "co",
+        "ec",
+        "ve"
+      ],
+      "official_ok": "3/3",
+      "rot12_ok": "3/3",
+      "unseen_tot": 12,
+      "unseen_top1": 7,
+      "unseen_acc": 7,
+      "unseen_acc_ok": 5,
+      "within_group_top1_swaps": 0
+    },
+    "13_sv_hn_ni": {
+      "codes": [
+        "sv",
+        "hn",
+        "ni"
+      ],
+      "official_ok": "3/3",
+      "rot12_ok": "3/3",
+      "unseen_tot": 8,
+      "unseen_top1": 6,
+      "unseen_acc": 7,
+      "unseen_acc_ok": 6,
+      "within_group_top1_swaps": 1
+    },
+    "14_eg_iq_ye": {
+      "codes": [
+        "eg",
+        "iq",
+        "ye"
+      ],
+      "official_ok": "3/3",
+      "rot12_ok": "3/3",
+      "unseen_tot": 6,
+      "unseen_top1": 3,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 0
+    },
+    "15_jo_ps": {
+      "codes": [
+        "jo",
+        "ps"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 1,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 1,
+      "within_group_top1_swaps": 1
+    },
+    "16_us_lr": {
+      "codes": [
+        "us",
+        "lr"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 2,
+      "unseen_acc": 1,
+      "unseen_acc_ok": 1,
+      "within_group_top1_swaps": 0
+    },
+    "17_hu_tj": {
+      "codes": [
+        "hu",
+        "tj"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 1,
+      "unseen_acc": 3,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 0
+    },
+    "18_ht_li": {
+      "codes": [
+        "ht",
+        "li"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 3,
+      "unseen_acc": 3,
+      "unseen_acc_ok": 3,
+      "within_group_top1_swaps": 0
+    },
+    "19_hr_py": {
+      "codes": [
+        "hr",
+        "py"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 2,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 0
+    },
+    "20_cr_th": {
+      "codes": [
+        "cr",
+        "th"
+      ],
+      "official_ok": "2/2",
+      "rot12_ok": "2/2",
+      "unseen_tot": 4,
+      "unseen_top1": 2,
+      "unseen_acc": 2,
+      "unseen_acc_ok": 2,
+      "within_group_top1_swaps": 0
+    }
+  },
+  "by_code": {
+    "ad": {
+      "country": "Andorra",
+      "official": {
+        "identified": true,
+        "pred": "ad",
+        "conf": 0.997718,
+        "rej": null,
+        "top3": [
+          [
+            "ad",
+            0.998
+          ],
+          [
+            "ba",
+            0.0
+          ],
+          [
+            "md",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ad",
+        "conf": 0.808701,
+        "rej": null,
+        "top3": [
+          [
+            "ad",
+            0.809
+          ],
+          [
+            "md",
+            0.02
+          ],
+          [
+            "me",
+            0.009
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ad_commons_004.jpg",
+          "identified": true,
+          "pred": "us",
+          "conf": 0.422692,
+          "rej": null,
+          "top3": [
+            [
+              "us",
+              0.423
+            ],
+            [
+              "my",
+              0.123
+            ],
+            [
+              "cl",
+              0.061
+            ]
+          ],
+          "vis": {
+            "pair": "my_vs_us",
+            "group": "lr_us",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "clean_stripes": false,
+              "canton_blue_fraction": 0.254,
+              "star_blob_count": 13,
+              "largest_star_area_frac": 0.0649,
+              "stripe_transitions": 0
+            }
+          }
+        },
+        {
+          "split": "validation",
+          "file": "ad_commons_010.png",
+          "identified": true,
+          "pred": "ro",
+          "conf": 0.731807,
+          "rej": null,
+          "top3": [
+            [
+              "ro",
+              0.732
+            ],
+            [
+              "td",
+              0.247
+            ],
+            [
+              "ml",
+              0.013
+            ]
+          ],
+          "vis": {
+            "pair": "ro_vs_td",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ro",
+            "plausible_codes": [
+              "ro"
+            ],
+            "contradicts_candidates": [
+              "md",
+              "td"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.8,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": false,
+              "no_central_emblem": true,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              },
+              "blue_L": 20.78,
+              "rel_blue_yellow_L": 0.239,
+              "left_rgb": [
+                15.0,
+                34.0,
+                140.0
+              ],
+              "aspect_ratio": 1.426
+            },
+            "absence_only": true
+          }
+        },
+        {
+          "split": "test",
+          "file": "ad_commons_005.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.224812,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ml",
+              0.225
+            ],
+            [
+              "ga",
+              0.136
+            ],
+            [
+              "de",
+              0.116
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "ad_commons_009.png",
+          "identified": true,
+          "pred": "ro",
+          "conf": 0.732506,
+          "rej": null,
+          "top3": [
+            [
+              "ro",
+              0.733
+            ],
+            [
+              "td",
+              0.256
+            ],
+            [
+              "ml",
+              0.004
+            ]
+          ],
+          "vis": {
+            "pair": "ro_vs_td",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "td",
+              "ro"
+            ],
+            "contradicts_candidates": [
+              "md"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": false,
+              "no_central_emblem": true,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              },
+              "blue_L": 20.39,
+              "rel_blue_yellow_L": 0.229,
+              "left_rgb": [
+                56.0,
+                0.0,
+                150.0
+              ],
+              "aspect_ratio": 1.429
+            },
+            "absence_only": true
+          }
+        }
+      ]
+    },
+    "au": {
+      "country": "Australia",
+      "official": {
+        "identified": true,
+        "pred": "au",
+        "conf": 0.987923,
+        "rej": null,
+        "top3": [
+          [
+            "au",
+            0.988
+          ],
+          [
+            "nz",
+            0.005
+          ],
+          [
+            "tv",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "au",
+        "conf": 0.866636,
+        "rej": null,
+        "top3": [
+          [
+            "au",
+            0.867
+          ],
+          [
+            "nz",
+            0.101
+          ],
+          [
+            "tv",
+            0.015
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "au_commons_012.png",
+          "identified": true,
+          "pred": "au",
+          "conf": 0.795711,
+          "rej": null,
+          "top3": [
+            [
+              "au",
+              0.796
+            ],
+            [
+              "nz",
+              0.051
+            ],
+            [
+              "tv",
+              0.035
+            ]
+          ],
+          "vis": {
+            "pair": "au_vs_nz",
+            "group": "au_nz",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "au",
+            "plausible_codes": [
+              "au"
+            ],
+            "contradicts_candidates": [
+              "nz"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "lower_left_white_star_frac": 0.1421,
+              "fly_blue_frac": 0.9516,
+              "fly_red_star_frac": 0.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "au_commons_006.jpg",
+          "identified": true,
+          "pred": "kr",
+          "conf": 0.499002,
+          "rej": null,
+          "top3": [
+            [
+              "kr",
+              0.499
+            ],
+            [
+              "au",
+              0.324
+            ],
+            [
+              "gr",
+              0.011
+            ]
+          ],
+          "vis": {
+            "pair": "au_vs_kr",
+            "group": "au_nz",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "lower_left_white_star_frac": 0.0476,
+              "fly_blue_frac": 0.0064,
+              "fly_red_star_frac": 0.0015
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "au_commons_007.jpg",
+          "identified": true,
+          "pred": "au",
+          "conf": 0.775946,
+          "rej": null,
+          "top3": [
+            [
+              "au",
+              0.776
+            ],
+            [
+              "kr",
+              0.132
+            ],
+            [
+              "pa",
+              0.014
+            ]
+          ],
+          "vis": {
+            "pair": "au_vs_kr",
+            "group": "au_nz",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "lower_left_white_star_frac": 0.0519,
+              "fly_blue_frac": 0.0016,
+              "fly_red_star_frac": 0.0005
+            }
+          }
+        }
+      ]
+    },
+    "bh": {
+      "country": "Bahrain",
+      "official": {
+        "identified": true,
+        "pred": "bh",
+        "conf": 0.98891,
+        "rej": null,
+        "top3": [
+          [
+            "bh",
+            0.989
+          ],
+          [
+            "ir",
+            0.001
+          ],
+          [
+            "qa",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "bh",
+        "conf": 0.857442,
+        "rej": null,
+        "top3": [
+          [
+            "bh",
+            0.857
+          ],
+          [
+            "ir",
+            0.026
+          ],
+          [
+            "cn",
+            0.018
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "bh_commons_004.jpg",
+          "identified": true,
+          "pred": "bh",
+          "conf": 0.989655,
+          "rej": null,
+          "top3": [
+            [
+              "bh",
+              0.99
+            ],
+            [
+              "qa",
+              0.002
+            ],
+            [
+              "ir",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "bh_vs_qa",
+            "group": "bh_qa",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "bh",
+            "plausible_codes": [
+              "bh"
+            ],
+            "contradicts_candidates": [
+              "qa"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "hoist_white": 1.0,
+              "fly_rgb": [
+                221.0,
+                39.0,
+                25.0
+              ],
+              "fly_L": 48.24,
+              "serration_peaks": 5,
+              "is_bright_red": true,
+              "is_maroon": false
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "bh_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.683098,
+          "rej": "SIMILAR_FLAG_AMBIGUITY",
+          "top3": [
+            [
+              "qa",
+              0.683
+            ],
+            [
+              "bh",
+              0.306
+            ],
+            [
+              "ir",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "bh_vs_qa",
+            "group": "bh_qa",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "bh",
+              "qa"
+            ],
+            "contradicts_candidates": [],
+            "conflict": true,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "hoist_white": 1.0,
+              "fly_rgb": [
+                239.0,
+                40.0,
+                0.0
+              ],
+              "fly_L": 51.76,
+              "serration_peaks": 8,
+              "is_bright_red": true,
+              "is_maroon": false
+            }
+          }
+        }
+      ]
+    },
+    "bo": {
+      "country": "Bolivia",
+      "official": {
+        "identified": true,
+        "pred": "bo",
+        "conf": 0.98764,
+        "rej": null,
+        "top3": [
+          [
+            "bo",
+            0.988
+          ],
+          [
+            "sm",
+            0.002
+          ],
+          [
+            "gt",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "bo",
+        "conf": 0.850347,
+        "rej": null,
+        "top3": [
+          [
+            "bo",
+            0.85
+          ],
+          [
+            "pe",
+            0.025
+          ],
+          [
+            "ec",
+            0.022
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "bo_commons_006.jpg",
+          "identified": true,
+          "pred": "bo",
+          "conf": 0.942205,
+          "rej": null,
+          "top3": [
+            [
+              "bo",
+              0.942
+            ],
+            [
+              "ht",
+              0.009
+            ],
+            [
+              "md",
+              0.009
+            ]
+          ],
+          "vis": {
+            "pair": "bo_vs_ht",
+            "group": "bo_gh",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "bo",
+            "plausible_codes": [
+              "bo"
+            ],
+            "contradicts_candidates": [
+              "gh"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.85,
+            "features_observed": {
+              "tricolor": true,
+              "center_black_frac": 0.0143,
+              "center_yellow_frac": 0.6337
+            },
+            "absence_only": false
+          }
+        },
+        {
+          "split": "test",
+          "file": "bo_commons_009.png",
+          "identified": true,
+          "pred": "mu",
+          "conf": 0.900871,
+          "rej": null,
+          "top3": [
+            [
+              "mu",
+              0.901
+            ],
+            [
+              "lt",
+              0.027
+            ],
+            [
+              "rw",
+              0.027
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "co": {
+      "country": "Colombia",
+      "official": {
+        "identified": true,
+        "pred": "co",
+        "conf": 0.950642,
+        "rej": null,
+        "top3": [
+          [
+            "co",
+            0.951
+          ],
+          [
+            "lt",
+            0.037
+          ],
+          [
+            "bj",
+            0.005
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "co",
+        "conf": 0.6801,
+        "rej": null,
+        "top3": [
+          [
+            "co",
+            0.68
+          ],
+          [
+            "lt",
+            0.233
+          ],
+          [
+            "th",
+            0.019
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "co_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.197344,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "co",
+              0.197
+            ],
+            [
+              "lt",
+              0.145
+            ],
+            [
+              "tt",
+              0.062
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "co_commons_010.jpg",
+          "identified": true,
+          "pred": "co",
+          "conf": 0.992598,
+          "rej": null,
+          "top3": [
+            [
+              "co",
+              0.993
+            ],
+            [
+              "lt",
+              0.003
+            ],
+            [
+              "bj",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "co_vs_lt",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "co",
+            "plausible_codes": [
+              "co"
+            ],
+            "contradicts_candidates": [
+              "ec",
+              "ve"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.85,
+            "features_observed": {
+              "is_half_yellow": true,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 0,
+              "emblem_metrics": {
+                "delta_e_frac": 1.0,
+                "rgb_diff_frac": 1.0,
+                "mean_delta_e": 138.46,
+                "core_edge_mean": 15.2
+              },
+              "center_white_frac": 0.0
+            },
+            "absence_only": true
+          }
+        },
+        {
+          "split": "test",
+          "file": "co_commons_008.jpg",
+          "identified": true,
+          "pred": "th",
+          "conf": 0.618001,
+          "rej": null,
+          "top3": [
+            [
+              "th",
+              0.618
+            ],
+            [
+              "ve",
+              0.072
+            ],
+            [
+              "mu",
+              0.06
+            ]
+          ],
+          "vis": {
+            "pair": "th_vs_ve",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "outer_blue": 0.0,
+              "outer_red": 0.0,
+              "center_red": 0.106,
+              "center_blue": 0.15,
+              "inner_white": 0.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "co_commons_013.png",
+          "identified": true,
+          "pred": "pa",
+          "conf": 0.97392,
+          "rej": null,
+          "top3": [
+            [
+              "pa",
+              0.974
+            ],
+            [
+              "ls",
+              0.014
+            ],
+            [
+              "il",
+              0.002
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "cr": {
+      "country": "Costa Rica",
+      "official": {
+        "identified": true,
+        "pred": "cr",
+        "conf": 0.997592,
+        "rej": null,
+        "top3": [
+          [
+            "cr",
+            0.998
+          ],
+          [
+            "py",
+            0.001
+          ],
+          [
+            "lv",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "cr",
+        "conf": 0.967667,
+        "rej": null,
+        "top3": [
+          [
+            "cr",
+            0.968
+          ],
+          [
+            "py",
+            0.018
+          ],
+          [
+            "si",
+            0.003
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "cr_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.204576,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "cn",
+              0.205
+            ],
+            [
+              "np",
+              0.111
+            ],
+            [
+              "sr",
+              0.056
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "cr_commons_006.jpg",
+          "identified": true,
+          "pred": "cr",
+          "conf": 0.995264,
+          "rej": null,
+          "top3": [
+            [
+              "cr",
+              0.995
+            ],
+            [
+              "py",
+              0.003
+            ],
+            [
+              "lv",
+              0.0
+            ]
+          ],
+          "vis": {
+            "pair": "cr_vs_py",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "cr",
+            "plausible_codes": [
+              "cr"
+            ],
+            "contradicts_candidates": [
+              "th"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.92,
+            "features_observed": {
+              "outer_blue": 1.0,
+              "outer_red": 0.0,
+              "center_red": 1.0,
+              "center_blue": 0.0,
+              "inner_white": 1.0
+            }
+          }
+        }
+      ]
+    },
+    "ec": {
+      "country": "Ecuador",
+      "official": {
+        "identified": true,
+        "pred": "ec",
+        "conf": 0.992959,
+        "rej": null,
+        "top3": [
+          [
+            "ec",
+            0.993
+          ],
+          [
+            "sm",
+            0.002
+          ],
+          [
+            "mm",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ec",
+        "conf": 0.933411,
+        "rej": null,
+        "top3": [
+          [
+            "ec",
+            0.933
+          ],
+          [
+            "ke",
+            0.014
+          ],
+          [
+            "sm",
+            0.007
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ec_commons_009.jpg",
+          "identified": true,
+          "pred": "ec",
+          "conf": 0.995992,
+          "rej": null,
+          "top3": [
+            [
+              "ec",
+              0.996
+            ],
+            [
+              "th",
+              0.001
+            ],
+            [
+              "np",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "ec_vs_th",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_half_yellow": false,
+              "is_third_blue_at_40": true,
+              "star_blobs_in_blue": 5,
+              "emblem_metrics": {
+                "delta_e_frac": 0.6691,
+                "rgb_diff_frac": 0.6307,
+                "mean_delta_e": 41.31,
+                "core_edge_mean": 65.57
+              },
+              "center_white_frac": 0.007
+            }
+          }
+        },
+        {
+          "split": "validation",
+          "file": "ec_commons_014.png",
+          "identified": true,
+          "pred": "ec",
+          "conf": 0.68147,
+          "rej": null,
+          "top3": [
+            [
+              "ec",
+              0.681
+            ],
+            [
+              "mm",
+              0.219
+            ],
+            [
+              "sm",
+              0.036
+            ]
+          ],
+          "vis": {
+            "pair": "ec_vs_mm",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ec",
+            "plausible_codes": [
+              "ec"
+            ],
+            "contradicts_candidates": [
+              "co",
+              "ve"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_half_yellow": true,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 4,
+              "emblem_metrics": {
+                "delta_e_frac": 1.0,
+                "rgb_diff_frac": 1.0,
+                "mean_delta_e": 102.6,
+                "core_edge_mean": 144.71
+              },
+              "center_white_frac": 0.0092
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ec_commons_002.jpg",
+          "identified": true,
+          "pred": "ec",
+          "conf": 0.79247,
+          "rej": null,
+          "top3": [
+            [
+              "ec",
+              0.792
+            ],
+            [
+              "ps",
+              0.034
+            ],
+            [
+              "uz",
+              0.013
+            ]
+          ],
+          "vis": {
+            "pair": "ec_vs_ps",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_half_yellow": false,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 1,
+              "emblem_metrics": {
+                "delta_e_frac": 0.9941,
+                "rgb_diff_frac": 0.9958,
+                "mean_delta_e": 95.52,
+                "core_edge_mean": 90.55
+              },
+              "center_white_frac": 0.0764
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ec_commons_011.jpg",
+          "identified": true,
+          "pred": "ec",
+          "conf": 0.28602,
+          "rej": null,
+          "top3": [
+            [
+              "ec",
+              0.286
+            ],
+            [
+              "bo",
+              0.263
+            ],
+            [
+              "mm",
+              0.168
+            ]
+          ],
+          "vis": {
+            "pair": "bo_vs_ec",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ec",
+            "plausible_codes": [
+              "ec"
+            ],
+            "contradicts_candidates": [
+              "co",
+              "ve"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_half_yellow": true,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 4,
+              "emblem_metrics": {
+                "delta_e_frac": 0.9787,
+                "rgb_diff_frac": 0.9798,
+                "mean_delta_e": 124.71,
+                "core_edge_mean": 97.22
+              },
+              "center_white_frac": 0.0983
+            }
+          }
+        }
+      ]
+    },
+    "eg": {
+      "country": "Egypt",
+      "official": {
+        "identified": true,
+        "pred": "eg",
+        "conf": 0.978538,
+        "rej": null,
+        "top3": [
+          [
+            "eg",
+            0.979
+          ],
+          [
+            "ye",
+            0.013
+          ],
+          [
+            "hr",
+            0.002
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "eg",
+        "conf": 0.601973,
+        "rej": null,
+        "top3": [
+          [
+            "eg",
+            0.602
+          ],
+          [
+            "ye",
+            0.106
+          ],
+          [
+            "hu",
+            0.1
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "eg_commons_008.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.168277,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "th",
+              0.168
+            ],
+            [
+              "eg",
+              0.14
+            ],
+            [
+              "lv",
+              0.066
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "eg_commons_003.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.085834,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "us",
+              0.086
+            ],
+            [
+              "ug",
+              0.053
+            ],
+            [
+              "bw",
+              0.053
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "gh": {
+      "country": "Ghana",
+      "official": {
+        "identified": true,
+        "pred": "gh",
+        "conf": 0.999291,
+        "rej": null,
+        "top3": [
+          [
+            "gh",
+            0.999
+          ],
+          [
+            "bb",
+            0.0
+          ],
+          [
+            "sn",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "gh",
+        "conf": 0.991014,
+        "rej": null,
+        "top3": [
+          [
+            "gh",
+            0.991
+          ],
+          [
+            "st",
+            0.003
+          ],
+          [
+            "bb",
+            0.002
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "gh_commons_007.jpg",
+          "identified": true,
+          "pred": "nr",
+          "conf": 0.342116,
+          "rej": null,
+          "top3": [
+            [
+              "nr",
+              0.342
+            ],
+            [
+              "uy",
+              0.097
+            ],
+            [
+              "de",
+              0.079
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "gh_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.068965,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "br",
+              0.069
+            ],
+            [
+              "bf",
+              0.067
+            ],
+            [
+              "bb",
+              0.062
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "hn": {
+      "country": "Honduras",
+      "official": {
+        "identified": true,
+        "pred": "hn",
+        "conf": 0.972313,
+        "rej": null,
+        "top3": [
+          [
+            "hn",
+            0.972
+          ],
+          [
+            "tj",
+            0.005
+          ],
+          [
+            "sv",
+            0.004
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "hn",
+        "conf": 0.929662,
+        "rej": null,
+        "top3": [
+          [
+            "hn",
+            0.93
+          ],
+          [
+            "sv",
+            0.019
+          ],
+          [
+            "ni",
+            0.014
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "hn_commons_012.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.07191,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ni",
+              0.072
+            ],
+            [
+              "sm",
+              0.061
+            ],
+            [
+              "gt",
+              0.047
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "hn_commons_014.png",
+          "identified": true,
+          "pred": "hn",
+          "conf": 0.912126,
+          "rej": null,
+          "top3": [
+            [
+              "hn",
+              0.912
+            ],
+            [
+              "ar",
+              0.029
+            ],
+            [
+              "ni",
+              0.027
+            ]
+          ],
+          "vis": {
+            "pair": "ar_vs_hn",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "hn",
+            "plausible_codes": [
+              "hn"
+            ],
+            "contradicts_candidates": [
+              "sv",
+              "ni"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "tricolor": true,
+              "blue_blobs_in_white": 5,
+              "warm_crest_frac": 0.0,
+              "core_gold": 0.0,
+              "core_blue": 0.1157
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "hn_commons_002.jpg",
+          "identified": true,
+          "pred": "hn",
+          "conf": 0.960931,
+          "rej": null,
+          "top3": [
+            [
+              "hn",
+              0.961
+            ],
+            [
+              "tj",
+              0.011
+            ],
+            [
+              "st",
+              0.003
+            ]
+          ],
+          "vis": {
+            "pair": "hn_vs_tj",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "tricolor": false,
+              "blue_blobs_in_white": 5,
+              "warm_crest_frac": 0.0,
+              "core_gold": 0.0,
+              "core_blue": 0.0017
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "hn_commons_004.jpg",
+          "identified": true,
+          "pred": "hn",
+          "conf": 0.969451,
+          "rej": null,
+          "top3": [
+            [
+              "hn",
+              0.969
+            ],
+            [
+              "ni",
+              0.011
+            ],
+            [
+              "sv",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "hn_vs_ni",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "hn",
+            "plausible_codes": [
+              "hn"
+            ],
+            "contradicts_candidates": [
+              "sv",
+              "ni"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "tricolor": true,
+              "blue_blobs_in_white": 5,
+              "warm_crest_frac": 0.0,
+              "core_gold": 0.0,
+              "core_blue": 0.0747
+            }
+          }
+        }
+      ]
+    },
+    "hr": {
+      "country": "Croatia",
+      "official": {
+        "identified": true,
+        "pred": "hr",
+        "conf": 0.993513,
+        "rej": null,
+        "top3": [
+          [
+            "hr",
+            0.994
+          ],
+          [
+            "hu",
+            0.002
+          ],
+          [
+            "dm",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "hr",
+        "conf": 0.992604,
+        "rej": null,
+        "top3": [
+          [
+            "hr",
+            0.993
+          ],
+          [
+            "nl",
+            0.002
+          ],
+          [
+            "hu",
+            0.001
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "hr_commons_009.jpg",
+          "identified": true,
+          "pred": "hr",
+          "conf": 0.990849,
+          "rej": null,
+          "top3": [
+            [
+              "hr",
+              0.991
+            ],
+            [
+              "hu",
+              0.003
+            ],
+            [
+              "at",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "hr_vs_hu",
+            "group": "hr_py",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "hr",
+            "plausible_codes": [
+              "hr"
+            ],
+            "contradicts_candidates": [
+              "py"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "tricolor": true,
+              "upper_red_center_blue": 0.3296,
+              "upper_red_center_red": 0.4612,
+              "upper_emblem_delta_e": 0.6371,
+              "center_red": 0.5728
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "hr_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.268453,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "mc",
+              0.268
+            ],
+            [
+              "ec",
+              0.119
+            ],
+            [
+              "cn",
+              0.111
+            ]
+          ],
+          "vis": {
+            "pair": "ec_vs_mc",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": false,
+              "was_deskewed": false,
+              "aspect_ratio": 1.324,
+              "bicolor_clear": false
+            }
+          }
+        }
+      ]
+    },
+    "ht": {
+      "country": "Haiti",
+      "official": {
+        "identified": true,
+        "pred": "ht",
+        "conf": 0.985927,
+        "rej": null,
+        "top3": [
+          [
+            "ht",
+            0.986
+          ],
+          [
+            "vn",
+            0.002
+          ],
+          [
+            "co",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ht",
+        "conf": 0.973723,
+        "rej": null,
+        "top3": [
+          [
+            "ht",
+            0.974
+          ],
+          [
+            "vn",
+            0.003
+          ],
+          [
+            "me",
+            0.001
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ht_commons_006.png",
+          "identified": true,
+          "pred": "ht",
+          "conf": 0.764282,
+          "rej": null,
+          "top3": [
+            [
+              "ht",
+              0.764
+            ],
+            [
+              "et",
+              0.017
+            ],
+            [
+              "es",
+              0.016
+            ]
+          ],
+          "vis": {
+            "pair": "et_vs_ht",
+            "group": "ht_li",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ht",
+            "plausible_codes": [
+              "ht"
+            ],
+            "contradicts_candidates": [
+              "li"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "bicolor": true,
+              "upper_left_gold_frac": 0.0,
+              "center_white_frac": 0.3183
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ht_commons_004.png",
+          "identified": true,
+          "pred": "ht",
+          "conf": 0.968603,
+          "rej": null,
+          "top3": [
+            [
+              "ht",
+              0.969
+            ],
+            [
+              "ru",
+              0.006
+            ],
+            [
+              "sl",
+              0.004
+            ]
+          ],
+          "vis": {
+            "pair": "ht_vs_ru",
+            "group": "ht_li",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ht",
+            "plausible_codes": [
+              "ht"
+            ],
+            "contradicts_candidates": [
+              "li"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "bicolor": true,
+              "upper_left_gold_frac": 0.0,
+              "center_white_frac": 0.24
+            }
+          }
+        }
+      ]
+    },
+    "hu": {
+      "country": "Hungary",
+      "official": {
+        "identified": true,
+        "pred": "hu",
+        "conf": 0.858349,
+        "rej": null,
+        "top3": [
+          [
+            "hu",
+            0.858
+          ],
+          [
+            "lu",
+            0.063
+          ],
+          [
+            "at",
+            0.042
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "hu",
+        "conf": 0.975457,
+        "rej": null,
+        "top3": [
+          [
+            "hu",
+            0.975
+          ],
+          [
+            "th",
+            0.009
+          ],
+          [
+            "nl",
+            0.004
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "hu_commons_003.jpg",
+          "identified": true,
+          "pred": "hu",
+          "conf": 0.179386,
+          "rej": null,
+          "top3": [
+            [
+              "lu",
+              0.292
+            ],
+            [
+              "hu",
+              0.179
+            ],
+            [
+              "id",
+              0.164
+            ]
+          ],
+          "vis": {
+            "pair": "hu_vs_lu",
+            "group": "hu_tj",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "hu",
+            "plausible_codes": [
+              "hu"
+            ],
+            "contradicts_candidates": [
+              "tj"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "tricolor": true,
+              "center_gold_frac": 0.0,
+              "center_white_frac": 1.0,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              }
+            },
+            "absence_only": true
+          }
+        },
+        {
+          "split": "test",
+          "file": "hu_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.201495,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ve",
+              0.201
+            ],
+            [
+              "es",
+              0.11
+            ],
+            [
+              "hu",
+              0.05
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "id": {
+      "country": "Indonesia",
+      "official": {
+        "identified": true,
+        "pred": "id",
+        "conf": 0.764511,
+        "rej": null,
+        "top3": [
+          [
+            "id",
+            0.765
+          ],
+          [
+            "mc",
+            0.212
+          ],
+          [
+            "pe",
+            0.006
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "id",
+        "conf": 0.709052,
+        "rej": null,
+        "top3": [
+          [
+            "id",
+            0.709
+          ],
+          [
+            "mc",
+            0.187
+          ],
+          [
+            "mg",
+            0.014
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "id_commons_010.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.270971,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "nl",
+              0.271
+            ],
+            [
+              "mc",
+              0.238
+            ],
+            [
+              "py",
+              0.093
+            ]
+          ],
+          "vis": {
+            "pair": "mc_vs_nl",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "id",
+            "plausible_codes": [
+              "id"
+            ],
+            "contradicts_candidates": [
+              "mc"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_flat": true,
+              "was_deskewed": false,
+              "aspect_ratio": 1.778,
+              "bicolor_clear": true
+            }
+          }
+        },
+        {
+          "split": "validation",
+          "file": "id_commons_013.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.066206,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "nl",
+              0.066
+            ],
+            [
+              "mc",
+              0.06
+            ],
+            [
+              "bo",
+              0.06
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "id_commons_012.webp",
+          "identified": true,
+          "pred": "id",
+          "conf": 0.61335,
+          "rej": null,
+          "top3": [
+            [
+              "id",
+              0.613
+            ],
+            [
+              "mc",
+              0.361
+            ],
+            [
+              "sg",
+              0.007
+            ]
+          ],
+          "vis": {
+            "pair": "id_vs_mc",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "id",
+            "plausible_codes": [
+              "id"
+            ],
+            "contradicts_candidates": [
+              "mc"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_flat": true,
+              "was_deskewed": false,
+              "aspect_ratio": 1.498,
+              "bicolor_clear": true
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "id_commons_014.png",
+          "identified": true,
+          "pred": "id",
+          "conf": 0.728685,
+          "rej": null,
+          "top3": [
+            [
+              "id",
+              0.729
+            ],
+            [
+              "mc",
+              0.24
+            ],
+            [
+              "sg",
+              0.007
+            ]
+          ],
+          "vis": {
+            "pair": "id_vs_mc",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "id",
+            "plausible_codes": [
+              "id"
+            ],
+            "contradicts_candidates": [
+              "mc"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_flat": true,
+              "was_deskewed": false,
+              "aspect_ratio": 1.5,
+              "bicolor_clear": true
+            }
+          }
+        }
+      ]
+    },
+    "in": {
+      "country": "India",
+      "official": {
+        "identified": true,
+        "pred": "in",
+        "conf": 0.997067,
+        "rej": null,
+        "top3": [
+          [
+            "in",
+            0.997
+          ],
+          [
+            "py",
+            0.001
+          ],
+          [
+            "dm",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "in",
+        "conf": 0.972073,
+        "rej": null,
+        "top3": [
+          [
+            "in",
+            0.972
+          ],
+          [
+            "py",
+            0.016
+          ],
+          [
+            "ar",
+            0.002
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "in_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.220638,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ne",
+              0.221
+            ],
+            [
+              "sv",
+              0.089
+            ],
+            [
+              "mm",
+              0.082
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "in_commons_007.jpg",
+          "identified": true,
+          "pred": "ve",
+          "conf": 0.62114,
+          "rej": null,
+          "top3": [
+            [
+              "ve",
+              0.621
+            ],
+            [
+              "mu",
+              0.088
+            ],
+            [
+              "ml",
+              0.054
+            ]
+          ],
+          "vis": {
+            "pair": "mu_vs_ve",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_half_yellow": false,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 14,
+              "emblem_metrics": {
+                "delta_e_frac": 0.8727,
+                "rgb_diff_frac": 0.8748,
+                "mean_delta_e": 75.09,
+                "core_edge_mean": 107.98
+              },
+              "center_white_frac": 0.1234
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "in_commons_010.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.28336,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "nl",
+              0.283
+            ],
+            [
+              "bs",
+              0.054
+            ],
+            [
+              "py",
+              0.054
+            ]
+          ],
+          "vis": {
+            "pair": "bs_vs_nl",
+            "group": "lu_nl",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": false,
+              "bottom_rgb": [
+                67.7,
+                98.3,
+                118.2
+              ],
+              "bottom_h": 97.0,
+              "g_over_b": 0.831,
+              "rel_blue_white_L": 0.62
+            }
+          }
+        }
+      ]
+    },
+    "iq": {
+      "country": "Iraq",
+      "official": {
+        "identified": true,
+        "pred": "iq",
+        "conf": 0.997303,
+        "rej": null,
+        "top3": [
+          [
+            "iq",
+            0.997
+          ],
+          [
+            "eg",
+            0.0
+          ],
+          [
+            "sy",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "iq",
+        "conf": 0.65109,
+        "rej": null,
+        "top3": [
+          [
+            "iq",
+            0.651
+          ],
+          [
+            "eg",
+            0.032
+          ],
+          [
+            "mg",
+            0.026
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "iq_commons_010.png",
+          "identified": true,
+          "pred": "iq",
+          "conf": 0.981609,
+          "rej": null,
+          "top3": [
+            [
+              "iq",
+              0.982
+            ],
+            [
+              "sy",
+              0.007
+            ],
+            [
+              "eg",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "iq_vs_sy",
+            "group": "eg_iq_ye",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "iq",
+            "plausible_codes": [
+              "iq"
+            ],
+            "contradicts_candidates": [
+              "eg",
+              "ye"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "tricolor": true,
+              "center_gold_frac": 0.0,
+              "wide_green_frac": 0.2134,
+              "center_white_frac": 0.8494
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "iq_commons_003.jpg",
+          "identified": true,
+          "pred": "iq",
+          "conf": 0.522951,
+          "rej": null,
+          "top3": [
+            [
+              "iq",
+              0.523
+            ],
+            [
+              "ni",
+              0.056
+            ],
+            [
+              "ls",
+              0.033
+            ]
+          ],
+          "vis": {
+            "pair": "iq_vs_ni",
+            "group": "eg_iq_ye",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "tricolor": false,
+              "center_gold_frac": 0.1154,
+              "wide_green_frac": 0.0,
+              "center_white_frac": 0.5885
+            }
+          }
+        }
+      ]
+    },
+    "it": {
+      "country": "Italy",
+      "official": {
+        "identified": true,
+        "pred": "it",
+        "conf": 0.776813,
+        "rej": null,
+        "top3": [
+          [
+            "it",
+            0.777
+          ],
+          [
+            "fr",
+            0.108
+          ],
+          [
+            "ng",
+            0.064
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "it",
+        "conf": 0.371673,
+        "rej": null,
+        "top3": [
+          [
+            "it",
+            0.372
+          ],
+          [
+            "fr",
+            0.348
+          ],
+          [
+            "pe",
+            0.135
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "it_commons_005.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.15699,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "cl",
+              0.157
+            ],
+            [
+              "bd",
+              0.152
+            ],
+            [
+              "pk",
+              0.108
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "it_commons_003.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.102889,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "it",
+              0.103
+            ],
+            [
+              "bs",
+              0.098
+            ],
+            [
+              "ml",
+              0.087
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "jo": {
+      "country": "Jordan",
+      "official": {
+        "identified": true,
+        "pred": "jo",
+        "conf": 0.982047,
+        "rej": null,
+        "top3": [
+          [
+            "jo",
+            0.982
+          ],
+          [
+            "ps",
+            0.011
+          ],
+          [
+            "ss",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "jo",
+        "conf": 0.788659,
+        "rej": null,
+        "top3": [
+          [
+            "jo",
+            0.789
+          ],
+          [
+            "ps",
+            0.135
+          ],
+          [
+            "cu",
+            0.008
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "jo_commons_004.jpg",
+          "identified": true,
+          "pred": "jo",
+          "conf": 0.940589,
+          "rej": null,
+          "top3": [
+            [
+              "jo",
+              0.941
+            ],
+            [
+              "ps",
+              0.007
+            ],
+            [
+              "sn",
+              0.005
+            ]
+          ],
+          "vis": {
+            "pair": "jo_vs_ps",
+            "group": "jo_ps",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "pan_arab_clear": false,
+              "red_triangle_coverage": 0.0,
+              "white_star_in_red_frac": 0.0,
+              "white_star_blobs": 0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "jo_commons_005.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.195909,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "py",
+              0.196
+            ],
+            [
+              "jo",
+              0.065
+            ],
+            [
+              "lv",
+              0.04
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "li": {
+      "country": "Liechtenstein",
+      "official": {
+        "identified": true,
+        "pred": "li",
+        "conf": 0.998484,
+        "rej": null,
+        "top3": [
+          [
+            "li",
+            0.998
+          ],
+          [
+            "sk",
+            0.0
+          ],
+          [
+            "vn",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "li",
+        "conf": 0.871493,
+        "rej": null,
+        "top3": [
+          [
+            "li",
+            0.871
+          ],
+          [
+            "mn",
+            0.016
+          ],
+          [
+            "cg",
+            0.015
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "li_commons_005.jpg",
+          "identified": true,
+          "pred": "li",
+          "conf": 0.984358,
+          "rej": null,
+          "top3": [
+            [
+              "li",
+              0.984
+            ],
+            [
+              "cg",
+              0.004
+            ],
+            [
+              "sk",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "cg_vs_li",
+            "group": "ht_li",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "ht",
+              "li"
+            ],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "bicolor": true,
+              "upper_left_gold_frac": 0.0337,
+              "center_white_frac": 0.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "li_commons_003.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.273105,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ve",
+              0.273
+            ],
+            [
+              "li",
+              0.175
+            ],
+            [
+              "al",
+              0.053
+            ]
+          ],
+          "vis": {
+            "pair": "li_vs_ve",
+            "group": "co_ec_ve",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_half_yellow": false,
+              "is_third_blue_at_40": false,
+              "star_blobs_in_blue": 3,
+              "emblem_metrics": {
+                "delta_e_frac": 0.8185,
+                "rgb_diff_frac": 0.7811,
+                "mean_delta_e": 47.68,
+                "core_edge_mean": 74.47
+              },
+              "center_white_frac": 0.0028
+            }
+          }
+        }
+      ]
+    },
+    "lr": {
+      "country": "Liberia",
+      "official": {
+        "identified": true,
+        "pred": "lr",
+        "conf": 0.997202,
+        "rej": null,
+        "top3": [
+          [
+            "lr",
+            0.997
+          ],
+          [
+            "th",
+            0.0
+          ],
+          [
+            "my",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "lr",
+        "conf": 0.990833,
+        "rej": null,
+        "top3": [
+          [
+            "lr",
+            0.991
+          ],
+          [
+            "us",
+            0.003
+          ],
+          [
+            "th",
+            0.002
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "lr_commons_004.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.137401,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "th",
+              0.137
+            ],
+            [
+              "ws",
+              0.13
+            ],
+            [
+              "lt",
+              0.111
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "lr_commons_005.png",
+          "identified": true,
+          "pred": "lr",
+          "conf": 0.996867,
+          "rej": null,
+          "top3": [
+            [
+              "lr",
+              0.997
+            ],
+            [
+              "tg",
+              0.002
+            ],
+            [
+              "gr",
+              0.0
+            ]
+          ],
+          "vis": {
+            "pair": "lr_vs_tg",
+            "group": "lr_us",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "clean_stripes": true,
+              "canton_blue_fraction": 0.711,
+              "star_blob_count": 6,
+              "largest_star_area_frac": 0.048,
+              "stripe_transitions": 10
+            }
+          }
+        }
+      ]
+    },
+    "lu": {
+      "country": "Luxembourg",
+      "official": {
+        "identified": true,
+        "pred": "lu",
+        "conf": 0.940283,
+        "rej": null,
+        "top3": [
+          [
+            "lu",
+            0.94
+          ],
+          [
+            "hu",
+            0.02
+          ],
+          [
+            "gm",
+            0.01
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "lu",
+        "conf": 0.937277,
+        "rej": null,
+        "top3": [
+          [
+            "lu",
+            0.937
+          ],
+          [
+            "hu",
+            0.033
+          ],
+          [
+            "sl",
+            0.008
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "lu_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.185329,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "nl",
+              0.185
+            ],
+            [
+              "sc",
+              0.099
+            ],
+            [
+              "py",
+              0.055
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "lu_commons_009.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.241516,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "gb",
+              0.242
+            ],
+            [
+              "uy",
+              0.056
+            ],
+            [
+              "dm",
+              0.041
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "lu_commons_007.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.335467,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "mu",
+              0.335
+            ],
+            [
+              "lt",
+              0.221
+            ],
+            [
+              "ni",
+              0.112
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "lu_commons_008.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.126801,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "uy",
+              0.127
+            ],
+            [
+              "gb",
+              0.117
+            ],
+            [
+              "dm",
+              0.093
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "mc": {
+      "country": "Monaco",
+      "official": {
+        "identified": true,
+        "pred": "mc",
+        "conf": 0.398646,
+        "rej": null,
+        "top3": [
+          [
+            "id",
+            0.576
+          ],
+          [
+            "mc",
+            0.399
+          ],
+          [
+            "sg",
+            0.009
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "mc",
+        "conf": 0.520983,
+        "rej": null,
+        "top3": [
+          [
+            "mc",
+            0.521
+          ],
+          [
+            "id",
+            0.419
+          ],
+          [
+            "pe",
+            0.009
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "mc_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.093417,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "cn",
+              0.093
+            ],
+            [
+              "uy",
+              0.07
+            ],
+            [
+              "az",
+              0.057
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "mc_commons_009.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.200505,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ca",
+              0.201
+            ],
+            [
+              "is",
+              0.14
+            ],
+            [
+              "th",
+              0.08
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "mc_commons_003.jpg",
+          "identified": true,
+          "pred": "th",
+          "conf": 0.380339,
+          "rej": null,
+          "top3": [
+            [
+              "th",
+              0.38
+            ],
+            [
+              "ve",
+              0.043
+            ],
+            [
+              "lt",
+              0.032
+            ]
+          ],
+          "vis": {
+            "pair": "th_vs_ve",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "outer_blue": 0.399,
+              "outer_red": 0.0,
+              "center_red": 0.044,
+              "center_blue": 0.008,
+              "inner_white": 0.097
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "mc_commons_011.png",
+          "identified": true,
+          "pred": "mc",
+          "conf": 0.519331,
+          "rej": null,
+          "top3": [
+            [
+              "mc",
+              0.519
+            ],
+            [
+              "id",
+              0.452
+            ],
+            [
+              "ye",
+              0.004
+            ]
+          ],
+          "vis": {
+            "pair": "id_vs_mc",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "mc",
+            "plausible_codes": [
+              "mc"
+            ],
+            "contradicts_candidates": [
+              "id"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.86,
+            "features_observed": {
+              "is_flat": true,
+              "was_deskewed": false,
+              "aspect_ratio": 1.25,
+              "bicolor_clear": true
+            }
+          }
+        }
+      ]
+    },
+    "md": {
+      "country": "Moldova",
+      "official": {
+        "identified": true,
+        "pred": "md",
+        "conf": 0.966653,
+        "rej": null,
+        "top3": [
+          [
+            "md",
+            0.967
+          ],
+          [
+            "ad",
+            0.022
+          ],
+          [
+            "me",
+            0.003
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "md",
+        "conf": 0.687182,
+        "rej": null,
+        "top3": [
+          [
+            "md",
+            0.687
+          ],
+          [
+            "me",
+            0.047
+          ],
+          [
+            "cm",
+            0.035
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "md_commons_010.png",
+          "identified": true,
+          "pred": "md",
+          "conf": 0.982702,
+          "rej": null,
+          "top3": [
+            [
+              "md",
+              0.983
+            ],
+            [
+              "gt",
+              0.003
+            ],
+            [
+              "me",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "gt_vs_md",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "md",
+            "plausible_codes": [
+              "md"
+            ],
+            "contradicts_candidates": [
+              "td",
+              "ro",
+              "ad"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.84,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": true,
+              "no_central_emblem": false,
+              "emblem_metrics": {
+                "delta_e_frac": 0.6225,
+                "rgb_diff_frac": 0.6256,
+                "mean_delta_e": 74.69,
+                "core_edge_mean": 158.62
+              },
+              "blue_L": 64.31,
+              "rel_blue_yellow_L": 0.833,
+              "left_rgb": [
+                107.0,
+                164.0,
+                184.0
+              ],
+              "aspect_ratio": 2.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "md_commons_007.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.161964,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ml",
+              0.162
+            ],
+            [
+              "de",
+              0.145
+            ],
+            [
+              "lt",
+              0.081
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "md_commons_014.png",
+          "identified": true,
+          "pred": "md",
+          "conf": 0.836863,
+          "rej": null,
+          "top3": [
+            [
+              "md",
+              0.837
+            ],
+            [
+              "ad",
+              0.125
+            ],
+            [
+              "bb",
+              0.004
+            ]
+          ],
+          "vis": {
+            "pair": "ad_vs_md",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "md",
+            "plausible_codes": [
+              "md"
+            ],
+            "contradicts_candidates": [
+              "td",
+              "ro",
+              "ad"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.84,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": true,
+              "no_central_emblem": false,
+              "emblem_metrics": {
+                "delta_e_frac": 0.7742,
+                "rgb_diff_frac": 0.7742,
+                "mean_delta_e": 112.33,
+                "core_edge_mean": 245.17
+              },
+              "blue_L": 40.0,
+              "rel_blue_yellow_L": 0.429,
+              "left_rgb": [
+                2.0,
+                90.0,
+                194.0
+              ],
+              "aspect_ratio": 2.0
+            }
+          }
+        }
+      ]
+    },
+    "ml": {
+      "country": "Mali",
+      "official": {
+        "identified": true,
+        "pred": "ml",
+        "conf": 0.451838,
+        "rej": null,
+        "top3": [
+          [
+            "ml",
+            0.452
+          ],
+          [
+            "ro",
+            0.368
+          ],
+          [
+            "td",
+            0.153
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ml",
+        "conf": 0.575238,
+        "rej": null,
+        "top3": [
+          [
+            "ml",
+            0.575
+          ],
+          [
+            "td",
+            0.177
+          ],
+          [
+            "ro",
+            0.093
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ml_commons_008.png",
+          "identified": true,
+          "pred": "ro",
+          "conf": 0.843761,
+          "rej": null,
+          "top3": [
+            [
+              "ro",
+              0.844
+            ],
+            [
+              "td",
+              0.129
+            ],
+            [
+              "ml",
+              0.018
+            ]
+          ],
+          "vis": {
+            "pair": "ro_vs_td",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": false,
+              "has_central_emblem": false,
+              "no_central_emblem": true,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              },
+              "blue_L": 48.63,
+              "rel_blue_yellow_L": 0.506,
+              "left_rgb": [
+                2.0,
+                135.0,
+                0.0
+              ],
+              "aspect_ratio": 1.507
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ml_commons_007.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.285846,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "sz",
+              0.286
+            ],
+            [
+              "sk",
+              0.133
+            ],
+            [
+              "ga",
+              0.046
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "mx": {
+      "country": "Mexico",
+      "official": {
+        "identified": true,
+        "pred": "mx",
+        "conf": 0.845565,
+        "rej": null,
+        "top3": [
+          [
+            "mx",
+            0.846
+          ],
+          [
+            "it",
+            0.051
+          ],
+          [
+            "fr",
+            0.014
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "mx",
+        "conf": 0.773447,
+        "rej": null,
+        "top3": [
+          [
+            "mx",
+            0.773
+          ],
+          [
+            "fr",
+            0.113
+          ],
+          [
+            "it",
+            0.014
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "mx_curated_101.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.088798,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "mx",
+              0.089
+            ],
+            [
+              "cm",
+              0.048
+            ],
+            [
+              "pt",
+              0.044
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "mx_curated_103.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.159113,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "mx",
+              0.159
+            ],
+            [
+              "pa",
+              0.06
+            ],
+            [
+              "it",
+              0.038
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "ne": {
+      "country": "Niger",
+      "official": {
+        "identified": true,
+        "pred": "ne",
+        "conf": 0.992046,
+        "rej": null,
+        "top3": [
+          [
+            "ne",
+            0.992
+          ],
+          [
+            "jp",
+            0.002
+          ],
+          [
+            "sz",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ne",
+        "conf": 0.98674,
+        "rej": null,
+        "top3": [
+          [
+            "ne",
+            0.987
+          ],
+          [
+            "hu",
+            0.003
+          ],
+          [
+            "la",
+            0.002
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ne_commons_006.png",
+          "identified": true,
+          "pred": "ne",
+          "conf": 0.880065,
+          "rej": null,
+          "top3": [
+            [
+              "ne",
+              0.88
+            ],
+            [
+              "jp",
+              0.054
+            ],
+            [
+              "la",
+              0.009
+            ]
+          ],
+          "vis": {
+            "pair": "jp_vs_ne",
+            "group": "in_ne",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ne",
+            "plausible_codes": [
+              "ne"
+            ],
+            "contradicts_candidates": [
+              "in"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "tricolor": true,
+              "center_blue_frac": 0.0,
+              "center_orange_frac": 1.6305
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ne_commons_009.png",
+          "identified": true,
+          "pred": "ne",
+          "conf": 0.992875,
+          "rej": null,
+          "top3": [
+            [
+              "ne",
+              0.993
+            ],
+            [
+              "jp",
+              0.001
+            ],
+            [
+              "hu",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "jp_vs_ne",
+            "group": "in_ne",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ne",
+            "plausible_codes": [
+              "ne"
+            ],
+            "contradicts_candidates": [
+              "in"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "tricolor": true,
+              "center_blue_frac": 0.0,
+              "center_orange_frac": 1.5341
+            }
+          }
+        }
+      ]
+    },
+    "ni": {
+      "country": "Nicaragua",
+      "official": {
+        "identified": true,
+        "pred": "ni",
+        "conf": 0.99468,
+        "rej": null,
+        "top3": [
+          [
+            "ni",
+            0.995
+          ],
+          [
+            "py",
+            0.002
+          ],
+          [
+            "ar",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ni",
+        "conf": 0.920675,
+        "rej": null,
+        "top3": [
+          [
+            "ni",
+            0.921
+          ],
+          [
+            "py",
+            0.049
+          ],
+          [
+            "sv",
+            0.008
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ni_commons_007.png",
+          "identified": true,
+          "pred": "cr",
+          "conf": 0.987828,
+          "rej": null,
+          "top3": [
+            [
+              "cr",
+              0.988
+            ],
+            [
+              "py",
+              0.002
+            ],
+            [
+              "my",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "cr_vs_py",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "cr",
+            "plausible_codes": [
+              "cr"
+            ],
+            "contradicts_candidates": [
+              "th"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.92,
+            "features_observed": {
+              "outer_blue": 1.0,
+              "outer_red": 0.0,
+              "center_red": 1.0,
+              "center_blue": 0.0,
+              "inner_white": 1.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ni_commons_004.png",
+          "identified": true,
+          "pred": "ni",
+          "conf": 0.982761,
+          "rej": null,
+          "top3": [
+            [
+              "ni",
+              0.983
+            ],
+            [
+              "ls",
+              0.004
+            ],
+            [
+              "sv",
+              0.003
+            ]
+          ],
+          "vis": {
+            "pair": "ls_vs_ni",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ni",
+            "plausible_codes": [
+              "ni"
+            ],
+            "contradicts_candidates": [
+              "hn",
+              "sv"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.78,
+            "features_observed": {
+              "tricolor": true,
+              "blue_blobs_in_white": 3,
+              "warm_crest_frac": 0.1121,
+              "core_gold": 0.0412,
+              "core_blue": 0.0595
+            }
+          }
+        }
+      ]
+    },
+    "nl": {
+      "country": "Netherlands",
+      "official": {
+        "identified": true,
+        "pred": "nl",
+        "conf": 0.223463,
+        "rej": null,
+        "top3": [
+          [
+            "ye",
+            0.299
+          ],
+          [
+            "nl",
+            0.223
+          ],
+          [
+            "hu",
+            0.195
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "nl",
+        "conf": 0.221494,
+        "rej": null,
+        "top3": [
+          [
+            "hu",
+            0.58
+          ],
+          [
+            "nl",
+            0.221
+          ],
+          [
+            "lu",
+            0.07
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "nl_commons_011.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.259493,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "lv",
+              0.259
+            ],
+            [
+              "nl",
+              0.171
+            ],
+            [
+              "th",
+              0.103
+            ]
+          ],
+          "vis": {
+            "pair": "lv_vs_nl",
+            "group": "lu_nl",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": false,
+              "bottom_rgb": [
+                105.6,
+                133.9,
+                180.3
+              ],
+              "bottom_h": 106.4,
+              "g_over_b": 0.743,
+              "rel_blue_white_L": 1.124
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "nl_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.221159,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ng",
+              0.221
+            ],
+            [
+              "lv",
+              0.162
+            ],
+            [
+              "nl",
+              0.054
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "nl_commons_012.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.127701,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "az",
+              0.128
+            ],
+            [
+              "sg",
+              0.075
+            ],
+            [
+              "mc",
+              0.064
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "nz": {
+      "country": "New Zealand",
+      "official": {
+        "identified": true,
+        "pred": "nz",
+        "conf": 0.864439,
+        "rej": null,
+        "top3": [
+          [
+            "nz",
+            0.864
+          ],
+          [
+            "au",
+            0.111
+          ],
+          [
+            "tv",
+            0.009
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "nz",
+        "conf": 0.708507,
+        "rej": null,
+        "top3": [
+          [
+            "nz",
+            0.709
+          ],
+          [
+            "au",
+            0.261
+          ],
+          [
+            "tv",
+            0.013
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "nz_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.263689,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "kr",
+              0.264
+            ],
+            [
+              "gh",
+              0.185
+            ],
+            [
+              "nz",
+              0.146
+            ]
+          ],
+          "vis": {
+            "pair": "gh_vs_kr",
+            "group": "bo_gh",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "tricolor": false,
+              "center_black_frac": 0.168,
+              "center_yellow_frac": 0.0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "nz_commons_006.jpg",
+          "identified": true,
+          "pred": "nz",
+          "conf": 0.986618,
+          "rej": null,
+          "top3": [
+            [
+              "nz",
+              0.987
+            ],
+            [
+              "au",
+              0.008
+            ],
+            [
+              "tv",
+              0.002
+            ]
+          ],
+          "vis": {
+            "pair": "au_vs_nz",
+            "group": "au_nz",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "nz",
+            "plausible_codes": [
+              "nz"
+            ],
+            "contradicts_candidates": [
+              "au"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.85,
+            "features_observed": {
+              "lower_left_white_star_frac": 0.0015,
+              "fly_blue_frac": 0.9316,
+              "fly_red_star_frac": 0.0265
+            }
+          }
+        }
+      ]
+    },
+    "ps": {
+      "country": "Palestine",
+      "official": {
+        "identified": true,
+        "pred": "ps",
+        "conf": 0.699159,
+        "rej": null,
+        "top3": [
+          [
+            "ps",
+            0.699
+          ],
+          [
+            "jo",
+            0.222
+          ],
+          [
+            "ss",
+            0.016
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ps",
+        "conf": 0.78999,
+        "rej": null,
+        "top3": [
+          [
+            "ps",
+            0.79
+          ],
+          [
+            "jo",
+            0.044
+          ],
+          [
+            "cu",
+            0.025
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ps_commons_003.jpg",
+          "identified": true,
+          "pred": "jo",
+          "conf": 0.64294,
+          "rej": null,
+          "top3": [
+            [
+              "jo",
+              0.643
+            ],
+            [
+              "ps",
+              0.229
+            ],
+            [
+              "ve",
+              0.024
+            ]
+          ],
+          "vis": {
+            "pair": "jo_vs_ps",
+            "group": "jo_ps",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "pan_arab_clear": false,
+              "red_triangle_coverage": 0.0,
+              "white_star_in_red_frac": 0.0,
+              "white_star_blobs": 0
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ps_commons_007.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.162893,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "tt",
+              0.163
+            ],
+            [
+              "ps",
+              0.074
+            ],
+            [
+              "nz",
+              0.071
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "py": {
+      "country": "Paraguay",
+      "official": {
+        "identified": true,
+        "pred": "py",
+        "conf": 0.976967,
+        "rej": null,
+        "top3": [
+          [
+            "py",
+            0.977
+          ],
+          [
+            "cr",
+            0.015
+          ],
+          [
+            "lv",
+            0.002
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "py",
+        "conf": 0.99622,
+        "rej": null,
+        "top3": [
+          [
+            "py",
+            0.996
+          ],
+          [
+            "ni",
+            0.0
+          ],
+          [
+            "nl",
+            0.0
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "py_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.087336,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "gy",
+              0.087
+            ],
+            [
+              "kw",
+              0.086
+            ],
+            [
+              "na",
+              0.06
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "py_commons_007.png",
+          "identified": true,
+          "pred": "py",
+          "conf": 0.816128,
+          "rej": null,
+          "top3": [
+            [
+              "py",
+              0.816
+            ],
+            [
+              "cr",
+              0.048
+            ],
+            [
+              "nl",
+              0.016
+            ]
+          ],
+          "vis": {
+            "pair": "cr_vs_py",
+            "group": "hr_py",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "hr",
+              "py"
+            ],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "tricolor": true,
+              "upper_red_center_blue": 0.0,
+              "upper_red_center_red": 1.0,
+              "upper_emblem_delta_e": 0.0,
+              "center_red": 0.3293
+            }
+          }
+        }
+      ]
+    },
+    "qa": {
+      "country": "Qatar",
+      "official": {
+        "identified": true,
+        "pred": "qa",
+        "conf": 0.997768,
+        "rej": null,
+        "top3": [
+          [
+            "qa",
+            0.998
+          ],
+          [
+            "ba",
+            0.001
+          ],
+          [
+            "gh",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "qa",
+        "conf": 0.987738,
+        "rej": null,
+        "top3": [
+          [
+            "qa",
+            0.988
+          ],
+          [
+            "bh",
+            0.003
+          ],
+          [
+            "gh",
+            0.001
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "qa_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.0,
+          "rej": "NON_FLAG_IMAGE",
+          "top3": [],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "qa_commons_010.png",
+          "identified": true,
+          "pred": "qa",
+          "conf": 0.99757,
+          "rej": null,
+          "top3": [
+            [
+              "qa",
+              0.998
+            ],
+            [
+              "bh",
+              0.001
+            ],
+            [
+              "ba",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "bh_vs_qa",
+            "group": "bh_qa",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "qa",
+            "plausible_codes": [
+              "qa"
+            ],
+            "contradicts_candidates": [
+              "bh"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.88,
+            "features_observed": {
+              "hoist_white": 1.0,
+              "fly_rgb": [
+                211.0,
+                29.0,
+                104.0
+              ],
+              "fly_L": 46.67,
+              "serration_peaks": 9,
+              "is_bright_red": false,
+              "is_maroon": true
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "qa_commons_005.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.201281,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ar",
+              0.201
+            ],
+            [
+              "ve",
+              0.078
+            ],
+            [
+              "tr",
+              0.057
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "qa_commons_008.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.217182,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "bg",
+              0.217
+            ],
+            [
+              "mn",
+              0.072
+            ],
+            [
+              "lt",
+              0.059
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "ro": {
+      "country": "Romania",
+      "official": {
+        "identified": true,
+        "pred": "ro",
+        "conf": 0.844238,
+        "rej": null,
+        "top3": [
+          [
+            "ro",
+            0.844
+          ],
+          [
+            "td",
+            0.151
+          ],
+          [
+            "ml",
+            0.002
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ro",
+        "conf": 0.174327,
+        "rej": null,
+        "top3": [
+          [
+            "td",
+            0.696
+          ],
+          [
+            "ro",
+            0.174
+          ],
+          [
+            "fr",
+            0.058
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ro_p2_205.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.217491,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "sr",
+              0.217
+            ],
+            [
+              "bd",
+              0.142
+            ],
+            [
+              "cm",
+              0.058
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "ro_p2_200.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.223919,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "cm",
+              0.224
+            ],
+            [
+              "hu",
+              0.045
+            ],
+            [
+              "za",
+              0.031
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "ru": {
+      "country": "Russia",
+      "official": {
+        "identified": true,
+        "pred": "ru",
+        "conf": 0.930069,
+        "rej": null,
+        "top3": [
+          [
+            "ru",
+            0.93
+          ],
+          [
+            "co",
+            0.02
+          ],
+          [
+            "bg",
+            0.012
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ru",
+        "conf": 0.226915,
+        "rej": null,
+        "top3": [
+          [
+            "th",
+            0.288
+          ],
+          [
+            "ru",
+            0.227
+          ],
+          [
+            "de",
+            0.108
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ru_commons_002.jpg",
+          "identified": true,
+          "pred": "ru",
+          "conf": 0.923352,
+          "rej": null,
+          "top3": [
+            [
+              "ru",
+              0.923
+            ],
+            [
+              "co",
+              0.048
+            ],
+            [
+              "bg",
+              0.015
+            ]
+          ],
+          "vis": {
+            "pair": "co_vs_ru",
+            "group": "ru_si_sk",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "ru",
+            "plausible_codes": [
+              "ru"
+            ],
+            "contradicts_candidates": [
+              "si",
+              "sk"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.82,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor": true,
+              "left_mid_red_frac": 0.0,
+              "right_mid_red_frac": 0.0,
+              "upper_hoist_asymmetry": 0.0
+            }
+          }
+        },
+        {
+          "split": "validation",
+          "file": "ru_commons_009.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.053525,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "si",
+              0.054
+            ],
+            [
+              "dz",
+              0.042
+            ],
+            [
+              "pw",
+              0.041
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "ru_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.114126,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "kp",
+              0.114
+            ],
+            [
+              "lb",
+              0.055
+            ],
+            [
+              "mn",
+              0.041
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "si": {
+      "country": "Slovenia",
+      "official": {
+        "identified": true,
+        "pred": "si",
+        "conf": 0.998863,
+        "rej": null,
+        "top3": [
+          [
+            "si",
+            0.999
+          ],
+          [
+            "cr",
+            0.0
+          ],
+          [
+            "my",
+            0.0
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "si",
+        "conf": 0.984273,
+        "rej": null,
+        "top3": [
+          [
+            "si",
+            0.984
+          ],
+          [
+            "cr",
+            0.001
+          ],
+          [
+            "ni",
+            0.001
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "si_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.093319,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "tt",
+              0.093
+            ],
+            [
+              "az",
+              0.084
+            ],
+            [
+              "jp",
+              0.054
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "si_commons_011.png",
+          "identified": true,
+          "pred": "si",
+          "conf": 0.994121,
+          "rej": null,
+          "top3": [
+            [
+              "si",
+              0.994
+            ],
+            [
+              "ls",
+              0.001
+            ],
+            [
+              "mt",
+              0.0
+            ]
+          ],
+          "vis": {
+            "pair": "ls_vs_si",
+            "group": "ru_si_sk",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "si",
+            "plausible_codes": [
+              "si"
+            ],
+            "contradicts_candidates": [
+              "ru",
+              "sk"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.8,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor": true,
+              "left_mid_red_frac": 0.0164,
+              "right_mid_red_frac": 0.0,
+              "upper_hoist_asymmetry": 46.3
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "si_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.12652,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "si",
+              0.127
+            ],
+            [
+              "bg",
+              0.069
+            ],
+            [
+              "sc",
+              0.062
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "si_commons_009.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.100556,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "se",
+              0.101
+            ],
+            [
+              "nl",
+              0.096
+            ],
+            [
+              "sc",
+              0.065
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "sk": {
+      "country": "Slovakia",
+      "official": {
+        "identified": true,
+        "pred": "sk",
+        "conf": 0.990948,
+        "rej": null,
+        "top3": [
+          [
+            "sk",
+            0.991
+          ],
+          [
+            "to",
+            0.002
+          ],
+          [
+            "si",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "sk",
+        "conf": 0.68559,
+        "rej": null,
+        "top3": [
+          [
+            "sk",
+            0.686
+          ],
+          [
+            "mn",
+            0.097
+          ],
+          [
+            "sz",
+            0.026
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "sk_commons_002.jpg",
+          "identified": true,
+          "pred": "sk",
+          "conf": 0.989687,
+          "rej": null,
+          "top3": [
+            [
+              "sk",
+              0.99
+            ],
+            [
+              "to",
+              0.001
+            ],
+            [
+              "co",
+              0.001
+            ]
+          ],
+          "vis": {
+            "pair": "sk_vs_to",
+            "group": "ru_si_sk",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "sk",
+            "plausible_codes": [
+              "sk"
+            ],
+            "contradicts_candidates": [
+              "ru",
+              "si"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.84,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor": true,
+              "left_mid_red_frac": 0.5544,
+              "right_mid_red_frac": 0.0,
+              "upper_hoist_asymmetry": 101.29
+            }
+          }
+        },
+        {
+          "split": "validation",
+          "file": "sk_commons_007.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.218753,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ve",
+              0.219
+            ],
+            [
+              "sk",
+              0.146
+            ],
+            [
+              "ru",
+              0.081
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "sk_commons_003.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.131577,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "mw",
+              0.132
+            ],
+            [
+              "ng",
+              0.109
+            ],
+            [
+              "de",
+              0.07
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "sk_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.278408,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "id",
+              0.278
+            ],
+            [
+              "mc",
+              0.245
+            ],
+            [
+              "lv",
+              0.117
+            ]
+          ],
+          "vis": {
+            "pair": "id_vs_mc",
+            "group": "id_mc",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": false,
+              "was_deskewed": false,
+              "aspect_ratio": 1.333,
+              "bicolor_clear": false
+            }
+          }
+        }
+      ]
+    },
+    "sn": {
+      "country": "Senegal",
+      "official": {
+        "identified": true,
+        "pred": "sn",
+        "conf": 0.97377,
+        "rej": null,
+        "top3": [
+          [
+            "sn",
+            0.974
+          ],
+          [
+            "cm",
+            0.006
+          ],
+          [
+            "sr",
+            0.003
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "sn",
+        "conf": 0.952568,
+        "rej": null,
+        "top3": [
+          [
+            "sn",
+            0.953
+          ],
+          [
+            "vc",
+            0.01
+          ],
+          [
+            "cm",
+            0.008
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "sn_commons_006.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.323385,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "is",
+              0.323
+            ],
+            [
+              "de",
+              0.086
+            ],
+            [
+              "th",
+              0.086
+            ]
+          ],
+          "vis": {
+            "pair": "de_vs_is",
+            "group": "de_is_no",
+            "evaluated": false,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {}
+          }
+        },
+        {
+          "split": "test",
+          "file": "sn_commons_002.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.22551,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "bs",
+              0.226
+            ],
+            [
+              "br",
+              0.155
+            ],
+            [
+              "ps",
+              0.095
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "sv": {
+      "country": "El Salvador",
+      "official": {
+        "identified": true,
+        "pred": "sv",
+        "conf": 0.968748,
+        "rej": null,
+        "top3": [
+          [
+            "sv",
+            0.969
+          ],
+          [
+            "ni",
+            0.022
+          ],
+          [
+            "py",
+            0.002
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "sv",
+        "conf": 0.970093,
+        "rej": null,
+        "top3": [
+          [
+            "sv",
+            0.97
+          ],
+          [
+            "ni",
+            0.005
+          ],
+          [
+            "sl",
+            0.003
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "sv_commons_007.png",
+          "identified": true,
+          "pred": "sv",
+          "conf": 0.748791,
+          "rej": null,
+          "top3": [
+            [
+              "sv",
+              0.749
+            ],
+            [
+              "ni",
+              0.178
+            ],
+            [
+              "ph",
+              0.017
+            ]
+          ],
+          "vis": {
+            "pair": "ni_vs_sv",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "sv",
+            "plausible_codes": [
+              "sv"
+            ],
+            "contradicts_candidates": [
+              "hn",
+              "ni"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.78,
+            "features_observed": {
+              "tricolor": true,
+              "blue_blobs_in_white": 7,
+              "warm_crest_frac": 0.1413,
+              "core_gold": 0.0218,
+              "core_blue": 0.0529
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "sv_commons_010.png",
+          "identified": true,
+          "pred": "sv",
+          "conf": 0.63385,
+          "rej": null,
+          "top3": [
+            [
+              "sv",
+              0.634
+            ],
+            [
+              "ni",
+              0.201
+            ],
+            [
+              "py",
+              0.029
+            ]
+          ],
+          "vis": {
+            "pair": "ni_vs_sv",
+            "group": "hn_ni_sv",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "sv",
+              "ni"
+            ],
+            "contradicts_candidates": [
+              "hn"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.5,
+            "features_observed": {
+              "tricolor": true,
+              "blue_blobs_in_white": 13,
+              "warm_crest_frac": 0.3293,
+              "core_gold": 0.1114,
+              "core_blue": 0.063
+            }
+          }
+        }
+      ]
+    },
+    "td": {
+      "country": "Chad",
+      "official": {
+        "identified": true,
+        "pred": "td",
+        "conf": 0.207899,
+        "rej": null,
+        "top3": [
+          [
+            "ro",
+            0.788
+          ],
+          [
+            "td",
+            0.208
+          ],
+          [
+            "gn",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "td",
+        "conf": 0.79051,
+        "rej": null,
+        "top3": [
+          [
+            "td",
+            0.791
+          ],
+          [
+            "ro",
+            0.152
+          ],
+          [
+            "fr",
+            0.026
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "td_commons_002.jpg",
+          "identified": true,
+          "pred": "ro",
+          "conf": 0.754193,
+          "rej": null,
+          "top3": [
+            [
+              "ro",
+              0.754
+            ],
+            [
+              "ml",
+              0.175
+            ],
+            [
+              "td",
+              0.059
+            ]
+          ],
+          "vis": {
+            "pair": "ml_vs_ro",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "td",
+              "ro"
+            ],
+            "contradicts_candidates": [
+              "md"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": false,
+              "no_central_emblem": true,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              },
+              "blue_L": 39.22,
+              "rel_blue_yellow_L": 0.403,
+              "left_rgb": [
+                87.0,
+                81.0,
+                171.0
+              ],
+              "aspect_ratio": 1.497
+            },
+            "absence_only": true
+          }
+        },
+        {
+          "split": "test",
+          "file": "td_commons_003.png",
+          "identified": true,
+          "pred": "ro",
+          "conf": 0.691044,
+          "rej": null,
+          "top3": [
+            [
+              "ro",
+              0.691
+            ],
+            [
+              "td",
+              0.243
+            ],
+            [
+              "ml",
+              0.058
+            ]
+          ],
+          "vis": {
+            "pair": "ro_vs_td",
+            "group": "ad_md_ro_td",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [
+              "td",
+              "ro"
+            ],
+            "contradicts_candidates": [
+              "md"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": true,
+              "has_central_emblem": false,
+              "no_central_emblem": true,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0,
+                "rgb_diff_frac": 0.0,
+                "mean_delta_e": 0.0,
+                "core_edge_mean": 0.0
+              },
+              "blue_L": 30.2,
+              "rel_blue_yellow_L": 0.321,
+              "left_rgb": [
+                62.0,
+                65.0,
+                129.0
+              ],
+              "aspect_ratio": 1.46
+            },
+            "absence_only": true
+          }
+        }
+      ]
+    },
+    "th": {
+      "country": "Thailand",
+      "official": {
+        "identified": true,
+        "pred": "th",
+        "conf": 0.941145,
+        "rej": null,
+        "top3": [
+          [
+            "th",
+            0.941
+          ],
+          [
+            "hu",
+            0.045
+          ],
+          [
+            "ye",
+            0.005
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "th",
+        "conf": 0.980631,
+        "rej": null,
+        "top3": [
+          [
+            "th",
+            0.981
+          ],
+          [
+            "hu",
+            0.009
+          ],
+          [
+            "lv",
+            0.004
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "th_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.064828,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "bw",
+              0.065
+            ],
+            [
+              "uy",
+              0.058
+            ],
+            [
+              "kg",
+              0.057
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "th_commons_010.jpg",
+          "identified": true,
+          "pred": "th",
+          "conf": 0.682116,
+          "rej": null,
+          "top3": [
+            [
+              "th",
+              0.682
+            ],
+            [
+              "cr",
+              0.056
+            ],
+            [
+              "dk",
+              0.029
+            ]
+          ],
+          "vis": {
+            "pair": "cr_vs_th",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "outer_blue": 0.986,
+              "outer_red": 0.0,
+              "center_red": 0.005,
+              "center_blue": 0.938,
+              "inner_white": 0.002
+            }
+          }
+        }
+      ]
+    },
+    "tj": {
+      "country": "Tajikistan",
+      "official": {
+        "identified": true,
+        "pred": "tj",
+        "conf": 0.994291,
+        "rej": null,
+        "top3": [
+          [
+            "tj",
+            0.994
+          ],
+          [
+            "sy",
+            0.002
+          ],
+          [
+            "iq",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "tj",
+        "conf": 0.932959,
+        "rej": null,
+        "top3": [
+          [
+            "tj",
+            0.933
+          ],
+          [
+            "nl",
+            0.008
+          ],
+          [
+            "hu",
+            0.007
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "tj_commons_003.jpg",
+          "identified": true,
+          "pred": "tj",
+          "conf": 0.964724,
+          "rej": null,
+          "top3": [
+            [
+              "tj",
+              0.965
+            ],
+            [
+              "lu",
+              0.006
+            ],
+            [
+              "sg",
+              0.003
+            ]
+          ],
+          "vis": {
+            "pair": "lu_vs_tj",
+            "group": "hu_tj",
+            "evaluated": true,
+            "sufficient_detail": true,
+            "supported_code": "tj",
+            "plausible_codes": [
+              "tj"
+            ],
+            "contradicts_candidates": [
+              "hu"
+            ],
+            "conflict": false,
+            "evidence_strength": 0.9,
+            "features_observed": {
+              "tricolor": true,
+              "center_gold_frac": 0.1014,
+              "center_white_frac": 0.916,
+              "emblem_metrics": {
+                "delta_e_frac": 0.0964,
+                "rgb_diff_frac": 0.1103,
+                "mean_delta_e": 5.01,
+                "core_edge_mean": 26.32
+              }
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "tj_commons_006.jpg",
+          "identified": true,
+          "pred": "br",
+          "conf": 0.416802,
+          "rej": null,
+          "top3": [
+            [
+              "br",
+              0.417
+            ],
+            [
+              "ng",
+              0.108
+            ],
+            [
+              "rw",
+              0.098
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "us": {
+      "country": "United States",
+      "official": {
+        "identified": true,
+        "pred": "us",
+        "conf": 0.991183,
+        "rej": null,
+        "top3": [
+          [
+            "us",
+            0.991
+          ],
+          [
+            "lr",
+            0.002
+          ],
+          [
+            "lt",
+            0.002
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "us",
+        "conf": 0.996149,
+        "rej": null,
+        "top3": [
+          [
+            "us",
+            0.996
+          ],
+          [
+            "th",
+            0.001
+          ],
+          [
+            "lr",
+            0.001
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "us_commons_005.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.163859,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "us",
+              0.164
+            ],
+            [
+              "fr",
+              0.122
+            ],
+            [
+              "th",
+              0.115
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "us_curated_101.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.25974,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "gr",
+              0.26
+            ],
+            [
+              "de",
+              0.143
+            ],
+            [
+              "ro",
+              0.107
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "ve": {
+      "country": "Venezuela",
+      "official": {
+        "identified": true,
+        "pred": "ve",
+        "conf": 0.970112,
+        "rej": null,
+        "top3": [
+          [
+            "ve",
+            0.97
+          ],
+          [
+            "lt",
+            0.009
+          ],
+          [
+            "co",
+            0.004
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ve",
+        "conf": 0.782165,
+        "rej": null,
+        "top3": [
+          [
+            "ve",
+            0.782
+          ],
+          [
+            "lt",
+            0.115
+          ],
+          [
+            "co",
+            0.034
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ve_commons_003.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.080898,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "de",
+              0.081
+            ],
+            [
+              "tt",
+              0.052
+            ],
+            [
+              "eg",
+              0.04
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "validation",
+          "file": "ve_commons_004.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.1196,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ve",
+              0.12
+            ],
+            [
+              "ru",
+              0.087
+            ],
+            [
+              "my",
+              0.052
+            ]
+          ],
+          "vis": null
+        },
+        {
+          "split": "test",
+          "file": "ve_commons_010.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.295803,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "cr",
+              0.296
+            ],
+            [
+              "ve",
+              0.094
+            ],
+            [
+              "th",
+              0.086
+            ]
+          ],
+          "vis": {
+            "pair": "cr_vs_ve",
+            "group": "cr_th",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "outer_blue": 0.0,
+              "outer_red": 0.0,
+              "center_red": 0.525,
+              "center_blue": 0.243,
+              "inner_white": 0.282
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ve_commons_011.jpg",
+          "identified": false,
+          "pred": null,
+          "conf": 0.200611,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "pt",
+              0.201
+            ],
+            [
+              "km",
+              0.075
+            ],
+            [
+              "bj",
+              0.06
+            ]
+          ],
+          "vis": null
+        }
+      ]
+    },
+    "ye": {
+      "country": "Yemen",
+      "official": {
+        "identified": true,
+        "pred": "ye",
+        "conf": 0.993724,
+        "rej": null,
+        "top3": [
+          [
+            "ye",
+            0.994
+          ],
+          [
+            "eg",
+            0.001
+          ],
+          [
+            "th",
+            0.001
+          ]
+        ]
+      },
+      "rotated_12": {
+        "identified": true,
+        "pred": "ye",
+        "conf": 0.649632,
+        "rej": null,
+        "top3": [
+          [
+            "ye",
+            0.65
+          ],
+          [
+            "hu",
+            0.157
+          ],
+          [
+            "th",
+            0.105
+          ]
+        ]
+      },
+      "unseen": [
+        {
+          "split": "validation",
+          "file": "ye_commons_004.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.26291,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "nl",
+              0.263
+            ],
+            [
+              "py",
+              0.141
+            ],
+            [
+              "th",
+              0.099
+            ]
+          ],
+          "vis": {
+            "pair": "nl_vs_py",
+            "group": "lu_nl",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "is_flat": true,
+              "tricolor_clear": false,
+              "bottom_rgb": [
+                170.2,
+                185.9,
+                194.4
+              ],
+              "bottom_h": 89.1,
+              "g_over_b": 0.957,
+              "rel_blue_white_L": 1.155
+            }
+          }
+        },
+        {
+          "split": "test",
+          "file": "ye_curated_101.png",
+          "identified": false,
+          "pred": null,
+          "conf": 0.402306,
+          "rej": "LOW_CLASSIFICATION_CONFIDENCE",
+          "top3": [
+            [
+              "ye",
+              0.402
+            ],
+            [
+              "lu",
+              0.294
+            ],
+            [
+              "ly",
+              0.038
+            ]
+          ],
+          "vis": {
+            "pair": "lu_vs_ye",
+            "group": "eg_iq_ye",
+            "evaluated": true,
+            "sufficient_detail": false,
+            "supported_code": null,
+            "plausible_codes": [],
+            "contradicts_candidates": [],
+            "conflict": false,
+            "evidence_strength": 0.0,
+            "features_observed": {
+              "tricolor": false,
+              "center_gold_frac": 0.0,
+              "wide_green_frac": 0.0,
+              "center_white_frac": 1.0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

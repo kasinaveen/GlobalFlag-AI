@@ -1,0 +1,47 @@
+{
+  "benchmarks": [
+    {
+      "backend": "keras",
+      "model_file": "flag_model.keras",
+      "file_size_mb": 29.62,
+      "load_time_ms": 51542.22,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_delta_mb": 0.0,
+      "traced_peak_mb": 36.93,
+      "avg_inference_ms": 606.62,
+      "p95_inference_ms": 1274.43,
+      "test_accuracy": 0.4706,
+      "test_samples": 221
+    },
+    {
+      "backend": "tflite",
+      "model_file": "flag_model.tflite",
+      "file_size_mb": 10.58,
+      "load_time_ms": 27468.49,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_delta_mb": 0.0,
+      "traced_peak_mb": 9.0,
+      "avg_inference_ms": 184.46,
+      "p95_inference_ms": 241.47,
+      "test_accuracy": 0.4706,
+      "test_samples": 221
+    },
+    {
+      "backend": "tflite",
+      "model_file": "flag_model_quant.tflite",
+      "file_size_mb": 2.94,
+      "load_time_ms": 19996.89,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_delta_mb": 0.0,
+      "traced_peak_mb": 9.01,
+      "avg_inference_ms": 347.06,
+      "p95_inference_ms": 485.89,
+      "test_accuracy": 0.4615,
+      "test_samples": 221
+    }
+  ],
+  "recommendation": "Use flag_model.keras as primary production artifact (or float32 TFLite if accuracy drop <= 0.5% and lower memory footprint is desired)."
+}

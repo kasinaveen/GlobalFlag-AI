@@ -1,0 +1,3838 @@
+{
+  "experiment_classes": 24,
+  "folders": [
+    "us_united_states",
+    "lr_liberia",
+    "au_australia",
+    "nz_new_zealand",
+    "id_indonesia",
+    "mc_monaco",
+    "td_chad",
+    "ro_romania",
+    "ie_ireland",
+    "ci_cote_divoire",
+    "nl_netherlands",
+    "lu_luxembourg",
+    "ru_russia",
+    "sk_slovakia",
+    "si_slovenia",
+    "in_india",
+    "ca_canada",
+    "jp_japan",
+    "de_germany",
+    "fr_france",
+    "ao_angola",
+    "cf_central_african_republic",
+    "dj_djibouti",
+    "gm_gambia"
+  ],
+  "baseline": {
+    "name": "baseline_prod_flag_model_v2_224",
+    "image_size": 224,
+    "model_size_mb": 29.62,
+    "mean_inference_ms": 290.73,
+    "strict_195class_test_top1": 0.3714,
+    "strict_195class_val_plus_test_top1": 0.3521,
+    "sliced_24class_test": {
+      "top1_accuracy": 0.5143,
+      "top3_accuracy": 0.7143,
+      "macro_f1": 0.4088,
+      "similar_pairs_overall_acc": 0.4643,
+      "similar_pairs": {
+        "us_vs_lr": {
+          "support": 2,
+          "strict_top1_acc": 0.5,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        },
+        "au_vs_nz": {
+          "support": 3,
+          "strict_top1_acc": 1.0,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        },
+        "id_vs_mc": {
+          "support": 4,
+          "strict_top1_acc": 1.0,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        },
+        "td_vs_ro": {
+          "support": 2,
+          "strict_top1_acc": 0.5,
+          "within_pair_acc": 0.5,
+          "mutual_confusions": 1
+        },
+        "ie_vs_ci": {
+          "support": 3,
+          "strict_top1_acc": 0.3333,
+          "within_pair_acc": 0.6667,
+          "mutual_confusions": 0
+        },
+        "nl_vs_lu": {
+          "support": 4,
+          "strict_top1_acc": 0.25,
+          "within_pair_acc": 0.75,
+          "mutual_confusions": 0
+        },
+        "ru_vs_sk": {
+          "support": 3,
+          "strict_top1_acc": 0.0,
+          "within_pair_acc": 0.3333,
+          "mutual_confusions": 0
+        },
+        "ru_vs_si": {
+          "support": 3,
+          "strict_top1_acc": 0.3333,
+          "within_pair_acc": 0.6667,
+          "mutual_confusions": 0
+        },
+        "sk_vs_si": {
+          "support": 4,
+          "strict_top1_acc": 0.25,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        }
+      },
+      "per_class": {
+        "us_united_states": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "lr_liberia": {
+          "support": 1,
+          "recall": 1.0
+        },
+        "au_australia": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "nz_new_zealand": {
+          "support": 1,
+          "recall": 1.0
+        },
+        "id_indonesia": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "mc_monaco": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "td_chad": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "ro_romania": {
+          "support": 1,
+          "recall": 1.0
+        },
+        "ie_ireland": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "ci_cote_divoire": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "nl_netherlands": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "lu_luxembourg": {
+          "support": 2,
+          "recall": 0.0
+        },
+        "ru_russia": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "sk_slovakia": {
+          "support": 2,
+          "recall": 0.0
+        },
+        "si_slovenia": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "in_india": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "ca_canada": {
+          "support": 1,
+          "recall": 1.0
+        },
+        "jp_japan": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "de_germany": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "fr_france": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "ao_angola": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "cf_central_african_republic": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "dj_djibouti": {
+          "support": 1,
+          "recall": 0.0
+        },
+        "gm_gambia": {
+          "support": 1,
+          "recall": 0.0
+        }
+      }
+    },
+    "sliced_24class_val_plus_test": {
+      "top1_accuracy": 0.493,
+      "top3_accuracy": 0.6901,
+      "macro_f1": 0.4761,
+      "similar_pairs_overall_acc": 0.4912,
+      "similar_pairs": {
+        "us_vs_lr": {
+          "support": 4,
+          "strict_top1_acc": 0.5,
+          "within_pair_acc": 0.75,
+          "mutual_confusions": 0
+        },
+        "au_vs_nz": {
+          "support": 5,
+          "strict_top1_acc": 1.0,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        },
+        "id_vs_mc": {
+          "support": 8,
+          "strict_top1_acc": 0.5,
+          "within_pair_acc": 0.5,
+          "mutual_confusions": 1
+        },
+        "td_vs_ro": {
+          "support": 4,
+          "strict_top1_acc": 0.25,
+          "within_pair_acc": 0.5,
+          "mutual_confusions": 2
+        },
+        "ie_vs_ci": {
+          "support": 7,
+          "strict_top1_acc": 0.5714,
+          "within_pair_acc": 0.7143,
+          "mutual_confusions": 0
+        },
+        "nl_vs_lu": {
+          "support": 7,
+          "strict_top1_acc": 0.2857,
+          "within_pair_acc": 0.7143,
+          "mutual_confusions": 1
+        },
+        "ru_vs_sk": {
+          "support": 7,
+          "strict_top1_acc": 0.4286,
+          "within_pair_acc": 0.5714,
+          "mutual_confusions": 0
+        },
+        "ru_vs_si": {
+          "support": 7,
+          "strict_top1_acc": 0.4286,
+          "within_pair_acc": 0.5714,
+          "mutual_confusions": 1
+        },
+        "sk_vs_si": {
+          "support": 8,
+          "strict_top1_acc": 0.5,
+          "within_pair_acc": 1.0,
+          "mutual_confusions": 0
+        }
+      },
+      "per_class": {
+        "us_united_states": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "lr_liberia": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "au_australia": {
+          "support": 3,
+          "recall": 1.0
+        },
+        "nz_new_zealand": {
+          "support": 2,
+          "recall": 1.0
+        },
+        "id_indonesia": {
+          "support": 4,
+          "recall": 0.5
+        },
+        "mc_monaco": {
+          "support": 4,
+          "recall": 0.5
+        },
+        "td_chad": {
+          "support": 2,
+          "recall": 0.0
+        },
+        "ro_romania": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "ie_ireland": {
+          "support": 3,
+          "recall": 0.3333
+        },
+        "ci_cote_divoire": {
+          "support": 4,
+          "recall": 0.75
+        },
+        "nl_netherlands": {
+          "support": 3,
+          "recall": 0.6667
+        },
+        "lu_luxembourg": {
+          "support": 4,
+          "recall": 0.0
+        },
+        "ru_russia": {
+          "support": 3,
+          "recall": 0.3333
+        },
+        "sk_slovakia": {
+          "support": 4,
+          "recall": 0.5
+        },
+        "si_slovenia": {
+          "support": 4,
+          "recall": 0.5
+        },
+        "in_india": {
+          "support": 3,
+          "recall": 0.3333
+        },
+        "ca_canada": {
+          "support": 3,
+          "recall": 0.6667
+        },
+        "jp_japan": {
+          "support": 4,
+          "recall": 0.75
+        },
+        "de_germany": {
+          "support": 4,
+          "recall": 0.75
+        },
+        "fr_france": {
+          "support": 3,
+          "recall": 0.0
+        },
+        "ao_angola": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "cf_central_african_republic": {
+          "support": 2,
+          "recall": 0.0
+        },
+        "dj_djibouti": {
+          "support": 2,
+          "recall": 0.5
+        },
+        "gm_gambia": {
+          "support": 2,
+          "recall": 0.5
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "name": "spatial_mobilenetv2_224_stage1_head",
+      "arch": "spatial_mobilenetv2",
+      "image_size": 224,
+      "fine_tune_epochs": 0,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 55.3,
+      "head_train_seconds": 90.7,
+      "fine_tune_seconds": 0.0,
+      "total_seconds": 146.0,
+      "model_size_mb": 14.61,
+      "rss_mb": 0.0,
+      "rss_delta_mb": 0.0,
+      "mean_inference_ms": 210.53,
+      "val": {
+        "top1_accuracy": 0.4444,
+        "top3_accuracy": 0.5833,
+        "macro_f1": 0.412,
+        "similar_pairs_overall_acc": 0.5172,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3429,
+        "top3_accuracy": 0.5429,
+        "macro_f1": 0.2569,
+        "similar_pairs_overall_acc": 0.3571,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.3944,
+        "top3_accuracy": 0.5634,
+        "macro_f1": 0.371,
+        "similar_pairs_overall_acc": 0.4386,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 0.8,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 3
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.7143,
+            "within_pair_acc": 0.8571,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.4286,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.8571,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_mobilenetv2_320_stage1_head",
+      "arch": "spatial_mobilenetv2",
+      "image_size": 320,
+      "fine_tune_epochs": 0,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 209.8,
+      "head_train_seconds": 208.6,
+      "fine_tune_seconds": 0.0,
+      "total_seconds": 418.3,
+      "model_size_mb": 14.61,
+      "rss_mb": 0.0,
+      "rss_delta_mb": 0.0,
+      "mean_inference_ms": 461.93,
+      "val": {
+        "top1_accuracy": 0.4167,
+        "top3_accuracy": 0.5278,
+        "macro_f1": 0.3877,
+        "similar_pairs_overall_acc": 0.4483,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3429,
+        "top3_accuracy": 0.4571,
+        "macro_f1": 0.2347,
+        "similar_pairs_overall_acc": 0.3929,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.3803,
+        "top3_accuracy": 0.493,
+        "macro_f1": 0.3389,
+        "similar_pairs_overall_acc": 0.4211,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.625,
+            "within_pair_acc": 0.875,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.1429,
+            "within_pair_acc": 0.2857,
+            "mutual_confusions": 2
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 1
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_efficientnet_b0_224_stage1_head",
+      "arch": "spatial_efficientnet_b0",
+      "image_size": 224,
+      "fine_tune_epochs": 0,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 78.8,
+      "head_train_seconds": 87.5,
+      "fine_tune_seconds": 0.0,
+      "total_seconds": 166.4,
+      "model_size_mb": 21.69,
+      "rss_mb": 1359.4,
+      "rss_delta_mb": 1040.8,
+      "mean_inference_ms": 305.63,
+      "val": {
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 0.6389,
+        "macro_f1": 0.4875,
+        "similar_pairs_overall_acc": 0.5172,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3714,
+        "top3_accuracy": 0.4857,
+        "macro_f1": 0.2958,
+        "similar_pairs_overall_acc": 0.4286,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 1
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 2
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.4366,
+        "top3_accuracy": 0.5634,
+        "macro_f1": 0.4247,
+        "similar_pairs_overall_acc": 0.4737,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 1
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.7143,
+            "within_pair_acc": 0.8571,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.4286,
+            "mutual_confusions": 2
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_mobilenetv3_large_224_stage1_head",
+      "arch": "spatial_mobilenetv3_large",
+      "image_size": 224,
+      "fine_tune_epochs": 0,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 50.8,
+      "head_train_seconds": 85.7,
+      "fine_tune_seconds": 0.0,
+      "total_seconds": 136.6,
+      "model_size_mb": 16.82,
+      "rss_mb": 1391.0,
+      "rss_delta_mb": 493.8,
+      "mean_inference_ms": 258.71,
+      "val": {
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 0.6389,
+        "macro_f1": 0.4896,
+        "similar_pairs_overall_acc": 0.5172,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 1.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3143,
+        "top3_accuracy": 0.4286,
+        "macro_f1": 0.2792,
+        "similar_pairs_overall_acc": 0.2857,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.4085,
+        "top3_accuracy": 0.5352,
+        "macro_f1": 0.4268,
+        "similar_pairs_overall_acc": 0.4035,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 2
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.625,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.5
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_mobilenetv2_224_ft",
+      "arch": "spatial_mobilenetv2",
+      "image_size": 224,
+      "fine_tune_epochs": 6,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 96.7,
+      "head_train_seconds": 151.7,
+      "fine_tune_seconds": 504.1,
+      "total_seconds": 752.4,
+      "model_size_mb": 33.41,
+      "rss_mb": 872.6,
+      "rss_delta_mb": 553.9,
+      "mean_inference_ms": 267.18,
+      "val": {
+        "top1_accuracy": 0.4722,
+        "top3_accuracy": 0.6389,
+        "macro_f1": 0.4667,
+        "similar_pairs_overall_acc": 0.5172,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 1.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3429,
+        "top3_accuracy": 0.4857,
+        "macro_f1": 0.2681,
+        "similar_pairs_overall_acc": 0.3214,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 1.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.4085,
+        "top3_accuracy": 0.5634,
+        "macro_f1": 0.4171,
+        "similar_pairs_overall_acc": 0.4211,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 0.8,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.375,
+            "mutual_confusions": 4
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.8571,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.8571,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.625,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 1.0
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_efficientnet_b0_224_ft",
+      "arch": "spatial_efficientnet_b0",
+      "image_size": 224,
+      "fine_tune_epochs": 6,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 109.4,
+      "head_train_seconds": 111.1,
+      "fine_tune_seconds": 783.5,
+      "total_seconds": 1004.1,
+      "model_size_mb": 52.77,
+      "rss_mb": 852.8,
+      "rss_delta_mb": 56.9,
+      "mean_inference_ms": 373.2,
+      "val": {
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 0.6389,
+        "macro_f1": 0.4681,
+        "similar_pairs_overall_acc": 0.5172,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3714,
+        "top3_accuracy": 0.4571,
+        "macro_f1": 0.2988,
+        "similar_pairs_overall_acc": 0.4286,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 1
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.6667,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 1
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.4366,
+        "top3_accuracy": 0.5493,
+        "macro_f1": 0.4227,
+        "similar_pairs_overall_acc": 0.4737,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 1
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.7143,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.4286,
+            "within_pair_acc": 0.4286,
+            "mutual_confusions": 1
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.625,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "spatial_efficientnet_b0_224_reg_head",
+      "arch": "spatial_efficientnet_b0",
+      "image_size": 224,
+      "fine_tune_epochs": 0,
+      "train_samples": 432,
+      "val_samples": 36,
+      "test_samples": 35,
+      "feature_extract_seconds": 73.0,
+      "head_train_seconds": 102.2,
+      "fine_tune_seconds": 0.0,
+      "total_seconds": 175.2,
+      "model_size_mb": 18.58,
+      "rss_mb": 1334.1,
+      "rss_delta_mb": 1015.1,
+      "mean_inference_ms": 457.25,
+      "val": {
+        "top1_accuracy": 0.3889,
+        "top3_accuracy": 0.5,
+        "macro_f1": 0.3986,
+        "similar_pairs_overall_acc": 0.4138,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 0
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.0,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 4,
+            "strict_top1_acc": 0.75,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 1
+          },
+          "nl_vs_lu": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "ru_vs_sk": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ru_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "au_australia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nl_netherlands": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "in_india": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "ca_canada": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "test": {
+        "top1_accuracy": 0.3143,
+        "top3_accuracy": 0.5143,
+        "macro_f1": 0.2758,
+        "similar_pairs_overall_acc": 0.25,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 2,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 3,
+            "strict_top1_acc": 1.0,
+            "within_pair_acc": 1.0,
+            "mutual_confusions": 0
+          },
+          "id_vs_mc": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 2,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5,
+            "mutual_confusions": 1
+          },
+          "ie_vs_ci": {
+            "support": 3,
+            "strict_top1_acc": 0.3333,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "nl_vs_lu": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.3333,
+            "mutual_confusions": 1
+          },
+          "ru_vs_si": {
+            "support": 3,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.6667,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "lr_liberia": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "au_australia": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "nz_new_zealand": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "td_chad": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ci_cote_divoire": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "nl_netherlands": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "sk_slovakia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "si_slovenia": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "in_india": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ca_canada": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "jp_japan": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "de_germany": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "cf_central_african_republic": {
+            "support": 1,
+            "recall": 0.0
+          },
+          "dj_djibouti": {
+            "support": 1,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 1,
+            "recall": 0.0
+          }
+        }
+      },
+      "val_plus_test": {
+        "top1_accuracy": 0.3521,
+        "top3_accuracy": 0.507,
+        "macro_f1": 0.3532,
+        "similar_pairs_overall_acc": 0.3333,
+        "similar_pairs": {
+          "us_vs_lr": {
+            "support": 4,
+            "strict_top1_acc": 0.5,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          },
+          "au_vs_nz": {
+            "support": 5,
+            "strict_top1_acc": 0.8,
+            "within_pair_acc": 0.8,
+            "mutual_confusions": 1
+          },
+          "id_vs_mc": {
+            "support": 8,
+            "strict_top1_acc": 0.375,
+            "within_pair_acc": 0.375,
+            "mutual_confusions": 2
+          },
+          "td_vs_ro": {
+            "support": 4,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.25,
+            "mutual_confusions": 2
+          },
+          "ie_vs_ci": {
+            "support": 7,
+            "strict_top1_acc": 0.5714,
+            "within_pair_acc": 0.7143,
+            "mutual_confusions": 1
+          },
+          "nl_vs_lu": {
+            "support": 7,
+            "strict_top1_acc": 0.0,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 1
+          },
+          "ru_vs_sk": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.4286,
+            "mutual_confusions": 2
+          },
+          "ru_vs_si": {
+            "support": 7,
+            "strict_top1_acc": 0.2857,
+            "within_pair_acc": 0.5714,
+            "mutual_confusions": 0
+          },
+          "sk_vs_si": {
+            "support": 8,
+            "strict_top1_acc": 0.25,
+            "within_pair_acc": 0.75,
+            "mutual_confusions": 0
+          }
+        },
+        "per_class": {
+          "us_united_states": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "lr_liberia": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "au_australia": {
+            "support": 3,
+            "recall": 0.6667
+          },
+          "nz_new_zealand": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "id_indonesia": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "mc_monaco": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "td_chad": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ro_romania": {
+            "support": 2,
+            "recall": 0.0
+          },
+          "ie_ireland": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ci_cote_divoire": {
+            "support": 4,
+            "recall": 0.75
+          },
+          "nl_netherlands": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "lu_luxembourg": {
+            "support": 4,
+            "recall": 0.0
+          },
+          "ru_russia": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "sk_slovakia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "si_slovenia": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "in_india": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "ca_canada": {
+            "support": 3,
+            "recall": 0.3333
+          },
+          "jp_japan": {
+            "support": 4,
+            "recall": 0.25
+          },
+          "de_germany": {
+            "support": 4,
+            "recall": 0.5
+          },
+          "fr_france": {
+            "support": 3,
+            "recall": 0.0
+          },
+          "ao_angola": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "cf_central_african_republic": {
+            "support": 2,
+            "recall": 0.5
+          },
+          "dj_djibouti": {
+            "support": 2,
+            "recall": 1.0
+          },
+          "gm_gambia": {
+            "support": 2,
+            "recall": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

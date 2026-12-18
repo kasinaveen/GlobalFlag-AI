@@ -1,0 +1,15 @@
+{
+  "model_path": "D:\\Flag detection\\GlobalFlagAI\\model\\flag_detector.keras",
+  "model_size_mb": 4.94,
+  "calibrated_threshold": 0.4,
+  "train_samples": 747,
+  "val_samples": 255,
+  "test_samples": 255,
+  "test_metrics": {
+    "accuracy": 0.9765,
+    "precision_flag": 0.9909,
+    "recall_flag": 0.9819,
+    "f1_score": 0.9864,
+    "non_flag_rejection_rate": 0.9412
+  }
+}

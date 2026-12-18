@@ -1,0 +1,376 @@
+{
+  "evaluated_pairs": 23,
+  "total_similar_samples": 78,
+  "overall_similar_accuracy": 0.4487,
+  "mutual_confusions": 2,
+  "pairs": [
+    {
+      "pair": "United States (us) vs Liberia (lr)",
+      "codes": [
+        "us",
+        "lr"
+      ],
+      "support_a": 1,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 1,
+      "correct_b": 1,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "United States (us) vs Malaysia (my)",
+      "codes": [
+        "us",
+        "my"
+      ],
+      "support_a": 1,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 2,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.6667,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Liberia (lr) vs Malaysia (my)",
+      "codes": [
+        "lr",
+        "my"
+      ],
+      "support_a": 1,
+      "correct_a": 1,
+      "accuracy_a": 1.0,
+      "support_b": 2,
+      "correct_b": 2,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 1.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Australia (au) vs New Zealand (nz)",
+      "codes": [
+        "au",
+        "nz"
+      ],
+      "support_a": 2,
+      "correct_a": 1,
+      "accuracy_a": 0.5,
+      "support_b": 1,
+      "correct_b": 1,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.6667,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Chad (td) vs Romania (ro)",
+      "codes": [
+        "td",
+        "ro"
+      ],
+      "support_a": 1,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 1,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.0,
+      "confused_a_as_b": 1,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Indonesia (id) vs Monaco (mc)",
+      "codes": [
+        "id",
+        "mc"
+      ],
+      "support_a": 2,
+      "correct_a": 2,
+      "accuracy_a": 1.0,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.75,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Indonesia (id) vs Poland (pl)",
+      "codes": [
+        "id",
+        "pl"
+      ],
+      "support_a": 2,
+      "correct_a": 2,
+      "accuracy_a": 1.0,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.75,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Monaco (mc) vs Poland (pl)",
+      "codes": [
+        "mc",
+        "pl"
+      ],
+      "support_a": 2,
+      "correct_a": 1,
+      "accuracy_a": 0.5,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Ireland (ie) vs Côte d'Ivoire (ci)",
+      "codes": [
+        "ie",
+        "ci"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.25,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Netherlands (nl) vs Luxembourg (lu)",
+      "codes": [
+        "nl",
+        "lu"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Russia (ru) vs Slovakia (sk)",
+      "codes": [
+        "ru",
+        "sk"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Russia (ru) vs Slovenia (si)",
+      "codes": [
+        "ru",
+        "si"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.25,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Slovenia (si) vs Slovakia (sk)",
+      "codes": [
+        "si",
+        "sk"
+      ],
+      "support_a": 2,
+      "correct_a": 1,
+      "accuracy_a": 0.5,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.25,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Andorra (ad) vs Moldova (md)",
+      "codes": [
+        "ad",
+        "md"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 1,
+      "accuracy_b": 0.5,
+      "pair_accuracy": 0.25,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Mali (ml) vs Guinea (gn)",
+      "codes": [
+        "ml",
+        "gn"
+      ],
+      "support_a": 1,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 1,
+      "correct_b": 1,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Bahrain (bh) vs Qatar (qa)",
+      "codes": [
+        "bh",
+        "qa"
+      ],
+      "support_a": 1,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.0,
+      "confused_a_as_b": 1,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Norway (no) vs Iceland (is)",
+      "codes": [
+        "no",
+        "is"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 2,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Colombia (co) vs Ecuador (ec)",
+      "codes": [
+        "co",
+        "ec"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 2,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Colombia (co) vs Venezuela (ve)",
+      "codes": [
+        "co",
+        "ve"
+      ],
+      "support_a": 2,
+      "correct_a": 0,
+      "accuracy_a": 0.0,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Ecuador (ec) vs Venezuela (ve)",
+      "codes": [
+        "ec",
+        "ve"
+      ],
+      "support_a": 2,
+      "correct_a": 2,
+      "accuracy_a": 1.0,
+      "support_b": 2,
+      "correct_b": 0,
+      "accuracy_b": 0.0,
+      "pair_accuracy": 0.5,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "El Salvador (sv) vs Honduras (hn)",
+      "codes": [
+        "sv",
+        "hn"
+      ],
+      "support_a": 1,
+      "correct_a": 1,
+      "accuracy_a": 1.0,
+      "support_b": 2,
+      "correct_b": 2,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 1.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "El Salvador (sv) vs Nicaragua (ni)",
+      "codes": [
+        "sv",
+        "ni"
+      ],
+      "support_a": 1,
+      "correct_a": 1,
+      "accuracy_a": 1.0,
+      "support_b": 1,
+      "correct_b": 1,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 1.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    },
+    {
+      "pair": "Honduras (hn) vs Nicaragua (ni)",
+      "codes": [
+        "hn",
+        "ni"
+      ],
+      "support_a": 2,
+      "correct_a": 2,
+      "accuracy_a": 1.0,
+      "support_b": 1,
+      "correct_b": 1,
+      "accuracy_b": 1.0,
+      "pair_accuracy": 1.0,
+      "confused_a_as_b": 0,
+      "confused_b_as_a": 0
+    }
+  ]
+}

@@ -1,0 +1,1582 @@
+{
+  "source_dir": "D:\\Flag detection\\GlobalFlagAI\\dataset\\curated",
+  "random_seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "train_balance_target": 16,
+  "included_classes_count": 195,
+  "excluded_classes_count": 0,
+  "excluded_classes": [],
+  "totals": {
+    "train_original": 1365,
+    "train_augmented": 1755,
+    "train_total": 3120,
+    "validation": 221,
+    "test": 221
+  },
+  "per_class": {
+    "ad_andorra": {
+      "clusters_total": 11,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ae_united_arab_emirates": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "af_afghanistan": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ag_antigua_and_barbuda": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "al_albania": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "am_armenia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ao_angola": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ar_argentina": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "at_austria": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "au_australia": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "az_azerbaijan": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ba_bosnia_and_herzegovina": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bb_barbados": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bd_bangladesh": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "be_belgium": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bf_burkina_faso": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bg_bulgaria": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bh_bahrain": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bi_burundi": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bj_benin": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bn_brunei": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bo_bolivia": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "br_brazil": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bs_bahamas": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bt_bhutan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bw_botswana": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "by_belarus": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "bz_belize": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ca_canada": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "cd_democratic_republic_of_the_congo": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cf_central_african_republic": {
+      "clusters_total": 4,
+      "train_original": 2,
+      "train_augmented": 14,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cg_republic_of_the_congo": {
+      "clusters_total": 6,
+      "train_original": 4,
+      "train_augmented": 12,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ch_switzerland": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ci_cote_divoire": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "cl_chile": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cm_cameroon": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cn_china": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "co_colombia": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "cr_costa_rica": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cu_cuba": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cv_cabo_verde": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cy_cyprus": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "cz_czechia": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "de_germany": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "dj_djibouti": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "dk_denmark": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "dm_dominica": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "do_dominican_republic": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "dz_algeria": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ec_ecuador": {
+      "clusters_total": 14,
+      "train_original": 10,
+      "train_augmented": 6,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ee_estonia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "eg_egypt": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "er_eritrea": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "es_spain": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "et_ethiopia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "fi_finland": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "fj_fiji": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "fm_micronesia": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "fr_france": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ga_gabon": {
+      "clusters_total": 6,
+      "train_original": 4,
+      "train_augmented": 12,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gb_united_kingdom": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gd_grenada": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ge_georgia": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gh_ghana": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gm_gambia": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gn_guinea": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gq_equatorial_guinea": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gr_greece": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gt_guatemala": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gw_guinea_bissau": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "gy_guyana": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "hn_honduras": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "hr_croatia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ht_haiti": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "hu_hungary": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "id_indonesia": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ie_ireland": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "il_israel": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "in_india": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "iq_iraq": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ir_iran": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "is_iceland": {
+      "clusters_total": 14,
+      "train_original": 10,
+      "train_augmented": 6,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "it_italy": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "jm_jamaica": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "jo_jordan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "jp_japan": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ke_kenya": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kg_kyrgyzstan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kh_cambodia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ki_kiribati": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "km_comoros": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kn_saint_kitts_and_nevis": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kp_north_korea": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kr_south_korea": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kw_kuwait": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "kz_kazakhstan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "la_laos": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lb_lebanon": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lc_saint_lucia": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "li_liechtenstein": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lk_sri_lanka": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lr_liberia": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ls_lesotho": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lt_lithuania": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "lu_luxembourg": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "lv_latvia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ly_libya": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ma_morocco": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mc_monaco": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "md_moldova": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "me_montenegro": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mg_madagascar": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mh_marshall_islands": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mk_north_macedonia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ml_mali": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mm_myanmar": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mn_mongolia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mr_mauritania": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mt_malta": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mu_mauritius": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mv_maldives": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mw_malawi": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "mx_mexico": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "my_malaysia": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "mz_mozambique": {
+      "clusters_total": 5,
+      "train_original": 3,
+      "train_augmented": 13,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "na_namibia": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ne_niger": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ng_nigeria": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ni_nicaragua": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "nl_netherlands": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "no_norway": {
+      "clusters_total": 14,
+      "train_original": 10,
+      "train_augmented": 6,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "np_nepal": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "nr_nauru": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "nz_new_zealand": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "om_oman": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pa_panama": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pe_peru": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pg_papua_new_guinea": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ph_philippines": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pk_pakistan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pl_poland": {
+      "clusters_total": 14,
+      "train_original": 10,
+      "train_augmented": 6,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ps_palestine": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pt_portugal": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "pw_palau": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "py_paraguay": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "qa_qatar": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "ro_romania": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "rs_serbia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ru_russia": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "rw_rwanda": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sa_saudi_arabia": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sb_solomon_islands": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sc_seychelles": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sd_sudan": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "se_sweden": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sg_singapore": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "si_slovenia": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "sk_slovakia": {
+      "clusters_total": 12,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "sl_sierra_leone": {
+      "clusters_total": 6,
+      "train_original": 4,
+      "train_augmented": 12,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sm_san_marino": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sn_senegal": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "so_somalia": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sr_suriname": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ss_south_sudan": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "st_sao_tome_and_principe": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sv_el_salvador": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sy_syria": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "sz_eswatini": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "td_chad": {
+      "clusters_total": 3,
+      "train_original": 1,
+      "train_augmented": 15,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tg_togo": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "th_thailand": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tj_tajikistan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tl_timor_leste": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tm_turkmenistan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tn_tunisia": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "to_tonga": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tr_turkey": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tt_trinidad_and_tobago": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tv_tuvalu": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "tz_tanzania": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ua_ukraine": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ug_uganda": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "us_united_states": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "uy_uruguay": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "uz_uzbekistan": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "va_holy_see": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "vc_saint_vincent_and_the_grenadines": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ve_venezuela": {
+      "clusters_total": 13,
+      "train_original": 9,
+      "train_augmented": 7,
+      "train_total": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "vn_vietnam": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "vu_vanuatu": {
+      "clusters_total": 9,
+      "train_original": 7,
+      "train_augmented": 9,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ws_samoa": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "ye_yemen": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "za_south_africa": {
+      "clusters_total": 10,
+      "train_original": 8,
+      "train_augmented": 8,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "zm_zambia": {
+      "clusters_total": 7,
+      "train_original": 5,
+      "train_augmented": 11,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    },
+    "zw_zimbabwe": {
+      "clusters_total": 8,
+      "train_original": 6,
+      "train_augmented": 10,
+      "train_total": 16,
+      "validation": 1,
+      "test": 1
+    }
+  }
+}
