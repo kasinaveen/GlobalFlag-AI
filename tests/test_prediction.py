@@ -535,3 +535,68 @@ def test_device_history_isolation_and_tamper_protection(tmp_path: Path):
     assert db.list_predictions(user_id=None)["total_count"] == 1
     assert db.list_predictions(user_id=None)["records"][0]["id"] == legacy["id"]
 
+
+def test_stale_device_token_gracefully_recovers_on_session_and_predict(tmp_path: Path):
+    predictor = _StubPredictor(np.array([0.91, 0.05, 0.02, 0.02]))
+    app = create_app(
+        predictor=predictor,
+        load_model_on_startup=False,
+        db_path=tmp_path / "stale_recovery.db",
+    )
+    client = app.test_client()
+    stale = "dev_old_container_token_123456.deadbeef12345678"
+
+    # /device/session refreshes rotated/stale tokens with 200 instead of failing with 403
+    r_sess = client.get("/device/session", headers={"X-Device-Token": stale})
+    assert r_sess.status_code == 200
+    fresh_data = r_sess.get_json()
+    assert fresh_data["device_id"].startswith("dev_")
+    assert fresh_data["device_token"] != stale
+
+    # POST /predict also recovers cleanly from a stale client token instead of blocking predictions
+    r_pred = client.post(
+        "/predict",
+        headers={"X-Device-Token": stale},
+        data={"file": (io.BytesIO(_png_bytes()), "france.png")},
+        content_type="multipart/form-data",
+    )
+    assert r_pred.status_code == 200
+    assert r_pred.get_json()["predicted_country"] == "France"
+
+
+def test_deferred_startup_health_responds_while_loading(monkeypatch, tmp_path: Path):
+    monkeypatch.setenv("GLOBALFLAG_DEFER_LOAD", "1")
+    app = create_app(
+        predictor=None,
+        load_model_on_startup=True,
+        db_path=tmp_path / "deferred.db",
+    )
+    client = app.test_client()
+    r_health = client.get("/health")
+    assert r_health.status_code == 200
+    payload = r_health.get_json()
+    assert payload["status"] == "loading"
+    assert payload["model_loaded"] is False
+
+
+def test_frontend_timeout_and_send_button_controls_present(tmp_path: Path):
+    predictor = _StubPredictor(np.array([0.91, 0.05, 0.02, 0.02]))
+    app = create_app(
+        predictor=predictor,
+        load_model_on_startup=False,
+        db_path=tmp_path / "ui_checks.db",
+    )
+    client = app.test_client()
+    r_home = client.get("/")
+    assert r_home.status_code == 200
+    html = r_home.data.decode("utf-8")
+    assert "data-device-fresh=" in html
+    assert "script.js?v=" in html
+
+    js_text = (Path(__file__).resolve().parent.parent / "static" / "js" / "script.js").read_text(
+        encoding="utf-8"
+    )
+    assert "PREDICT_TIMEOUT_MS" in js_text
+    assert "submitFlagForPrediction" in js_text
+
+

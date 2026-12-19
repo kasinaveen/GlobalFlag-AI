@@ -8,8 +8,17 @@ import logging
 import os
 import re
 import secrets
+import threading
+import time
 from pathlib import Path
-from typing import Any, Dict, Optional, Tuple
+from typing import TYPE_CHECKING, Any, Dict, Optional, Tuple
+
+os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTRAOP_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTEROP_THREADS", "1")
 
 from flask import Flask, g, jsonify, render_template, request
 from werkzeug.exceptions import RequestEntityTooLarge
@@ -23,8 +32,10 @@ from src.config import (
     MODEL_PATH,
 )
 from src.database import PredictionHistoryDB
-from src.prediction import FlagPredictor, ModelNotReadyError
 from src.preprocessing import ImageValidationError
+
+if TYPE_CHECKING:
+    from src.prediction import FlagPredictor
 
 logger = logging.getLogger("globalflag_ai")
 
@@ -63,7 +74,9 @@ def verify_signed_device_token(token: Optional[str], secret: str) -> Optional[st
     return device_id
 
 
-def _resolve_device_scope(db: PredictionHistoryDB) -> Tuple[str, str]:
+def _resolve_device_scope(
+    db: PredictionHistoryDB, *, allow_stale_refresh: bool = False
+) -> Tuple[str, str]:
     """Resolve verified per-device scope from signed header/cookie, minting if absent."""
     cached = getattr(g, "_resolved_device", None)
     if cached is not None:
@@ -74,12 +87,17 @@ def _resolve_device_scope(db: PredictionHistoryDB) -> Tuple[str, str]:
     if header_token is not None and header_token.strip():
         verified_id = verify_signed_device_token(header_token, secret)
         if verified_id is None:
-            raise _InvalidDeviceTokenError("Invalid or tampered device token.")
-        clean_token = header_token.strip()
-        if request.cookies.get(DEVICE_COOKIE_NAME) != clean_token:
-            g._set_device_token = clean_token
-        g._resolved_device = (verified_id, clean_token)
-        return g._resolved_device
+            if not allow_stale_refresh:
+                raise _InvalidDeviceTokenError("Invalid or tampered device token.")
+            logger.info(
+                "Refreshing stale or unrecognized device token on %s.", request.path
+            )
+        else:
+            clean_token = header_token.strip()
+            if request.cookies.get(DEVICE_COOKIE_NAME) != clean_token:
+                g._set_device_token = clean_token
+            g._resolved_device = (verified_id, clean_token)
+            return g._resolved_device
 
     cookie_token = request.cookies.get(DEVICE_COOKIE_NAME)
     verified_cookie_id = verify_signed_device_token(cookie_token, secret)
@@ -94,11 +112,13 @@ def _resolve_device_scope(db: PredictionHistoryDB) -> Tuple[str, str]:
     return g._resolved_device
 
 
-def _get_current_user_id(db: Optional[PredictionHistoryDB] = None) -> Optional[str]:
+def _get_current_user_id(
+    db: Optional[PredictionHistoryDB] = None, *, allow_stale_refresh: bool = False
+) -> Optional[str]:
     """Return cryptographically verified device identifier for scoped history."""
     if db is None:
         return None
-    device_id, _ = _resolve_device_scope(db)
+    device_id, _ = _resolve_device_scope(db, allow_stale_refresh=allow_stale_refresh)
     return device_id
 
 
@@ -109,26 +129,94 @@ def create_app(
     history_db: Optional[PredictionHistoryDB] = None,
 ) -> Flask:
     """Create and configure the GlobalFlag AI Flask application."""
+    if not logging.getLogger().handlers:
+        logging.basicConfig(level=logging.INFO)
+
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = MAX_UPLOAD_BYTES
 
-    startup_error: Optional[str] = None
-    if predictor is None and load_model_on_startup:
+    loader_lock = threading.Lock()
+    loader_event = threading.Event()
+    loader_state: Dict[str, Any] = {"started": False, "pid": None}
+
+    def _load_predictor_sync() -> None:
+        from src.prediction import FlagPredictor as _FlagPredictor
+        from src.prediction import ModelNotReadyError as _ModelNotReadyError
+
+        t_start = time.perf_counter()
         try:
-            predictor = FlagPredictor(
+            loaded = _FlagPredictor(
                 model_path=MODEL_PATH,
                 class_names_path=CLASS_NAMES_PATH,
                 metadata_path=METADATA_PATH,
             )
-        except ModelNotReadyError as exc:
-            startup_error = "Prediction model is not currently available."
+            app.extensions["predictor"] = loaded
+            app.extensions["startup_error"] = None
+            logger.info(
+                "Model loaded in PID=%d in %.2fs (classes=%d, version=%s).",
+                os.getpid(),
+                time.perf_counter() - t_start,
+                len(loaded.class_entries),
+                loaded.metadata.get("model_version", "unknown"),
+            )
+        except _ModelNotReadyError as exc:
+            app.extensions["startup_error"] = "Prediction model is not currently available."
             logger.error("Model initialization failed: %s", exc)
+        except Exception:
+            app.extensions["startup_error"] = "Prediction model initialization failed."
+            logger.exception("Unexpected error during model initialization.")
+        finally:
+            app.extensions["model_loading"] = False
+            loader_event.set()
+
+    def _start_model_loader() -> None:
+        if not load_model_on_startup:
+            return
+        with loader_lock:
+            current_pid = os.getpid()
+            if app.extensions.get("predictor") is not None and loader_state["pid"] == current_pid:
+                return
+            if loader_state["started"] and loader_state["pid"] == current_pid:
+                return
+            loader_state["started"] = True
+            loader_state["pid"] = current_pid
+            app.extensions["model_loading"] = True
+            loader_event.clear()
+            t = threading.Thread(
+                target=_load_predictor_sync,
+                name="globalflag-model-loader",
+                daemon=True,
+            )
+            t.start()
 
     app.extensions["predictor"] = predictor
-    app.extensions["startup_error"] = startup_error
+    app.extensions["startup_error"] = None
+    app.extensions["model_loading"] = False
+    app.extensions["_loader_event"] = loader_event
+    app.extensions["start_model_loader"] = _start_model_loader
     app.extensions["history_db"] = history_db or PredictionHistoryDB(
         db_path=db_path or DB_PATH
     )
+
+    if predictor is None and load_model_on_startup:
+        if os.environ.get("GLOBALFLAG_DEFER_LOAD") == "1":
+            app.extensions["model_loading"] = True
+        else:
+            app.extensions["model_loading"] = True
+            _load_predictor_sync()
+    else:
+        loader_event.set()
+
+    @app.before_request
+    def ensure_worker_loader_started():
+        if (
+            load_model_on_startup
+            and app.extensions.get("predictor") is None
+            and app.extensions.get("startup_error") is None
+            and os.environ.get("GLOBALFLAG_DEFER_LOAD") != "1"
+            and request.path != "/health"
+        ):
+            _start_model_loader()
 
     @app.errorhandler(_InvalidDeviceTokenError)
     def handle_invalid_device_token(err: _InvalidDeviceTokenError):
@@ -151,7 +239,7 @@ def create_app(
     @app.get("/device/session")
     def device_session():
         db: PredictionHistoryDB = app.extensions["history_db"]
-        device_id, token = _resolve_device_scope(db)
+        device_id, token = _resolve_device_scope(db, allow_stale_refresh=True)
         resp = jsonify({"device_id": device_id, "device_token": token})
         resp.headers["Cache-Control"] = "no-store"
         return resp, 200
@@ -171,7 +259,8 @@ def create_app(
     @app.get("/")
     def index():
         db: PredictionHistoryDB = app.extensions["history_db"]
-        _device_id, device_token = _resolve_device_scope(db)
+        _device_id, device_token = _resolve_device_scope(db, allow_stale_refresh=True)
+        device_token_fresh = bool(getattr(g, "_set_device_token", None))
         active_predictor: Optional[FlagPredictor] = app.extensions.get("predictor")
         num_classes = len(active_predictor.class_entries) if active_predictor else 0
         model_version = (
@@ -187,52 +276,66 @@ def create_app(
             allowed_extensions=sorted(ALLOWED_EXTENSIONS),
             model_ready=active_predictor is not None,
             device_token=device_token,
+            device_token_fresh=device_token_fresh,
         )
 
     @app.get("/health")
     def health():
         active_predictor: Optional[FlagPredictor] = app.extensions.get("predictor")
         if active_predictor is None:
-            return (
-                jsonify(
+            if app.extensions.get("model_loading"):
+                resp = jsonify(
                     {
-                        "status": "degraded",
+                        "status": "loading",
                         "model_loaded": False,
-                        "error": app.extensions.get("startup_error")
-                        or "Model not loaded.",
+                        "message": "Model is initializing.",
                     }
-                ),
-                503,
-            )
-        return (
-            jsonify(
+                )
+                resp.headers["Cache-Control"] = "no-store"
+                return resp, 200
+            resp = jsonify(
                 {
-                    "status": "ok",
-                    "model_loaded": True,
-                    "num_classes": len(active_predictor.class_entries),
-                    "model_version": active_predictor.metadata.get(
-                        "model_version", "1.0.0"
-                    ),
+                    "status": "degraded",
+                    "model_loaded": False,
+                    "error": app.extensions.get("startup_error")
+                    or "Model not loaded.",
                 }
-            ),
-            200,
+            )
+            resp.headers["Cache-Control"] = "no-store"
+            return resp, 503
+        resp = jsonify(
+            {
+                "status": "ok",
+                "model_loaded": True,
+                "num_classes": len(active_predictor.class_entries),
+                "model_version": active_predictor.metadata.get(
+                    "model_version", "1.0.0"
+                ),
+            }
         )
+        resp.headers["Cache-Control"] = "no-store"
+        return resp, 200
 
     @app.post("/predict")
     def predict():
         active_predictor: Optional[FlagPredictor] = app.extensions.get("predictor")
+        if active_predictor is None and app.extensions.get("model_loading"):
+            if os.environ.get("GLOBALFLAG_DEFER_LOAD") == "1":
+                os.environ["GLOBALFLAG_DEFER_LOAD"] = "0"
+            _start_model_loader()
+            loader_event.wait(timeout=20.0)
+            active_predictor = app.extensions.get("predictor")
+
         if active_predictor is None:
-            return (
-                jsonify(
-                    {
-                        "error": "Model service is unavailable. Please ensure the trained model is present."
-                    }
-                ),
-                503,
+            msg = (
+                "Model is still warming up on the server. Please try again in a few seconds."
+                if app.extensions.get("model_loading")
+                else "Model service is unavailable. Please ensure the trained model is present."
             )
+            return jsonify({"error": msg}), 503
 
         db: PredictionHistoryDB = app.extensions["history_db"]
-        user_id = _get_current_user_id(db)
+        user_id = _get_current_user_id(db, allow_stale_refresh=True)
 
         uploaded = request.files.get("file") or request.files.get("image")
         if uploaded is None or not uploaded.filename:
@@ -253,6 +356,13 @@ def create_app(
             if not raw_bytes:
                 return jsonify({"error": "Uploaded image file is empty."}), 400
 
+            logger.info(
+                "POST /predict started: filename=%s size_bytes=%d pid=%d",
+                uploaded.filename,
+                len(raw_bytes),
+                os.getpid(),
+            )
+
             result: Dict[str, Any] = active_predictor.predict(
                 raw_bytes,
                 filename=uploaded.filename,
@@ -260,6 +370,15 @@ def create_app(
                 debug=debug_mode,
             )
             del raw_bytes
+
+            logger.info(
+                "POST /predict completed: filename=%s identified=%s status=%s country=%s ms=%s",
+                uploaded.filename,
+                result.get("identified"),
+                result.get("status"),
+                result.get("predicted_country"),
+                result.get("inference_time_ms"),
+            )
 
             if (
                 result.get("identified")

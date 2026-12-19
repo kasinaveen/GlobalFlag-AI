@@ -6,14 +6,35 @@ import hashlib
 import io
 import logging
 import math
+import os
+import threading
 import time
+from contextlib import nullcontext
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
+
+os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTRAOP_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTEROP_THREADS", "1")
 
 import cv2
 import numpy as np
 import tensorflow as tf
 from PIL import Image
+
+try:
+    cv2.setNumThreads(1)
+except Exception:
+    pass
+
+try:
+    tf.config.threading.set_inter_op_parallelism_threads(1)
+    tf.config.threading.set_intra_op_parallelism_threads(1)
+except RuntimeError:
+    pass
 
 from src.config import (
     CLASS_NAMES_PATH,
@@ -239,6 +260,8 @@ class FlagPredictor:
         self._tflite_input_index: Optional[int] = None
         self._tflite_output_index: Optional[int] = None
         self._keras_infer_fn = None
+        self._infer_lock = threading.Lock()
+        self._loaded_pid: Optional[int] = None
 
         self._load_model()
 
@@ -348,21 +371,41 @@ class FlagPredictor:
         self._keras_infer_fn = _infer
         dummy = np.zeros((1, self.target_size[0], self.target_size[1], 3), dtype=np.float32)
         _ = self._keras_infer_fn(dummy)
+        self._loaded_pid = os.getpid()
+
+    def _ensure_worker_model(self) -> None:
+        """Ensure model/TF graph belongs to the active worker PID after any process fork."""
+        if getattr(self, "backend", "keras") in ("stub",):
+            return
+        if getattr(self, "_loaded_pid", None) == os.getpid() and (
+            self._keras_infer_fn is not None or self.tflite_interpreter is not None
+        ):
+            return
+        logger.warning(
+            "Reloading classifier model inside worker PID=%d (previous=%s).",
+            os.getpid(),
+            getattr(self, "_loaded_pid", None),
+        )
+        self._load_model()
 
     def predict_from_tensor(self, tensor: np.ndarray) -> np.ndarray:
         """Run model forward pass on a preprocessed (1, H, W, 3) float32 tensor."""
-        if self.backend == "tflite":
-            if self.tflite_interpreter is None:
-                raise ModelNotReadyError("TFLite interpreter is not initialized.")
-            self.tflite_interpreter.set_tensor(self._tflite_input_index, tensor)
-            self.tflite_interpreter.invoke()
-            probs = self.tflite_interpreter.get_tensor(self._tflite_output_index)[0]
-            return np.asarray(probs, dtype=np.float32)
+        lock_ctx = getattr(self, "_infer_lock", None) or nullcontext()
+        with lock_ctx:
+            if self.backend == "tflite":
+                self._ensure_worker_model()
+                if self.tflite_interpreter is None:
+                    raise ModelNotReadyError("TFLite interpreter is not initialized.")
+                self.tflite_interpreter.set_tensor(self._tflite_input_index, tensor)
+                self.tflite_interpreter.invoke()
+                probs = self.tflite_interpreter.get_tensor(self._tflite_output_index)[0]
+                return np.asarray(probs, dtype=np.float32)
 
-        if self._keras_infer_fn is None:
-            raise ModelNotReadyError("Keras model is not initialized.")
-        probs = self._keras_infer_fn(tensor).numpy()[0]
-        return np.asarray(probs, dtype=np.float32)
+            self._ensure_worker_model()
+            if self._keras_infer_fn is None:
+                raise ModelNotReadyError("Keras model is not initialized.")
+            probs = self._keras_infer_fn(tensor).numpy()[0]
+            return np.asarray(probs, dtype=np.float32)
 
     def interpret_probabilities(
         self,

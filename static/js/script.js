@@ -11,6 +11,9 @@
 
   // Device-Specific History Scope (signed token persisted locally on device)
   const DEVICE_TOKEN_KEY = "globalflag_device_token";
+  const PREDICT_TIMEOUT_MS = 45000;
+  const deviceFresh = bodyData.deviceFresh === "1";
+
   let activeDeviceToken = (() => {
     try {
       const stored = localStorage.getItem(DEVICE_TOKEN_KEY);
@@ -51,20 +54,27 @@
         headers: forceRefresh ? {} : deviceHeaders(),
       });
       if (resp.status === 403 && !forceRefresh) {
+        console.warn("[GlobalFlag] Device token rejected (403); refreshing session.");
         return syncDeviceSession({ forceRefresh: true });
       }
-      if (!resp.ok) return activeDeviceToken;
+      if (!resp.ok) {
+        console.warn("[GlobalFlag] /device/session returned", resp.status);
+        return activeDeviceToken;
+      }
       const data = await resp.json().catch(() => null);
       if (data && data.device_token) {
         setStoredDeviceToken(data.device_token);
       }
-    } catch (_e) {
-      // Silent network fallback
+    } catch (err) {
+      console.warn("[GlobalFlag] /device/session sync failed:", err);
     }
     return activeDeviceToken;
   }
 
-  syncDeviceSession();
+  // Only call /device/session when browser lacked a valid cookie or local token
+  if (!activeDeviceToken || deviceFresh) {
+    syncDeviceSession();
+  }
 
   // Theme & Mercury Toggle
   const rootEl = document.documentElement;
@@ -73,11 +83,13 @@
   function applyTheme(theme) {
     const isDark = theme !== "light";
     rootEl.setAttribute("data-theme", isDark ? "dark" : "light");
-    themeToggle.setAttribute("aria-checked", isDark ? "true" : "false");
-    themeToggle.setAttribute(
-      "aria-label",
-      isDark ? "Switch to light theme" : "Switch to dark theme"
-    );
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-checked", isDark ? "true" : "false");
+      themeToggle.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light theme" : "Switch to dark theme"
+      );
+    }
     try {
       localStorage.setItem("globalflag_theme", isDark ? "dark" : "light");
     } catch (_e) {
@@ -94,10 +106,12 @@
   })();
   applyTheme(savedTheme || "dark");
 
-  themeToggle.addEventListener("click", () => {
-    const current = rootEl.getAttribute("data-theme");
-    applyTheme(current === "dark" ? "light" : "dark");
-  });
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const current = rootEl.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+  }
 
   // Liquid Tabs Navigation
   const tabButtons = Array.from(document.querySelectorAll(".liquid-tab"));
@@ -161,10 +175,12 @@
     });
   });
 
-  brandHomeLink.addEventListener("click", (e) => {
-    e.preventDefault();
-    switchTab("home");
-  });
+  if (brandHomeLink) {
+    brandHomeLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      switchTab("home");
+    });
+  }
 
   window.addEventListener("resize", () => {
     const activeBtn = tabButtons.find((b) => b.classList.contains("is-active"));
@@ -304,10 +320,21 @@
     return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
   }
 
+  const MIME_TO_EXT = {
+    "image/png": "png",
+    "image/jpeg": "jpg",
+    "image/jpg": "jpg",
+    "image/webp": "webp",
+    "image/bmp": "bmp",
+  };
+
   function validateFileClient(file) {
     if (!file) return "Please select an image file.";
-    const parts = file.name.split(".");
-    const ext = parts.length > 1 ? parts.pop().toLowerCase() : "";
+    const parts = (file.name || "").split(".");
+    let ext = parts.length > 1 ? parts.pop().toLowerCase() : "";
+    if (!ext && file.type) {
+      ext = MIME_TO_EXT[file.type.toLowerCase()] || "";
+    }
     if (!cfg.allowedExtensions.includes(ext)) {
       return `Unsupported format '.${ext || "unknown"}'. Allowed: ${cfg.allowedExtensions.join(", ").toUpperCase()}.`;
     }
@@ -332,12 +359,10 @@
   }
 
   function setControlsLocked(locked) {
-    attachBtn.disabled = locked;
-    removeImageBtn.disabled = locked;
-    clearComposerBtn.disabled = locked;
+    if (attachBtn) attachBtn.disabled = locked;
     if (cropFlagBtn) cropFlagBtn.disabled = locked || !originalFile;
     if (restoreOriginalBtn) restoreOriginalBtn.disabled = locked || !croppedFile;
-    sendBtn.disabled = locked || !selectedFile;
+    if (sendBtn) sendBtn.disabled = locked || !selectedFile;
   }
 
   function updateComposerPreview(file, url, isCroppedState) {
@@ -425,13 +450,23 @@
     if (originalObjectUrl) URL.revokeObjectURL(originalObjectUrl);
     if (croppedObjectUrl) URL.revokeObjectURL(croppedObjectUrl);
 
-    originalFile = file;
-    originalObjectUrl = URL.createObjectURL(file);
+    const mimeExt = MIME_TO_EXT[(file.type || "").toLowerCase()];
+    const hasExt = (file.name || "").includes(".");
+    const normalizedFile =
+      !hasExt && mimeExt
+        ? new File([file], `${file.name || "flag_upload"}.${mimeExt}`, {
+            type: file.type,
+          })
+        : file;
+
+    originalFile = normalizedFile;
+    originalObjectUrl = URL.createObjectURL(normalizedFile);
     croppedFile = null;
     croppedObjectUrl = null;
     selectedFile = originalFile;
     appliedCropNorm = null;
 
+    console.info("[GlobalFlag] Selected image:", normalizedFile.name, normalizedFile.size, "bytes");
     updateComposerPreview(originalFile, originalObjectUrl, false);
 
     // Return to Home tab & idle stage if user picks a new image from any view
@@ -763,7 +798,14 @@
   }
 
   async function submitFlagForPrediction() {
-    if (!selectedFile || isScanning) return;
+    if (!selectedFile) {
+      showToast("Please select a flag image first.", "error");
+      return;
+    }
+    if (isScanning) {
+      console.warn("[GlobalFlag] Ignored duplicate submit while prediction is in progress.");
+      return;
+    }
 
     isScanning = true;
     if (tabPanels.home && !tabPanels.home.classList.contains("is-active")) {
@@ -774,42 +816,69 @@
     scanPreviewImg.src = activePreviewUrl() || "";
     showStage("scanning");
 
-    activeController = new AbortController();
+    const controller = new AbortController();
+    activeController = controller;
+    let didTimeout = false;
+    const timeoutId = setTimeout(() => {
+      didTimeout = true;
+      console.error("[GlobalFlag] POST /predict timed out after", PREDICT_TIMEOUT_MS, "ms");
+      controller.abort();
+    }, PREDICT_TIMEOUT_MS);
 
+    const tStart = performance.now();
     try {
       const formData = new FormData();
       formData.append("file", selectedFile);
 
       const urlDebug = new URLSearchParams(window.location.search).get("debug") === "1";
       const predictUrl = urlDebug ? "/predict?debug=1" : "/predict";
+      console.info("[GlobalFlag] Sending POST", predictUrl, "for", selectedFile.name, selectedFile.size, "bytes");
 
       let resp = await fetch(predictUrl, {
         method: "POST",
         credentials: "same-origin",
         headers: deviceHeaders(),
         body: formData,
-        signal: activeController.signal,
+        signal: controller.signal,
       });
       if (resp.status === 403) {
+        console.warn("[GlobalFlag] POST /predict returned 403; syncing device session and retrying.");
         await syncDeviceSession({ forceRefresh: true });
         resp = await fetch(predictUrl, {
           method: "POST",
           credentials: "same-origin",
           headers: deviceHeaders(),
           body: formData,
-          signal: activeController.signal,
+          signal: controller.signal,
         });
       }
 
       const payload = await resp.json().catch(() => null);
+      console.info(
+        "[GlobalFlag] POST /predict response:",
+        resp.status,
+        `${Math.round(performance.now() - tStart)}ms`,
+        payload ? payload.status : "(non-JSON)"
+      );
       if (urlDebug && payload && payload.diagnostics) {
         console.debug("[GlobalFlag Debug]", payload.diagnostics);
       }
       if (!resp.ok) {
-        const msg = (payload && payload.error) || `Prediction failed (${resp.status}).`;
+        const msg =
+          (payload && (payload.error || payload.user_message)) ||
+          `Server returned ${resp.status} while identifying the flag. Please try again.`;
+        console.error("[GlobalFlag] Prediction HTTP error:", resp.status, msg);
         stopScanningAnimation();
         showStage("idle");
         showToast(msg, "error");
+        return;
+      }
+
+      if (!payload || typeof payload !== "object") {
+        console.error("[GlobalFlag] Unexpected empty/non-JSON /predict response.");
+        stopScanningAnimation();
+        showStage("idle");
+        showToast("Unexpected response from GlobalFlag AI server.", "error");
         return;
       }
 
@@ -817,10 +886,17 @@
     } catch (err) {
       stopScanningAnimation();
       showStage("idle");
-      if (err && err.name !== "AbortError") {
+      if (didTimeout) {
+        showToast("Prediction timed out. Please try again or crop closer to the flag.", "error");
+      } else if (err && err.name === "AbortError") {
+        console.info("[GlobalFlag] Prediction request canceled.");
+      } else {
+        console.error("[GlobalFlag] Network/fetch error during /predict:", err);
         showToast("Network error while contacting GlobalFlag AI.", "error");
       }
     } finally {
+      clearTimeout(timeoutId);
+      stopScanningAnimation();
       isScanning = false;
       activeController = null;
       setControlsLocked(false);
@@ -829,23 +905,25 @@
 
   // Composer Events
   function openFilePicker() {
-    if (!isScanning) fileInput.click();
+    if (!isScanning && fileInput) fileInput.click();
   }
 
-  attachBtn.addEventListener("click", openFilePicker);
-  composerDropPrompt.addEventListener("click", openFilePicker);
-  composerDropPrompt.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" && !e.shiftKey && selectedFile && !isScanning) {
-      e.preventDefault();
-      e.stopPropagation();
-      submitFlagForPrediction();
-      return;
-    }
-    if ((e.key === "Enter" || e.key === " ") && !selectedFile) {
-      e.preventDefault();
-      openFilePicker();
-    }
-  });
+  if (attachBtn) attachBtn.addEventListener("click", openFilePicker);
+  if (composerDropPrompt) {
+    composerDropPrompt.addEventListener("click", openFilePicker);
+    composerDropPrompt.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && selectedFile && !isScanning) {
+        e.preventDefault();
+        e.stopPropagation();
+        submitFlagForPrediction();
+        return;
+      }
+      if ((e.key === "Enter" || e.key === " ") && !selectedFile) {
+        e.preventDefault();
+        openFilePicker();
+      }
+    });
+  }
 
   // Copy predicted country name
   async function copyPredictedCountry() {
@@ -891,13 +969,6 @@
   }
 
   // ChatGPT-style Clipboard Image Paste (Ctrl+V)
-  const MIME_TO_EXT = {
-    "image/png": "png",
-    "image/jpeg": "jpg",
-    "image/jpg": "jpg",
-    "image/webp": "webp",
-    "image/bmp": "bmp",
-  };
 
   function extractPastedImageFile(clipboardData) {
     if (!clipboardData) return null;
@@ -1085,19 +1156,34 @@
     });
   }
 
-  fileInput.addEventListener("change", (e) => {
-    const file = e.target.files && e.target.files[0];
-    if (file) handleFileSelection(file);
-  });
+  if (fileInput) {
+    fileInput.addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) handleFileSelection(file);
+    });
+  }
 
-  removeImageBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
-  clearComposerBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
-  scanAnotherBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
-  retryAnotherBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
-  sendBtn.addEventListener("click", submitFlagForPrediction);
+  if (removeImageBtn) {
+    removeImageBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
+  }
+  if (clearComposerBtn) {
+    clearComposerBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
+  }
+  if (scanAnotherBtn) {
+    scanAnotherBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
+  }
+  if (retryAnotherBtn) {
+    retryAnotherBtn.addEventListener("click", () => clearSelectedImage({ resetStage: true }));
+  }
+  if (sendBtn) {
+    sendBtn.addEventListener("click", () => {
+      console.debug("[GlobalFlag] Green Send button clicked.");
+      submitFlagForPrediction();
+    });
+  }
 
   // Drag-and-drop across composer and stage area
-  [composerBox, stageIdle].forEach((zone) => {
+  [composerBox, stageIdle].filter(Boolean).forEach((zone) => {
     zone.addEventListener("dragover", (e) => {
       e.preventDefault();
       if (!isScanning) composerBox.classList.add("is-drag-over");

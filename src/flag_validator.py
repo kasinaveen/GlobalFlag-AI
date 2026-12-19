@@ -9,13 +9,25 @@ Distinguishes valid national flag images from:
 
 from __future__ import annotations
 
+import os
+import threading
 from pathlib import Path
 from typing import Any, Dict, Optional
+
+os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "2")
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTRAOP_THREADS", "1")
+os.environ.setdefault("TF_NUM_INTEROP_THREADS", "1")
 
 import cv2
 import numpy as np
 import tensorflow as tf
 from PIL import Image
+
+try:
+    cv2.setNumThreads(1)
+except Exception:
+    pass
 
 from src.config import FLAG_DETECTOR_PATH, IMAGE_SIZE, MIN_FLAG_CLARITY_DIMENSION
 
@@ -162,21 +174,27 @@ class FlagValidator:
         self.min_clarity_dim = int(min_clarity_dim)
         self.model: Optional[tf.keras.Model] = None
         self._infer_fn = None
+        self._infer_lock = threading.Lock()
+        self._loaded_pid: Optional[int] = None
 
         if self.detector_path.is_file():
-            self.model = tf.keras.models.load_model(self.detector_path, compile=False)
+            self._load_detector()
 
-            @tf.function(
-                input_signature=[
-                    tf.TensorSpec(shape=(1, IMAGE_SIZE[0], IMAGE_SIZE[1], 3), dtype=tf.float32)
-                ]
-            )
-            def _infer(x: tf.Tensor) -> tf.Tensor:
-                return self.model(x, training=False)
+    def _load_detector(self) -> None:
+        self.model = tf.keras.models.load_model(self.detector_path, compile=False)
 
-            self._infer_fn = _infer
-            dummy = np.zeros((1, IMAGE_SIZE[0], IMAGE_SIZE[1], 3), dtype=np.float32)
-            _ = self._infer_fn(dummy)
+        @tf.function(
+            input_signature=[
+                tf.TensorSpec(shape=(1, IMAGE_SIZE[0], IMAGE_SIZE[1], 3), dtype=tf.float32)
+            ]
+        )
+        def _infer(x: tf.Tensor) -> tf.Tensor:
+            return self.model(x, training=False)
+
+        self._infer_fn = _infer
+        dummy = np.zeros((1, IMAGE_SIZE[0], IMAGE_SIZE[1], 3), dtype=np.float32)
+        _ = self._infer_fn(dummy)
+        self._loaded_pid = os.getpid()
 
     @property
     def is_detector_loaded(self) -> bool:
@@ -184,10 +202,15 @@ class FlagValidator:
 
     def predict_flag_probability(self, tensor: np.ndarray) -> Optional[float]:
         """Return probability [0, 1] that the preprocessed (1, 224, 224, 3) image contains a flag."""
-        if self._infer_fn is None:
+        if not self.detector_path.is_file():
             return None
-        out = self._infer_fn(tensor).numpy()
-        return float(np.ravel(out)[0])
+        with self._infer_lock:
+            if self._infer_fn is None or self._loaded_pid != os.getpid():
+                self._load_detector()
+            if self._infer_fn is None:
+                return None
+            out = self._infer_fn(tensor).numpy()
+            return float(np.ravel(out)[0])
 
     def validate(
         self,
