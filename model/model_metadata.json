@@ -2,7 +2,7 @@
   "model_name": "GlobalFlagAI spatial_mobilenetv2",
   "model_version": "2.0.0",
   "class_mapping_version": "2.0.0",
-  "class_mapping_sha256": "4eabbe8540318eb3764c8d1921b080d214feffc5671cb1f90a941ad4735494d3",
+  "class_mapping_sha256": "e2004ea86b33340e7a615bf8af9f72ee6736af3734e3c4fb30a4b4b93f76ced3",
   "dataset_version": "2.0.0",
   "trained_at_utc": "2026-12-15T16:30:43.336309+00:00",
   "framework": {

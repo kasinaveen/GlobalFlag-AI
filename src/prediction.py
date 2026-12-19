@@ -269,27 +269,36 @@ class FlagPredictor:
                     f"Invalid country entry at index {expected_idx}: {entry}"
                 )
 
+
     def _verify_metadata_integrity(self) -> None:
         """Verify model metadata matches class_names.json and preprocessing contract."""
         if not self.metadata:
             return
+
         meta_classes = self.metadata.get("num_classes")
         if meta_classes is not None and int(meta_classes) != len(self.class_entries):
             raise ModelNotReadyError(
                 f"Metadata num_classes ({meta_classes}) does not match class mapping ({len(self.class_entries)})."
             )
+
         expected_sha = self.metadata.get("class_mapping_sha256")
         if expected_sha:
-            actual_sha = hashlib.sha256(self.class_names_path.read_bytes()).hexdigest()
+            class_mapping_bytes = self.class_names_path.read_bytes().replace(
+                b"\r\n", b"\n"
+            )
+            actual_sha = hashlib.sha256(class_mapping_bytes).hexdigest()
+
             if actual_sha != expected_sha:
                 raise ModelNotReadyError(
                     "Class mapping SHA-256 checksum does not match trained model metadata."
                 )
+
         prep = self.metadata.get("preprocessing", {})
         if prep and prep.get("color_space") and prep.get("color_space") != "RGB":
             raise ModelNotReadyError(
                 f"Unsupported model preprocessing color space: {prep.get('color_space')}."
             )
+
 
     def _load_model(self) -> None:
         expected_classes = len(self.class_entries)
