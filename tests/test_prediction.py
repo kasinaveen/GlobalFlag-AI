@@ -600,3 +600,20 @@ def test_frontend_timeout_and_send_button_controls_present(tmp_path: Path):
     assert "submitFlagForPrediction" in js_text
 
 
+def test_240_classes_static_assets_and_parent_flag_metadata():
+    import json
+    from src.config import BASE_DIR
+    from src.countries import COUNTRIES, TERRITORIES_SHARING_PARENT_FLAG, get_parent_territory_notes
+
+    assert len(COUNTRIES) == 240
+    class_entries = json.loads(CLASS_NAMES_PATH.read_text(encoding="utf-8"))
+    assert len(class_entries) == 240
+    flags_dir = BASE_DIR / "static" / "flags"
+    for entry in class_entries:
+        assert (flags_dir / f"{entry['code'].lower()}.png").is_file()
+
+    assert {t["code"] for t in TERRITORIES_SHARING_PARENT_FLAG} == {"bv", "hm", "sj"}
+    assert {t["name"] for t in get_parent_territory_notes("no")} == {"Bouvet Island", "Svalbard and Jan Mayen"}
+    assert [t["name"] for t in get_parent_territory_notes("au")] == ["Heard Island and McDonald Islands"]
+
+

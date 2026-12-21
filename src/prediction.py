@@ -50,7 +50,12 @@ from src.config import (
     UNCERTAIN_CONFIDENCE_THRESHOLD,
     UNIDENTIFIABLE_CONFIDENCE_THRESHOLD,
 )
-from src.countries import get_country_by_code, get_similar_group_members, is_similar_pair
+from src.countries import (
+    get_country_by_code,
+    get_parent_territory_notes,
+    get_similar_group_members,
+    is_similar_pair,
+)
 from src.dataset_utils import load_json
 from src.flag_validator import FlagValidator
 from src.preprocessing import preprocess_with_diagnostics, resize_with_aspect_ratio
@@ -339,6 +344,7 @@ class FlagPredictor:
             self.tflite_interpreter = interpreter
             self._tflite_input_index = interpreter.get_input_details()[0]["index"]
             self._tflite_output_index = interpreter.get_output_details()[0]["index"]
+            self._loaded_pid = os.getpid()
             return
 
         if not self.model_path.is_file():
@@ -645,12 +651,16 @@ class FlagPredictor:
                 "_decision_diag": decision_diag,
             }
 
+        chosen_info = get_country_by_code().get(chosen["code"].lower())
         return {
             "success": True,
             "status": "confident",
             "identified": True,
             "predicted_country": chosen["country"],
             "country_code": chosen["code"],
+            "region_status": chosen_info.status if chosen_info else "Region",
+            "flag_status": chosen_info.flag_status if chosen_info else "Official Flag",
+            "territories_sharing_flag": get_parent_territory_notes(chosen["code"]),
             "confidence": chosen["confidence"],
             "confidence_percent": chosen["confidence_percent"],
             "rejection_code": None,

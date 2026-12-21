@@ -1,17 +1,17 @@
 {
-  "model_name": "GlobalFlagAI spatial_mobilenetv2",
-  "model_version": "2.0.0",
-  "class_mapping_version": "2.0.0",
-  "class_mapping_sha256": "e2004ea86b33340e7a615bf8af9f72ee6736af3734e3c4fb30a4b4b93f76ced3",
-  "dataset_version": "2.0.0",
-  "trained_at_utc": "2026-12-15T16:30:43.336309+00:00",
+  "model_name": "GlobalFlagAI spatial_mobilenetv2_240",
+  "model_version": "4.1.0",
+  "class_mapping_version": "4.1.0",
+  "class_mapping_sha256": "4c1328088c2d9695c095df0bc7ac55e42ceab211acad129f8a8730b0b52d4e9e",
+  "dataset_version": "4.1.0-240regions-cleaned",
+  "trained_at_utc": "2026-12-20T18:00:13.550560+00:00",
   "framework": {
     "tensorflow": "2.17.1",
     "keras": "3.6.0",
     "numpy": "1.26.4"
   },
   "architecture": "spatial_mobilenetv2",
-  "num_classes": 195,
+  "num_classes": 240,
   "input_shape": [
     224,
     224,
@@ -28,36 +28,22 @@
     "normalization": "mobilenet_v2_scale_minus1_to_1"
   },
   "training_config": {
-    "batch_size": 16,
+    "batch_size": 32,
     "seed": 42,
-    "epochs_stage1_max": 12,
-    "epochs_stage2_max": 8,
-    "lr_stage1": 0.001,
-    "lr_stage2": 8e-05,
-    "fine_tune_layers": 55,
+    "epochs_stage1_max": 8,
+    "epochs_stage2_max": 14,
     "label_smoothing": 0.05,
-    "train_samples": 3120,
-    "validation_samples": 221
+    "train_samples": 4257,
+    "validation_samples": 272,
+    "warm_started_from": "flag_model.keras (v2.0.0)"
   },
   "validation_summary": {
-    "selected_stage": "stage2",
-    "val_loss": 3.3364,
-    "val_accuracy": 0.4389,
-    "val_top3_accuracy": 0.552,
-    "stage1": {
-      "resumed_from_checkpoint": true,
-      "best_val_loss": 3.5146,
-      "best_val_accuracy": 0.4163,
-      "best_val_top3_accuracy": 0.4751
-    },
-    "stage2": {
-      "skipped": false,
-      "epochs_run": 8,
-      "best_epoch": 5,
-      "best_val_loss": 3.3364,
-      "best_val_accuracy": 0.4389,
-      "best_val_top3_accuracy": 0.552
-    }
+    "val_loss": 3.5479,
+    "val_accuracy": 0.4522,
+    "val_top3_accuracy": 0.5404,
+    "stage1_best_val_acc": 0.4375,
+    "stage2_best_val_acc": 0.4522,
+    "selected_checkpoint": "v4b_s2_best.keras"
   },
   "prediction_thresholds": {
     "unidentifiable_confidence": 0.34,
@@ -75,7 +61,9 @@
   },
   "artifacts": {
     "keras_model": "flag_model.keras",
-    "keras_model_size_mb": 29.62,
+    "keras_model_size_mb": 11.36,
+    "tflite_model": "flag_model.tflite",
+    "tflite_model_size_mb": 10.62,
     "class_names": "class_names.json"
   }
 }

@@ -219,3 +219,36 @@ def test_warm_and_faded_lighting_resilience_no_false_flip() -> None:
     id_img.close()
     id_sq.close()
     assert res_sq["sufficient_detail"] is False
+
+
+@pytest.mark.parametrize(
+    ("code", "candidates"),
+    [
+        ("lv", ["lv", "at"]),
+        ("at", ["lv", "at"]),
+        ("pr", ["pr", "cu"]),
+        ("cu", ["pr", "cu"]),
+        ("nf", ["nf", "ng"]),
+        ("ng", ["nf", "ng"]),
+        ("gb-eng", ["gb-eng", "gg", "ge"]),
+        ("gg", ["gb-eng", "gg", "ge"]),
+        ("ge", ["gb-eng", "gg", "ge"]),
+        ("hk", ["hk", "mo"]),
+        ("mo", ["hk", "mo"]),
+        ("fo", ["fo", "ax", "no", "is"]),
+        ("ax", ["fo", "ax", "no", "is"]),
+        ("no", ["fo", "ax", "no", "is"]),
+        ("is", ["fo", "ax", "no", "is"]),
+        ("eh", ["eh", "jo", "ps"]),
+    ],
+)
+def test_extended_territory_similar_flags_distinguished(code: str, candidates: list[str]) -> None:
+    img = _load_official(code)
+    try:
+        res = analyze_group_visual_evidence(img, candidates)
+        assert res["evaluated"] is True
+        assert res["conflict"] is False
+        assert res["sufficient_detail"] is True
+        assert res["supported_code"] == code
+    finally:
+        img.close()

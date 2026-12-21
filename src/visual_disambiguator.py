@@ -74,7 +74,15 @@ def _try_deskew_padded_flag(arr: np.ndarray) -> Tuple[np.ndarray, bool]:
     bg = np.median(corners, axis=0)
     dist = np.linalg.norm(arr.astype(np.float32) - bg[None, None, :], axis=2)
     fg_mask = (dist > 16.0).astype(np.uint8)
-    # Require border margins on BOTH horizontal and vertical outer edges (e.g. rotated capture)
+    # Require clean neutral margins on ALL 4 outer 2px strips (never crop white-field flags whose stripes/crosses reach edges)
+    outer_fg = max(
+        float(np.mean(fg_mask[:2, :])),
+        float(np.mean(fg_mask[-2:, :])),
+        float(np.mean(fg_mask[:, :2])),
+        float(np.mean(fg_mask[:, -2:])),
+    )
+    if outer_fg > 0.06:
+        return arr, False
     edge_bg = float(np.mean(fg_mask[:p, :]) + np.mean(fg_mask[-p:, :]) + np.mean(fg_mask[:, :p]) + np.mean(fg_mask[:, -p:])) / 4.0
     if edge_bg > 0.35:
         return arr, False
@@ -689,11 +697,12 @@ def _eval_eg_iq_ye(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
 
 
 def _eval_jo_ps(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
-    """Group 15: Jordan (white 7-pointed star inside red hoist triangle) vs Palestine (plain red triangle)."""
+    """Groups 15 & Extended: Jordan (white star in red triangle), Western Sahara (red crescent+star in white band), Palestine (plain)."""
     work = ctx["work"]
     hsv = ctx["hsv"]
     top_r_c = _color_fractions(_extract_roi(work, 0.08, 0.24, 0.55, 0.92), _extract_roi(hsv, 0.08, 0.24, 0.55, 0.92))
     bot_r_c = _color_fractions(_extract_roi(work, 0.76, 0.92, 0.55, 0.92), _extract_roi(hsv, 0.76, 0.92, 0.55, 0.92))
+    mid_c = _color_fractions(_extract_roi(work, 0.38, 0.62, 0.52, 0.76), _extract_roi(hsv, 0.38, 0.62, 0.52, 0.76))
     tri_core_rgb = _extract_roi(work, 0.36, 0.64, 0.06, 0.22)
     tri_core_c = _color_fractions(tri_core_rgb, _extract_roi(hsv, 0.36, 0.64, 0.06, 0.22))
 
@@ -713,14 +722,18 @@ def _eval_jo_ps(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
         "red_triangle_coverage": round(float(np.mean(red_hull)), 3),
         "white_star_in_red_frac": round(white_star_frac, 4),
         "white_star_blobs": len(white_blobs),
+        "mid_white_band_red": round(mid_c["red"], 4),
     }
     if not pan_arab_ok:
         return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
 
-    if len(white_blobs) >= 1 and 0.015 <= white_star_frac <= 0.30 and "jo" in cand_set:
-        return {"evaluated": True, "sufficient_detail": True, "supported_code": "jo", "plausible_codes": ["jo"], "contradicts_candidates": [c for c in ("ps",) if c in cand_set], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
-    if white_star_frac <= 0.006 and len(white_blobs) == 0 and tri_core_c["red"] >= 0.72 and "ps" in cand_set:
-        return {"evaluated": True, "sufficient_detail": True, "supported_code": "ps", "plausible_codes": ["ps"], "contradicts_candidates": [c for c in ("jo",) if c in cand_set], "conflict": False, "evidence_strength": 0.88, "features_observed": feat}
+    # Western Sahara: prominent red crescent & star in the middle white band (beyond Jordan's hoist triangle tip)
+    if mid_c["red"] >= 0.018 and white_star_frac <= 0.01 and "eh" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "eh", "plausible_codes": ["eh"], "contradicts_candidates": [c for c in ("ps", "jo") if c in cand_set], "conflict": False, "evidence_strength": 0.91, "features_observed": feat}
+    if len(white_blobs) >= 1 and 0.015 <= white_star_frac <= 0.30 and mid_c["red"] <= 0.01 and "jo" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "jo", "plausible_codes": ["jo"], "contradicts_candidates": [c for c in ("ps", "eh") if c in cand_set], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    if white_star_frac <= 0.006 and len(white_blobs) == 0 and mid_c["red"] <= 0.01 and tri_core_c["red"] >= 0.72 and "ps" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "ps", "plausible_codes": ["ps"], "contradicts_candidates": [c for c in ("jo", "eh") if c in cand_set], "conflict": False, "evidence_strength": 0.88, "features_observed": feat}
 
     return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
 
@@ -893,6 +906,101 @@ def _eval_ie_ci(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
     return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
 
 
+def _eval_lv_at(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """Latvia (2:1:2 maroon-white-maroon) vs Austria (1:1:1 red-white-red)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    outer_top = _color_fractions(_extract_roi(work, 0.06, 0.22, 0.14, 0.86), _extract_roi(hsv, 0.06, 0.22, 0.14, 0.86))
+    mid = _color_fractions(_extract_roi(work, 0.43, 0.57, 0.14, 0.86), _extract_roi(hsv, 0.43, 0.57, 0.14, 0.86))
+    band_36 = _color_fractions(_extract_roi(work, 0.35, 0.39, 0.14, 0.86), _extract_roi(hsv, 0.35, 0.39, 0.14, 0.86))
+    band_63 = _color_fractions(_extract_roi(work, 0.61, 0.65, 0.14, 0.86), _extract_roi(hsv, 0.61, 0.65, 0.14, 0.86))
+    feat = {"outer_red": round(outer_top["red"], 3), "mid_white": round(mid["white"], 3), "b36_white": round(band_36["white"], 3), "b63_white": round(band_63["white"], 3)}
+    if mid["white"] < 0.45 or outer_top["red"] < 0.35:
+        return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+    if band_36["white"] < 0.25 and band_63["white"] < 0.25 and (band_36["red"] >= 0.40 or band_63["red"] >= 0.40):
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "lv", "plausible_codes": ["lv"], "contradicts_candidates": ["at"], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    if band_36["white"] >= 0.45 and band_63["white"] >= 0.45:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "at", "plausible_codes": ["at"], "contradicts_candidates": ["lv"], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": ["lv", "at"], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
+def _eval_pr_cu(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """Puerto Rico (blue triangle + red stripes) vs Cuba (red triangle + blue stripes)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    tri = _color_fractions(_extract_roi(work, 0.34, 0.66, 0.04, 0.20), _extract_roi(hsv, 0.34, 0.66, 0.04, 0.20))
+    fly_top = _color_fractions(_extract_roi(work, 0.05, 0.16, 0.50, 0.90), _extract_roi(hsv, 0.05, 0.16, 0.50, 0.90))
+    fly_bot = _color_fractions(_extract_roi(work, 0.84, 0.95, 0.50, 0.90), _extract_roi(hsv, 0.84, 0.95, 0.50, 0.90))
+    feat = {"tri_blue": round(tri["blue"], 3), "tri_red": round(tri["red"], 3), "fly_red": round(0.5 * (fly_top["red"] + fly_bot["red"]), 3), "fly_blue": round(0.5 * (fly_top["blue"] + fly_bot["blue"]), 3)}
+    if tri["blue"] >= 0.35 and fly_top["red"] >= 0.40 and fly_bot["red"] >= 0.40:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "pr", "plausible_codes": ["pr"], "contradicts_candidates": ["cu"], "conflict": False, "evidence_strength": 0.94, "features_observed": feat}
+    if tri["red"] >= 0.35 and fly_top["blue"] >= 0.40 and fly_bot["blue"] >= 0.40:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "cu", "plausible_codes": ["cu"], "contradicts_candidates": ["pr"], "conflict": False, "evidence_strength": 0.94, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": ["pr", "cu"], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
+def _eval_nf_ng(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """Norfolk Island (green-white-green + central pine tree) vs Nigeria (plain green-white-green)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    left = _color_fractions(_extract_roi(work, 0.14, 0.86, 0.06, 0.26), _extract_roi(hsv, 0.14, 0.86, 0.06, 0.26))
+    right = _color_fractions(_extract_roi(work, 0.14, 0.86, 0.74, 0.94), _extract_roi(hsv, 0.14, 0.86, 0.74, 0.94))
+    center = _color_fractions(_extract_roi(work, 0.22, 0.78, 0.38, 0.62), _extract_roi(hsv, 0.22, 0.78, 0.38, 0.62))
+    sym = _center_vs_flank_symbol(ctx, (0.24, 0.76, 0.40, 0.60), [(0.06, 0.16, 0.42, 0.58), (0.84, 0.94, 0.42, 0.58)])
+    feat = {"left_green": round(left["green"], 3), "right_green": round(right["green"], 3), "center_green": round(center["green"], 3), "center_white": round(center["white"], 3), "delta_e": sym["delta_e_frac"]}
+    if left["green"] < 0.40 or right["green"] < 0.40:
+        return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+    if center["green"] >= 0.08 and sym["delta_e_frac"] >= 0.08:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "nf", "plausible_codes": ["nf"], "contradicts_candidates": ["ng"], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    if ctx["is_flat"] and center["white"] >= 0.85 and center["green"] <= 0.02:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "ng", "plausible_codes": ["ng"], "contradicts_candidates": ["nf"], "conflict": False, "absence_only": True, "evidence_strength": 0.86, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": ["nf", "ng"], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
+def _eval_gb_eng_gg_ge(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """England (plain St George cross) vs Guernsey (gold cross inside red) vs Georgia (4 corner crosses)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    cross_c = _color_fractions(_extract_roi(work, 0.44, 0.56, 0.44, 0.56), _extract_roi(hsv, 0.44, 0.56, 0.44, 0.56))
+    q1 = _color_fractions(_extract_roi(work, 0.10, 0.34, 0.10, 0.36), _extract_roi(hsv, 0.10, 0.34, 0.10, 0.36))
+    q2 = _color_fractions(_extract_roi(work, 0.10, 0.34, 0.64, 0.90), _extract_roi(hsv, 0.10, 0.34, 0.64, 0.90))
+    corner_red = 0.5 * (q1["red"] + q2["red"])
+    feat = {"center_gold": round(cross_c["gold"] + cross_c["yellow"], 3), "center_red": round(cross_c["red"], 3), "corner_red": round(corner_red, 3)}
+    if (cross_c["gold"] + cross_c["yellow"]) >= 0.18 and "gg" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "gg", "plausible_codes": ["gg"], "contradicts_candidates": [c for c in ("gb-eng", "ge") if c in cand_set], "conflict": False, "evidence_strength": 0.92, "features_observed": feat}
+    if corner_red >= 0.04 and "ge" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "ge", "plausible_codes": ["ge"], "contradicts_candidates": [c for c in ("gb-eng", "gg") if c in cand_set], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    if cross_c["red"] >= 0.45 and corner_red <= 0.015 and (cross_c["gold"] + cross_c["yellow"]) <= 0.03 and "gb-eng" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "gb-eng", "plausible_codes": ["gb-eng"], "contradicts_candidates": [c for c in ("gg", "ge") if c in cand_set], "conflict": False, "evidence_strength": 0.88, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
+def _eval_hk_mo(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """Hong Kong (red field + white bauhinia) vs Macao (green field + white lotus)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    bg = _color_fractions(_extract_roi(work, 0.10, 0.30, 0.10, 0.30), _extract_roi(hsv, 0.10, 0.30, 0.10, 0.30))
+    feat = {"bg_red": round(bg["red"], 3), "bg_green": round(bg["green"], 3)}
+    if bg["red"] >= 0.50 and bg["green"] < 0.15:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "hk", "plausible_codes": ["hk"], "contradicts_candidates": ["mo"], "conflict": False, "evidence_strength": 0.95, "features_observed": feat}
+    if bg["green"] >= 0.45 and bg["red"] < 0.15:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "mo", "plausible_codes": ["mo"], "contradicts_candidates": ["hk"], "conflict": False, "evidence_strength": 0.95, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": ["hk", "mo"], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
+def _eval_fo_ax_no_is(ctx: Dict[str, Any], cand_set: Set[str]) -> Dict[str, Any]:
+    """Nordic crosses: Faroe (white field), Aland (blue+yellow), Norway (red), Iceland (blue+white)."""
+    work, hsv = ctx["work"], ctx["hsv"]
+    corner = _color_fractions(_extract_roi(work, 0.08, 0.32, 0.58, 0.88), _extract_roi(hsv, 0.08, 0.32, 0.58, 0.88))
+    cross_arm = _color_fractions(_extract_roi(work, 0.38, 0.62, 0.58, 0.88), _extract_roi(hsv, 0.38, 0.62, 0.58, 0.88))
+    feat = {"corner_white": round(corner["white"], 3), "corner_red": round(corner["red"], 3), "corner_blue": round(corner["blue"], 3), "cross_yellow": round(cross_arm["yellow"] + cross_arm["gold"], 3), "cross_white": round(cross_arm["white"], 3)}
+    if corner["white"] >= 0.45 and cross_arm["red"] >= 0.25 and "fo" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "fo", "plausible_codes": ["fo"], "contradicts_candidates": [c for c in ("ax", "no", "is") if c in cand_set], "conflict": False, "evidence_strength": 0.92, "features_observed": feat}
+    if corner["red"] >= 0.45 and cross_arm["blue"] >= 0.20 and "no" in cand_set:
+        return {"evaluated": True, "sufficient_detail": True, "supported_code": "no", "plausible_codes": ["no"], "contradicts_candidates": [c for c in ("fo", "ax", "is") if c in cand_set], "conflict": False, "evidence_strength": 0.92, "features_observed": feat}
+    if corner["blue"] >= 0.45:
+        if (cross_arm["yellow"] + cross_arm["gold"]) >= 0.15 and "ax" in cand_set:
+            return {"evaluated": True, "sufficient_detail": True, "supported_code": "ax", "plausible_codes": ["ax"], "contradicts_candidates": [c for c in ("fo", "no", "is") if c in cand_set], "conflict": False, "evidence_strength": 0.92, "features_observed": feat}
+        if cross_arm["white"] >= 0.15 and "is" in cand_set:
+            return {"evaluated": True, "sufficient_detail": True, "supported_code": "is", "plausible_codes": ["is"], "contradicts_candidates": [c for c in ("fo", "no", "ax") if c in cand_set], "conflict": False, "evidence_strength": 0.90, "features_observed": feat}
+    return {"evaluated": True, "sufficient_detail": False, "supported_code": None, "plausible_codes": [], "contradicts_candidates": [], "conflict": False, "evidence_strength": 0.0, "features_observed": feat}
+
+
 # Dispatch table keyed by sorted canonical frozenset of group members
 _GROUP_DISPATCH = [
     ({"td", "ro", "ad", "md"}, _eval_td_ro_ad_md),
@@ -909,12 +1017,19 @@ _GROUP_DISPATCH = [
     ({"sv", "hn", "ni"}, _eval_sv_hn_ni),
     ({"eg", "iq", "ye"}, _eval_eg_iq_ye),
     ({"jo", "ps"}, _eval_jo_ps),
+    ({"eh", "jo", "ps"}, _eval_jo_ps),
     ({"us", "lr"}, _eval_us_lr),
     ({"hu", "tj"}, _eval_hu_tj),
     ({"ht", "li"}, _eval_ht_li),
     ({"hr", "py"}, _eval_hr_py),
     ({"cr", "th"}, _eval_cr_th),
     ({"ie", "ci"}, _eval_ie_ci),
+    ({"lv", "at"}, _eval_lv_at),
+    ({"pr", "cu"}, _eval_pr_cu),
+    ({"nf", "ng"}, _eval_nf_ng),
+    ({"gb-eng", "gg", "ge"}, _eval_gb_eng_gg_ge),
+    ({"hk", "mo"}, _eval_hk_mo),
+    ({"fo", "ax", "no", "is"}, _eval_fo_ax_no_is),
 ]
 
 

@@ -149,6 +149,7 @@ def create_app(
                 model_path=MODEL_PATH,
                 class_names_path=CLASS_NAMES_PATH,
                 metadata_path=METADATA_PATH,
+                backend=os.environ.get("GLOBALFLAG_BACKEND", "keras"),
             )
             app.extensions["predictor"] = loaded
             app.extensions["startup_error"] = None

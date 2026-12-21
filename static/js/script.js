@@ -212,6 +212,7 @@
   const resultIdentified = document.getElementById("result-identified");
   const resultUnidentifiable = document.getElementById("result-unidentifiable");
   const resultCountryName = document.getElementById("result-country-name");
+  const resultFlagStatus = document.getElementById("result-flag-status");
   const copyCountryBtn = document.getElementById("copy-country-btn");
   const copyCountryFeedback = document.getElementById("copy-country-feedback");
   const resultFlagImg = document.getElementById("result-flag-img");
@@ -774,6 +775,23 @@
     }
 
     resultCountryName.textContent = data.predicted_country;
+    if (resultFlagStatus) {
+      const notes = [];
+      if (data.flag_status && data.flag_status !== "Official National Flag") {
+        notes.push(`${data.region_status ? data.region_status + " — " : ""}${data.flag_status}`);
+      }
+      if (Array.isArray(data.territories_sharing_flag) && data.territories_sharing_flag.length > 0) {
+        const names = data.territories_sharing_flag.map((t) => t.name).join(", ");
+        notes.push(`Also used as the official flag by: ${names}`);
+      }
+      if (notes.length > 0) {
+        resultFlagStatus.textContent = notes.join(" • ");
+        resultFlagStatus.classList.remove("hidden");
+      } else {
+        resultFlagStatus.textContent = "";
+        resultFlagStatus.classList.add("hidden");
+      }
+    }
 
     const code = (data.country_code || "").toLowerCase();
     if (code) {

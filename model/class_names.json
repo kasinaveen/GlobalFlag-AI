@@ -4,1364 +4,1919 @@
     "folder": "ad_andorra",
     "code": "ad",
     "name": "Andorra",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 1,
     "folder": "ae_united_arab_emirates",
     "code": "ae",
     "name": "United Arab Emirates",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 2,
     "folder": "af_afghanistan",
     "code": "af",
     "name": "Afghanistan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 3,
     "folder": "ag_antigua_and_barbuda",
     "code": "ag",
     "name": "Antigua and Barbuda",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 4,
     "folder": "al_albania",
     "code": "al",
     "name": "Albania",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 5,
     "folder": "am_armenia",
     "code": "am",
     "name": "Armenia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 6,
     "folder": "ao_angola",
     "code": "ao",
     "name": "Angola",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 7,
     "folder": "ar_argentina",
     "code": "ar",
     "name": "Argentina",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 8,
     "folder": "at_austria",
     "code": "at",
     "name": "Austria",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 9,
     "folder": "au_australia",
     "code": "au",
     "name": "Australia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 10,
     "folder": "az_azerbaijan",
     "code": "az",
     "name": "Azerbaijan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 11,
     "folder": "ba_bosnia_and_herzegovina",
     "code": "ba",
     "name": "Bosnia and Herzegovina",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 12,
     "folder": "bb_barbados",
     "code": "bb",
     "name": "Barbados",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 13,
     "folder": "bd_bangladesh",
     "code": "bd",
     "name": "Bangladesh",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 14,
     "folder": "be_belgium",
     "code": "be",
     "name": "Belgium",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 15,
     "folder": "bf_burkina_faso",
     "code": "bf",
     "name": "Burkina Faso",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 16,
     "folder": "bg_bulgaria",
     "code": "bg",
     "name": "Bulgaria",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 17,
     "folder": "bh_bahrain",
     "code": "bh",
     "name": "Bahrain",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 18,
     "folder": "bi_burundi",
     "code": "bi",
     "name": "Burundi",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 19,
     "folder": "bj_benin",
     "code": "bj",
     "name": "Benin",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 20,
     "folder": "bn_brunei",
     "code": "bn",
     "name": "Brunei",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 21,
     "folder": "bo_bolivia",
     "code": "bo",
     "name": "Bolivia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 22,
     "folder": "br_brazil",
     "code": "br",
     "name": "Brazil",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 23,
     "folder": "bs_bahamas",
     "code": "bs",
     "name": "Bahamas",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 24,
     "folder": "bt_bhutan",
     "code": "bt",
     "name": "Bhutan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 25,
     "folder": "bw_botswana",
     "code": "bw",
     "name": "Botswana",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 26,
     "folder": "by_belarus",
     "code": "by",
     "name": "Belarus",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 27,
     "folder": "bz_belize",
     "code": "bz",
     "name": "Belize",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 28,
     "folder": "ca_canada",
     "code": "ca",
     "name": "Canada",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 29,
     "folder": "cd_democratic_republic_of_the_congo",
     "code": "cd",
     "name": "Democratic Republic of the Congo",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 30,
     "folder": "cf_central_african_republic",
     "code": "cf",
     "name": "Central African Republic",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 31,
     "folder": "cg_republic_of_the_congo",
     "code": "cg",
     "name": "Republic of the Congo",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 32,
     "folder": "ch_switzerland",
     "code": "ch",
     "name": "Switzerland",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 33,
     "folder": "ci_cote_divoire",
     "code": "ci",
     "name": "Côte d'Ivoire",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 34,
     "folder": "cl_chile",
     "code": "cl",
     "name": "Chile",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 35,
     "folder": "cm_cameroon",
     "code": "cm",
     "name": "Cameroon",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 36,
     "folder": "cn_china",
     "code": "cn",
     "name": "China",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 37,
     "folder": "co_colombia",
     "code": "co",
     "name": "Colombia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 38,
     "folder": "cr_costa_rica",
     "code": "cr",
     "name": "Costa Rica",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 39,
     "folder": "cu_cuba",
     "code": "cu",
     "name": "Cuba",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 40,
     "folder": "cv_cabo_verde",
     "code": "cv",
     "name": "Cabo Verde",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 41,
     "folder": "cy_cyprus",
     "code": "cy",
     "name": "Cyprus",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 42,
     "folder": "cz_czechia",
     "code": "cz",
     "name": "Czechia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 43,
     "folder": "de_germany",
     "code": "de",
     "name": "Germany",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 44,
     "folder": "dj_djibouti",
     "code": "dj",
     "name": "Djibouti",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 45,
     "folder": "dk_denmark",
     "code": "dk",
     "name": "Denmark",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 46,
     "folder": "dm_dominica",
     "code": "dm",
     "name": "Dominica",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 47,
     "folder": "do_dominican_republic",
     "code": "do",
     "name": "Dominican Republic",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 48,
     "folder": "dz_algeria",
     "code": "dz",
     "name": "Algeria",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 49,
     "folder": "ec_ecuador",
     "code": "ec",
     "name": "Ecuador",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 50,
     "folder": "ee_estonia",
     "code": "ee",
     "name": "Estonia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 51,
     "folder": "eg_egypt",
     "code": "eg",
     "name": "Egypt",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 52,
     "folder": "er_eritrea",
     "code": "er",
     "name": "Eritrea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 53,
     "folder": "es_spain",
     "code": "es",
     "name": "Spain",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 54,
     "folder": "et_ethiopia",
     "code": "et",
     "name": "Ethiopia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 55,
     "folder": "fi_finland",
     "code": "fi",
     "name": "Finland",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 56,
     "folder": "fj_fiji",
     "code": "fj",
     "name": "Fiji",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 57,
     "folder": "fm_micronesia",
     "code": "fm",
     "name": "Micronesia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 58,
     "folder": "fr_france",
     "code": "fr",
     "name": "France",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 59,
     "folder": "ga_gabon",
     "code": "ga",
     "name": "Gabon",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 60,
     "folder": "gb_united_kingdom",
     "code": "gb",
     "name": "United Kingdom",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 61,
     "folder": "gd_grenada",
     "code": "gd",
     "name": "Grenada",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 62,
     "folder": "ge_georgia",
     "code": "ge",
     "name": "Georgia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 63,
     "folder": "gh_ghana",
     "code": "gh",
     "name": "Ghana",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 64,
     "folder": "gm_gambia",
     "code": "gm",
     "name": "Gambia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 65,
     "folder": "gn_guinea",
     "code": "gn",
     "name": "Guinea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 66,
     "folder": "gq_equatorial_guinea",
     "code": "gq",
     "name": "Equatorial Guinea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 67,
     "folder": "gr_greece",
     "code": "gr",
     "name": "Greece",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 68,
     "folder": "gt_guatemala",
     "code": "gt",
     "name": "Guatemala",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 69,
     "folder": "gw_guinea_bissau",
     "code": "gw",
     "name": "Guinea-Bissau",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 70,
     "folder": "gy_guyana",
     "code": "gy",
     "name": "Guyana",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 71,
     "folder": "hn_honduras",
     "code": "hn",
     "name": "Honduras",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 72,
     "folder": "hr_croatia",
     "code": "hr",
     "name": "Croatia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 73,
     "folder": "ht_haiti",
     "code": "ht",
     "name": "Haiti",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 74,
     "folder": "hu_hungary",
     "code": "hu",
     "name": "Hungary",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 75,
     "folder": "id_indonesia",
     "code": "id",
     "name": "Indonesia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 76,
     "folder": "ie_ireland",
     "code": "ie",
     "name": "Ireland",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 77,
     "folder": "il_israel",
     "code": "il",
     "name": "Israel",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 78,
     "folder": "in_india",
     "code": "in",
     "name": "India",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 79,
     "folder": "iq_iraq",
     "code": "iq",
     "name": "Iraq",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 80,
     "folder": "ir_iran",
     "code": "ir",
     "name": "Iran",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 81,
     "folder": "is_iceland",
     "code": "is",
     "name": "Iceland",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 82,
     "folder": "it_italy",
     "code": "it",
     "name": "Italy",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 83,
     "folder": "jm_jamaica",
     "code": "jm",
     "name": "Jamaica",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 84,
     "folder": "jo_jordan",
     "code": "jo",
     "name": "Jordan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 85,
     "folder": "jp_japan",
     "code": "jp",
     "name": "Japan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 86,
     "folder": "ke_kenya",
     "code": "ke",
     "name": "Kenya",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 87,
     "folder": "kg_kyrgyzstan",
     "code": "kg",
     "name": "Kyrgyzstan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 88,
     "folder": "kh_cambodia",
     "code": "kh",
     "name": "Cambodia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 89,
     "folder": "ki_kiribati",
     "code": "ki",
     "name": "Kiribati",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 90,
     "folder": "km_comoros",
     "code": "km",
     "name": "Comoros",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 91,
     "folder": "kn_saint_kitts_and_nevis",
     "code": "kn",
     "name": "Saint Kitts and Nevis",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 92,
     "folder": "kp_north_korea",
     "code": "kp",
     "name": "North Korea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 93,
     "folder": "kr_south_korea",
     "code": "kr",
     "name": "South Korea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 94,
     "folder": "kw_kuwait",
     "code": "kw",
     "name": "Kuwait",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 95,
     "folder": "kz_kazakhstan",
     "code": "kz",
     "name": "Kazakhstan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 96,
     "folder": "la_laos",
     "code": "la",
     "name": "Laos",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 97,
     "folder": "lb_lebanon",
     "code": "lb",
     "name": "Lebanon",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 98,
     "folder": "lc_saint_lucia",
     "code": "lc",
     "name": "Saint Lucia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 99,
     "folder": "li_liechtenstein",
     "code": "li",
     "name": "Liechtenstein",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 100,
     "folder": "lk_sri_lanka",
     "code": "lk",
     "name": "Sri Lanka",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 101,
     "folder": "lr_liberia",
     "code": "lr",
     "name": "Liberia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 102,
     "folder": "ls_lesotho",
     "code": "ls",
     "name": "Lesotho",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 103,
     "folder": "lt_lithuania",
     "code": "lt",
     "name": "Lithuania",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 104,
     "folder": "lu_luxembourg",
     "code": "lu",
     "name": "Luxembourg",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 105,
     "folder": "lv_latvia",
     "code": "lv",
     "name": "Latvia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 106,
     "folder": "ly_libya",
     "code": "ly",
     "name": "Libya",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 107,
     "folder": "ma_morocco",
     "code": "ma",
     "name": "Morocco",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 108,
     "folder": "mc_monaco",
     "code": "mc",
     "name": "Monaco",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 109,
     "folder": "md_moldova",
     "code": "md",
     "name": "Moldova",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 110,
     "folder": "me_montenegro",
     "code": "me",
     "name": "Montenegro",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 111,
     "folder": "mg_madagascar",
     "code": "mg",
     "name": "Madagascar",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 112,
     "folder": "mh_marshall_islands",
     "code": "mh",
     "name": "Marshall Islands",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 113,
     "folder": "mk_north_macedonia",
     "code": "mk",
     "name": "North Macedonia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 114,
     "folder": "ml_mali",
     "code": "ml",
     "name": "Mali",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 115,
     "folder": "mm_myanmar",
     "code": "mm",
     "name": "Myanmar",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 116,
     "folder": "mn_mongolia",
     "code": "mn",
     "name": "Mongolia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 117,
     "folder": "mr_mauritania",
     "code": "mr",
     "name": "Mauritania",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 118,
     "folder": "mt_malta",
     "code": "mt",
     "name": "Malta",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 119,
     "folder": "mu_mauritius",
     "code": "mu",
     "name": "Mauritius",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 120,
     "folder": "mv_maldives",
     "code": "mv",
     "name": "Maldives",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 121,
     "folder": "mw_malawi",
     "code": "mw",
     "name": "Malawi",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 122,
     "folder": "mx_mexico",
     "code": "mx",
     "name": "Mexico",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 123,
     "folder": "my_malaysia",
     "code": "my",
     "name": "Malaysia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 124,
     "folder": "mz_mozambique",
     "code": "mz",
     "name": "Mozambique",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 125,
     "folder": "na_namibia",
     "code": "na",
     "name": "Namibia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 126,
     "folder": "ne_niger",
     "code": "ne",
     "name": "Niger",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 127,
     "folder": "ng_nigeria",
     "code": "ng",
     "name": "Nigeria",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 128,
     "folder": "ni_nicaragua",
     "code": "ni",
     "name": "Nicaragua",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 129,
     "folder": "nl_netherlands",
     "code": "nl",
     "name": "Netherlands",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 130,
     "folder": "no_norway",
     "code": "no",
     "name": "Norway",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 131,
     "folder": "np_nepal",
     "code": "np",
     "name": "Nepal",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 132,
     "folder": "nr_nauru",
     "code": "nr",
     "name": "Nauru",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 133,
     "folder": "nz_new_zealand",
     "code": "nz",
     "name": "New Zealand",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 134,
     "folder": "om_oman",
     "code": "om",
     "name": "Oman",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 135,
     "folder": "pa_panama",
     "code": "pa",
     "name": "Panama",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 136,
     "folder": "pe_peru",
     "code": "pe",
     "name": "Peru",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 137,
     "folder": "pg_papua_new_guinea",
     "code": "pg",
     "name": "Papua New Guinea",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 138,
     "folder": "ph_philippines",
     "code": "ph",
     "name": "Philippines",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 139,
     "folder": "pk_pakistan",
     "code": "pk",
     "name": "Pakistan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 140,
     "folder": "pl_poland",
     "code": "pl",
     "name": "Poland",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 141,
     "folder": "ps_palestine",
     "code": "ps",
     "name": "Palestine",
-    "status": "UN Observer State"
+    "status": "UN Observer State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 142,
     "folder": "pt_portugal",
     "code": "pt",
     "name": "Portugal",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 143,
     "folder": "pw_palau",
     "code": "pw",
     "name": "Palau",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 144,
     "folder": "py_paraguay",
     "code": "py",
     "name": "Paraguay",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 145,
     "folder": "qa_qatar",
     "code": "qa",
     "name": "Qatar",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 146,
     "folder": "ro_romania",
     "code": "ro",
     "name": "Romania",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 147,
     "folder": "rs_serbia",
     "code": "rs",
     "name": "Serbia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 148,
     "folder": "ru_russia",
     "code": "ru",
     "name": "Russia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 149,
     "folder": "rw_rwanda",
     "code": "rw",
     "name": "Rwanda",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 150,
     "folder": "sa_saudi_arabia",
     "code": "sa",
     "name": "Saudi Arabia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 151,
     "folder": "sb_solomon_islands",
     "code": "sb",
     "name": "Solomon Islands",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 152,
     "folder": "sc_seychelles",
     "code": "sc",
     "name": "Seychelles",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 153,
     "folder": "sd_sudan",
     "code": "sd",
     "name": "Sudan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 154,
     "folder": "se_sweden",
     "code": "se",
     "name": "Sweden",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 155,
     "folder": "sg_singapore",
     "code": "sg",
     "name": "Singapore",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 156,
     "folder": "si_slovenia",
     "code": "si",
     "name": "Slovenia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 157,
     "folder": "sk_slovakia",
     "code": "sk",
     "name": "Slovakia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 158,
     "folder": "sl_sierra_leone",
     "code": "sl",
     "name": "Sierra Leone",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 159,
     "folder": "sm_san_marino",
     "code": "sm",
     "name": "San Marino",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 160,
     "folder": "sn_senegal",
     "code": "sn",
     "name": "Senegal",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 161,
     "folder": "so_somalia",
     "code": "so",
     "name": "Somalia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 162,
     "folder": "sr_suriname",
     "code": "sr",
     "name": "Suriname",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 163,
     "folder": "ss_south_sudan",
     "code": "ss",
     "name": "South Sudan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 164,
     "folder": "st_sao_tome_and_principe",
     "code": "st",
     "name": "São Tomé and Príncipe",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 165,
     "folder": "sv_el_salvador",
     "code": "sv",
     "name": "El Salvador",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 166,
     "folder": "sy_syria",
     "code": "sy",
     "name": "Syria",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 167,
     "folder": "sz_eswatini",
     "code": "sz",
     "name": "Eswatini",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 168,
     "folder": "td_chad",
     "code": "td",
     "name": "Chad",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 169,
     "folder": "tg_togo",
     "code": "tg",
     "name": "Togo",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 170,
     "folder": "th_thailand",
     "code": "th",
     "name": "Thailand",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 171,
     "folder": "tj_tajikistan",
     "code": "tj",
     "name": "Tajikistan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 172,
     "folder": "tl_timor_leste",
     "code": "tl",
     "name": "Timor-Leste",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 173,
     "folder": "tm_turkmenistan",
     "code": "tm",
     "name": "Turkmenistan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 174,
     "folder": "tn_tunisia",
     "code": "tn",
     "name": "Tunisia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 175,
     "folder": "to_tonga",
     "code": "to",
     "name": "Tonga",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 176,
     "folder": "tr_turkey",
     "code": "tr",
     "name": "Turkey",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 177,
     "folder": "tt_trinidad_and_tobago",
     "code": "tt",
     "name": "Trinidad and Tobago",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 178,
     "folder": "tv_tuvalu",
     "code": "tv",
     "name": "Tuvalu",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 179,
     "folder": "tz_tanzania",
     "code": "tz",
     "name": "Tanzania",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 180,
     "folder": "ua_ukraine",
     "code": "ua",
     "name": "Ukraine",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 181,
     "folder": "ug_uganda",
     "code": "ug",
     "name": "Uganda",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 182,
     "folder": "us_united_states",
     "code": "us",
     "name": "United States",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 183,
     "folder": "uy_uruguay",
     "code": "uy",
     "name": "Uruguay",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 184,
     "folder": "uz_uzbekistan",
     "code": "uz",
     "name": "Uzbekistan",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 185,
     "folder": "va_holy_see",
     "code": "va",
     "name": "Holy See",
-    "status": "UN Observer State"
+    "status": "UN Observer State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 186,
     "folder": "vc_saint_vincent_and_the_grenadines",
     "code": "vc",
     "name": "Saint Vincent and the Grenadines",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 187,
     "folder": "ve_venezuela",
     "code": "ve",
     "name": "Venezuela",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 188,
     "folder": "vn_vietnam",
     "code": "vn",
     "name": "Vietnam",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 189,
     "folder": "vu_vanuatu",
     "code": "vu",
     "name": "Vanuatu",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 190,
     "folder": "ws_samoa",
     "code": "ws",
     "name": "Samoa",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 191,
     "folder": "ye_yemen",
     "code": "ye",
     "name": "Yemen",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 192,
     "folder": "za_south_africa",
     "code": "za",
     "name": "South Africa",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 193,
     "folder": "zm_zambia",
     "code": "zm",
     "name": "Zambia",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
   },
   {
     "index": 194,
     "folder": "zw_zimbabwe",
     "code": "zw",
     "name": "Zimbabwe",
-    "status": "UN Member State"
+    "status": "UN Member State",
+    "flag_status": "Official National Flag"
+  },
+  {
+    "index": 195,
+    "folder": "ai_anguilla",
+    "code": "ai",
+    "name": "Anguilla",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 196,
+    "folder": "aq_antarctica",
+    "code": "aq",
+    "name": "Antarctica",
+    "status": "Antarctic Region",
+    "flag_status": "Unofficial Proposed Flag (Graham Bartram)"
+  },
+  {
+    "index": 197,
+    "folder": "as_american_samoa",
+    "code": "as",
+    "name": "American Samoa",
+    "status": "US Unincorporated Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 198,
+    "folder": "aw_aruba",
+    "code": "aw",
+    "name": "Aruba",
+    "status": "Constituent Country (Netherlands)",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 199,
+    "folder": "ax_aland_islands",
+    "code": "ax",
+    "name": "Åland Islands",
+    "status": "Autonomous Region of Finland",
+    "flag_status": "Official Regional Flag"
+  },
+  {
+    "index": 200,
+    "folder": "bl_saint_barthelemy",
+    "code": "bl",
+    "name": "Saint Barthélemy",
+    "status": "French Overseas Collectivity",
+    "flag_status": "Documented Local / Unofficial Flag"
+  },
+  {
+    "index": 201,
+    "folder": "bm_bermuda",
+    "code": "bm",
+    "name": "Bermuda",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 202,
+    "folder": "bq-bo_bonaire",
+    "code": "bq-bo",
+    "name": "Bonaire",
+    "status": "Special Municipality of the Netherlands",
+    "flag_status": "Official Island Flag"
+  },
+  {
+    "index": 203,
+    "folder": "cc_cocos_islands",
+    "code": "cc",
+    "name": "Cocos Islands",
+    "status": "Australian External Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 204,
+    "folder": "ck_cook_islands",
+    "code": "ck",
+    "name": "Cook Islands",
+    "status": "Associated State of New Zealand",
+    "flag_status": "Official National Flag"
+  },
+  {
+    "index": 205,
+    "folder": "cw_curacao",
+    "code": "cw",
+    "name": "Curaçao",
+    "status": "Constituent Country (Netherlands)",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 206,
+    "folder": "cx_christmas_island",
+    "code": "cx",
+    "name": "Christmas Island",
+    "status": "Australian External Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 207,
+    "folder": "eh_western_sahara",
+    "code": "eh",
+    "name": "Western Sahara",
+    "status": "Disputed / Partially Recognized Territory",
+    "flag_status": "SADR Territorial Flag"
+  },
+  {
+    "index": 208,
+    "folder": "fk_falkland_islands",
+    "code": "fk",
+    "name": "Falkland Islands",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 209,
+    "folder": "fo_faroe_islands",
+    "code": "fo",
+    "name": "Faroe Islands",
+    "status": "Autonomous Territory (Denmark)",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 210,
+    "folder": "gb-eng_england",
+    "code": "gb-eng",
+    "name": "England",
+    "status": "Constituent Country (United Kingdom)",
+    "flag_status": "Official National Flag (St George's Cross)"
+  },
+  {
+    "index": 211,
+    "folder": "gb-nir_northern_ireland",
+    "code": "gb-nir",
+    "name": "Northern Ireland",
+    "status": "Constituent Country (United Kingdom)",
+    "flag_status": "Historical Regional Flag (Ulster Banner, 1953-1972; no current official regional flag)"
+  },
+  {
+    "index": 212,
+    "folder": "gb-sct_scotland",
+    "code": "gb-sct",
+    "name": "Scotland",
+    "status": "Constituent Country (United Kingdom)",
+    "flag_status": "Official National Flag (Saltire)"
+  },
+  {
+    "index": 213,
+    "folder": "gb-wls_wales",
+    "code": "gb-wls",
+    "name": "Wales",
+    "status": "Constituent Country (United Kingdom)",
+    "flag_status": "Official National Flag (Red Dragon)"
+  },
+  {
+    "index": 214,
+    "folder": "gf_french_guiana",
+    "code": "gf",
+    "name": "French Guiana",
+    "status": "French Overseas Department and Region",
+    "flag_status": "Documented Local / Unofficial Flag"
+  },
+  {
+    "index": 215,
+    "folder": "gg_guernsey",
+    "code": "gg",
+    "name": "Guernsey",
+    "status": "British Crown Dependency",
+    "flag_status": "Official Bailiwick Flag"
+  },
+  {
+    "index": 216,
+    "folder": "gi_gibraltar",
+    "code": "gi",
+    "name": "Gibraltar",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 217,
+    "folder": "gl_greenland",
+    "code": "gl",
+    "name": "Greenland",
+    "status": "Autonomous Territory (Denmark)",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 218,
+    "folder": "gp_guadeloupe",
+    "code": "gp",
+    "name": "Guadeloupe",
+    "status": "French Overseas Department and Region",
+    "flag_status": "Documented Local / Unofficial Flag"
+  },
+  {
+    "index": 219,
+    "folder": "gs_south_georgia",
+    "code": "gs",
+    "name": "South Georgia",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 220,
+    "folder": "gu_guam",
+    "code": "gu",
+    "name": "Guam",
+    "status": "US Unincorporated Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 221,
+    "folder": "hk_hong_kong",
+    "code": "hk",
+    "name": "Hong Kong",
+    "status": "Special Administrative Region of China",
+    "flag_status": "Official Regional Flag"
+  },
+  {
+    "index": 222,
+    "folder": "im_isle_of_man",
+    "code": "im",
+    "name": "Isle of Man",
+    "status": "British Crown Dependency",
+    "flag_status": "Official Dependency Flag"
+  },
+  {
+    "index": 223,
+    "folder": "io_british_indian_ocean_territory",
+    "code": "io",
+    "name": "British Indian Ocean Territory",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 224,
+    "folder": "je_jersey",
+    "code": "je",
+    "name": "Jersey",
+    "status": "British Crown Dependency",
+    "flag_status": "Official Bailiwick Flag"
+  },
+  {
+    "index": 225,
+    "folder": "ky_cayman_islands",
+    "code": "ky",
+    "name": "Cayman Islands",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 226,
+    "folder": "mf_saint_martin",
+    "code": "mf",
+    "name": "Saint Martin",
+    "status": "French Overseas Collectivity",
+    "flag_status": "Documented Local / Unofficial Flag"
+  },
+  {
+    "index": 227,
+    "folder": "mo_macao",
+    "code": "mo",
+    "name": "Macao",
+    "status": "Special Administrative Region of China",
+    "flag_status": "Official Regional Flag"
+  },
+  {
+    "index": 228,
+    "folder": "mp_northern_mariana_islands",
+    "code": "mp",
+    "name": "Northern Mariana Islands",
+    "status": "US Commonwealth Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 229,
+    "folder": "mq_martinique",
+    "code": "mq",
+    "name": "Martinique",
+    "status": "French Overseas Collectivity",
+    "flag_status": "Official Territorial Flag (Ipseite, adopted 2023)"
+  },
+  {
+    "index": 230,
+    "folder": "ms_montserrat",
+    "code": "ms",
+    "name": "Montserrat",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 231,
+    "folder": "nc_new_caledonia",
+    "code": "nc",
+    "name": "New Caledonia",
+    "status": "French Special Collectivity",
+    "flag_status": "Co-Official Regional Flag (Kanaky)"
+  },
+  {
+    "index": 232,
+    "folder": "nf_norfolk_island",
+    "code": "nf",
+    "name": "Norfolk Island",
+    "status": "Australian External Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 233,
+    "folder": "nu_niue",
+    "code": "nu",
+    "name": "Niue",
+    "status": "Associated State of New Zealand",
+    "flag_status": "Official National Flag"
+  },
+  {
+    "index": 234,
+    "folder": "pf_french_polynesia",
+    "code": "pf",
+    "name": "French Polynesia",
+    "status": "French Overseas Collectivity",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 235,
+    "folder": "pm_saint_pierre_and_miquelon",
+    "code": "pm",
+    "name": "Saint Pierre and Miquelon",
+    "status": "French Overseas Collectivity",
+    "flag_status": "Documented Local / Unofficial Flag"
+  },
+  {
+    "index": 236,
+    "folder": "pn_pitcairn_islands",
+    "code": "pn",
+    "name": "Pitcairn Islands",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 237,
+    "folder": "pr_puerto_rico",
+    "code": "pr",
+    "name": "Puerto Rico",
+    "status": "US Unincorporated Territory",
+    "flag_status": "Official Territorial Flag"
+  },
+  {
+    "index": 238,
+    "folder": "re_reunion",
+    "code": "re",
+    "name": "Réunion",
+    "status": "French Overseas Department and Region",
+    "flag_status": "Documented Local / Unofficial Flag (Lo Maveli)"
+  },
+  {
+    "index": 239,
+    "folder": "sh_saint_helena",
+    "code": "sh",
+    "name": "Saint Helena",
+    "status": "British Overseas Territory",
+    "flag_status": "Official Territorial Flag"
   }
 ]

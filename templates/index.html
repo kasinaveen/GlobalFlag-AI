@@ -163,6 +163,7 @@
                   </button>
                   <span id="copy-country-feedback" class="copy-feedback hidden" role="status">Copied</span>
                 </div>
+                <p id="result-flag-status" class="diagnostic-dims hidden"></p>
 
                 <div class="result-flag-wrap">
                   <img id="result-flag-img" class="result-flag-img" alt="" />
@@ -315,7 +316,7 @@
               <div>
                 <h2 class="panel-title">About GlobalFlag AI</h2>
                 <p class="about-lead">
-                  GlobalFlag AI is an AI-powered national flag recognition application designed to analyze uploaded images and predict the most likely country across <strong>{{ num_classes if model_ready else 195 }} country classes</strong> based on learned visual patterns.
+                  GlobalFlag AI is an AI-powered national and territorial flag recognition application designed to analyze uploaded images and predict the most likely country or region across <strong>{{ num_classes if model_ready else 240 }} visual flag classes</strong> based on learned visual patterns.
                 </p>
               </div>
               <button type="button" id="open-disclaimer-from-about-btn" class="btn-about-disclaimer">
@@ -334,7 +335,7 @@
               <article class="about-item">
                 <h3>Model &amp; Training Data</h3>
                 <p>
-                  Powered by a <strong>MobileNetV2</strong> convolutional neural network trained via <strong>Transfer Learning</strong> on a curated dataset of <strong>3,000+ training images</strong> covering <strong>{{ num_classes if model_ready else 195 }}</strong> sovereign country classes, analyzing colors, stripes, cantons, emblems, and spatial proportions.
+                  Powered by a <strong>MobileNetV2</strong> convolutional neural network trained via <strong>Transfer Learning</strong> on a curated dataset of <strong>3,000+ training images</strong> covering <strong>{{ num_classes if model_ready else 240 }}</strong> countries and distinct territories, analyzing colors, stripes, cantons, emblems, and spatial proportions.
                 </p>
               </article>
 
@@ -524,7 +525,7 @@
             <div>
               <h2 id="disclaimer-title" class="disclaimer-title">Welcome to GlobalFlag AI</h2>
               <p class="disclaimer-lead">
-                GlobalFlag AI is an AI-powered national flag recognition application designed to identify flags belonging to 195 countries.
+                GlobalFlag AI is an AI-powered flag recognition application designed to identify flags across {{ num_classes if model_ready else 240 }} countries and distinct territories.
               </p>
             </div>
           </div>
@@ -565,7 +566,7 @@
                 </svg>
               </span>
               <h3>3. Training Dataset</h3>
-              <p>The model was trained using more than 3,000 flag images representing 195 countries.</p>
+              <p>The model was trained using more than 3,000 flag images representing {{ num_classes if model_ready else 240 }} countries and territories.</p>
             </div>
 
             <div class="d3d-card">
